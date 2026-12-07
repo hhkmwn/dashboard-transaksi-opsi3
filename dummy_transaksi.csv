@@ -1,0 +1,1001 @@
+No,Tanggal,ID Pembelian,Status Transaksi,Kategori Transaksi,Pembelian,Pengembalian,Kabupaten/Kota,Action,Operator,Produk,Metode Pembayaran,Channel,Provinsi,Alasan Gagal,Member,Diskon,Total Transaksi
+1,2026-01-01 00:00:00,TR-20260101-00000042,Gagal,Pulsa,100000,100000,Kota Jakarta Selatan,Pembelian Gagal,Smartfren,Pulsa 100.000,QRIS,Website,DKI Jakarta,Gangguan operator,Iya,0,100000
+2,2026-01-01 00:00:00,TR-20251231-00000213,Gagal,Kuota,200000,200000,Kota Bandung,Pembelian Gagal,Telkomsel,Kuota 200.000,QRIS,Website,Jawa Barat,Timeout,Tidak,0,200000
+3,2026-01-01 00:00:00,TR-20260101-00000062,Gagal,Pulsa,50000,50000,Kota Bekasi,Pembelian Gagal,XL,Pulsa 50.000,Virtual Account,Aplikasi,Jawa Barat,Timeout,Iya,0,50000
+4,2026-01-01 00:00:00,TR-20260101-00000123,Gagal,Pulsa,80000,80000,Kota Surabaya,Pembelian Gagal,Indosat,Pulsa 80.000,QRIS,Aplikasi,Jawa Timur,Gangguan operator,Tidak,0,80000
+5,2026-01-01 00:00:00,TR-20260101-00000058,Gagal,Kuota,70000,70000,Semarang,Pembelian Gagal,XL,Kuota 70.000,Transfer Bank,Aplikasi,Jawa Tengah,Stok produk habis,Tidak,0,70000
+6,2026-01-01 00:00:00,TR-20260101-00000164,Gagal,Pulsa,100000,100000,Deli Serdang,Pembelian Gagal,XL,Pulsa 100.000,E-Wallet,Website,Sumatera Utara,Timeout,Tidak,0,100000
+7,2026-01-01 00:00:00,TR-20260101-00000102,Gagal,Kuota,200000,200000,Kota Jakarta Selatan,Pembelian Gagal,XL,Kuota 200.000,QRIS,Aplikasi,DKI Jakarta,Saldo tidak cukup,Iya,0,200000
+8,2026-01-01 00:00:00,TR-20251231-00000357,Gagal,Kuota,50000,50000,Kota Surabaya,Pembelian Gagal,Axis,Kuota 10 GB,Transfer Bank,Agen,Jawa Timur,Saldo tidak cukup,Iya,0,50000
+9,2026-01-01 00:00:00,TR-20251231-00000310,Berhasil,Kuota,80000,0,Deli Serdang,Pembelian Berhasil,XL,Kuota 80.000,QRIS,Aplikasi,Sumatera Utara,-,Tidak,0,80000
+10,2026-01-01 00:00:00,TR-20260101-00000068,Berhasil,Kuota,70000,0,Semarang,Pembelian Berhasil,XL,Kuota 70.000,E-Wallet,Aplikasi,Jawa Tengah,-,Tidak,0,70000
+11,2026-01-01 00:00:00,TR-20260101-00000045,Gagal,Kuota,75000,75000,Kota Bekasi,Pembelian Gagal,Indosat,Kuota 20 GB,E-Wallet,Aplikasi,Jawa Barat,Nomor tidak valid,Tidak,0,75000
+12,2026-01-30 00:00:00,TR-20260130-00000001,Gagal,Kuota,100000,100000,Kota Semarang,Pembelian Gagal,Tri,Kuota 50 GB,E-Wallet,Aplikasi,Jawa Tengah,Gangguan operator,Tidak,0,100000
+13,2026-01-31 00:00:00,TR-20260131-00000001,Gagal,Token Listrik,200000,200000,Kota Bekasi,Pembelian Gagal,XL,Token Listrik 200.000,Transfer Bank,Website,Jawa Barat,Gangguan operator,Iya,0,200000
+14,2026-01-15 00:00:00,TR-20260115-00000001,Berhasil,Pulsa,50000,0,Kota Batam,Pembelian Berhasil,Tri,Pulsa 50.000,E-Wallet,Aplikasi,Kepulauan Riau,-,Iya,1000,49000
+15,2026-01-23 00:00:00,TR-20260123-00000001,Berhasil,Token Listrik,200000,0,Kota Jakarta Barat,Pembelian Berhasil,Smartfren,Token Listrik 200.000,Virtual Account,Aplikasi,DKI Jakarta,-,Iya,4000,196000
+16,2026-01-30 00:00:00,TR-20260130-00000002,Berhasil,Kuota,50000,0,Kota Jakarta Selatan,Pembelian Berhasil,Tri,Kuota 10 GB,Transfer Bank,Aplikasi,DKI Jakarta,-,Tidak,0,50000
+17,2026-01-24 00:00:00,TR-20260124-00000001,Gagal,Token Listrik,200000,200000,Kota Yogyakarta,Pembelian Gagal,Axis,Token Listrik 200.000,QRIS,Website,DI Yogyakarta,Saldo tidak cukup,Iya,0,200000
+18,2026-01-08 00:00:00,TR-20260108-00000001,Berhasil,Kuota,100000,0,Kota Denpasar,Pembelian Berhasil,Indosat,Kuota 50 GB,Transfer Bank,Agen,Bali,-,Tidak,0,100000
+19,2026-01-13 00:00:00,TR-20260113-00000001,Berhasil,Pulsa,100000,0,Kota Surabaya,Pembelian Berhasil,Telkomsel,Pulsa 100.000,E-Wallet,Agen,Jawa Timur,-,Tidak,0,100000
+20,2026-01-07 00:00:00,TR-20260107-00000001,Berhasil,Pulsa,100000,0,Semarang,Pembelian Berhasil,Indosat,Pulsa 100.000,Virtual Account,Aplikasi,Jawa Tengah,-,Iya,2000,98000
+21,2026-01-30 00:00:00,TR-20260130-00000003,Berhasil,Kuota,50000,0,Kota Pontianak,Pembelian Berhasil,Indosat,Kuota 10 GB,E-Wallet,Aplikasi,Kalimantan Barat,-,Tidak,0,50000
+22,2026-01-10 00:00:00,TR-20260110-00000001,Berhasil,Voucher Game,10000,0,Kota Palembang,Pembelian Berhasil,Telkomsel,Voucher Game 10.000,QRIS,Aplikasi,Sumatera Selatan,-,Iya,200,9800
+23,2026-01-21 00:00:00,TR-20260121-00000001,Berhasil,Pulsa,100000,0,Kota Jakarta Selatan,Pembelian Berhasil,XL,Pulsa 100.000,Transfer Bank,Aplikasi,DKI Jakarta,-,Tidak,0,100000
+24,2026-01-31 00:00:00,TR-20260131-00000002,Gagal,Token Listrik,200000,200000,Kota Bandar Lampung,Pembelian Gagal,Telkomsel,Token Listrik 200.000,E-Wallet,Website,Lampung,Nomor tidak valid,Iya,0,200000
+25,2026-01-10 00:00:00,TR-20260110-00000002,Berhasil,Kuota,35000,0,Kota Bekasi,Pembelian Berhasil,Indosat,Kuota 5 GB,QRIS,Website,Jawa Barat,-,Iya,700,34300
+26,2026-01-16 00:00:00,TR-20260116-00000001,Berhasil,Voucher Game,150000,0,Kota Jakarta Selatan,Pembelian Berhasil,Smartfren,Voucher Game 150.000,QRIS,Aplikasi,DKI Jakarta,-,Iya,3000,147000
+27,2026-01-08 00:00:00,TR-20260108-00000002,Berhasil,Pulsa,100000,0,Kota Semarang,Pembelian Berhasil,Tri,Pulsa 100.000,E-Wallet,Website,Jawa Tengah,-,Tidak,0,100000
+28,2026-01-31 00:00:00,TR-20260131-00000003,Berhasil,Pulsa,25000,0,Kota Tangerang,Pembelian Berhasil,Telkomsel,Pulsa 25.000,QRIS,Website,Banten,-,Iya,500,24500
+29,2026-01-29 00:00:00,TR-20260129-00000001,Pending,Token Listrik,100000,0,Kota Jakarta Timur,Pembelian Pending,Indosat,Token Listrik 100.000,Virtual Account,Aplikasi,DKI Jakarta,-,Iya,0,100000
+30,2026-01-02 00:00:00,TR-20260102-00000001,Dibatalkan,Token Listrik,200000,200000,Kabupaten Bogor,Pembelian Dibatalkan,Telkomsel,Token Listrik 200.000,Transfer Bank,Aplikasi,Jawa Barat,Dibatalkan sistem (duplikat),Iya,0,200000
+31,2026-01-30 00:00:00,TR-20260130-00000004,Berhasil,Pulsa,50000,0,Kota Yogyakarta,Pembelian Berhasil,Telkomsel,Pulsa 50.000,QRIS,Aplikasi,DI Yogyakarta,-,Iya,1000,49000
+32,2026-01-16 00:00:00,TR-20260116-00000002,Berhasil,Voucher Game,50000,0,Kota Medan,Pembelian Berhasil,Smartfren,Voucher Game 50.000,QRIS,Aplikasi,Sumatera Utara,-,Iya,1000,49000
+33,2026-01-02 00:00:00,TR-20260102-00000002,Berhasil,Token Listrik,200000,0,Kota Medan,Pembelian Berhasil,Axis,Token Listrik 200.000,Transfer Bank,Website,Sumatera Utara,-,Iya,4000,196000
+34,2026-01-26 00:00:00,TR-20260126-00000001,Berhasil,Pulsa,200000,0,Kota Palembang,Pembelian Berhasil,Telkomsel,Pulsa 200.000,E-Wallet,Aplikasi,Sumatera Selatan,-,Iya,4000,196000
+35,2026-01-20 00:00:00,TR-20260120-00000001,Berhasil,Pulsa,10000,0,Semarang,Pembelian Berhasil,Telkomsel,Pulsa 10.000,QRIS,Website,Jawa Tengah,-,Tidak,0,10000
+36,2026-01-11 00:00:00,TR-20260111-00000001,Berhasil,Kuota,100000,0,Kota Batam,Pembelian Berhasil,Tri,Kuota 50 GB,E-Wallet,Website,Kepulauan Riau,-,Iya,2000,98000
+37,2026-01-28 00:00:00,TR-20260128-00000001,Berhasil,Token Listrik,100000,0,Kota Balikpapan,Pembelian Berhasil,Axis,Token Listrik 100.000,E-Wallet,Website,Kalimantan Timur,-,Tidak,0,100000
+38,2026-01-28 00:00:00,TR-20260128-00000002,Berhasil,Kuota,75000,0,Semarang,Pembelian Berhasil,Smartfren,Kuota 20 GB,QRIS,Aplikasi,Jawa Tengah,-,Iya,1500,73500
+39,2026-01-12 00:00:00,TR-20260112-00000001,Berhasil,Pulsa,25000,0,Kota Bogor,Pembelian Berhasil,Telkomsel,Pulsa 25.000,QRIS,Aplikasi,Jawa Barat,-,Iya,500,24500
+40,2026-01-23 00:00:00,TR-20260123-00000002,Berhasil,Pulsa,25000,0,Kota Palembang,Pembelian Berhasil,XL,Pulsa 25.000,Transfer Bank,Agen,Sumatera Selatan,-,Tidak,0,25000
+41,2026-01-23 00:00:00,TR-20260123-00000003,Gagal,Kuota,15000,15000,Kota Surabaya,Pembelian Gagal,Telkomsel,Kuota 1 GB,Virtual Account,Aplikasi,Jawa Timur,Nomor tidak valid,Tidak,0,15000
+42,2026-01-13 00:00:00,TR-20260113-00000002,Berhasil,Kuota,100000,0,Kota Surabaya,Pembelian Berhasil,Tri,Kuota 50 GB,QRIS,Aplikasi,Jawa Timur,-,Tidak,0,100000
+43,2026-01-21 00:00:00,TR-20260121-00000002,Berhasil,Token Listrik,100000,0,Kota Pekanbaru,Pembelian Berhasil,Indosat,Token Listrik 100.000,Transfer Bank,WhatsApp,Riau,-,Iya,2000,98000
+44,2026-01-12 00:00:00,TR-20260112-00000002,Gagal,Kuota,50000,50000,Kota Bekasi,Pembelian Gagal,Telkomsel,Kuota 10 GB,QRIS,Website,Jawa Barat,Stok produk habis,Tidak,0,50000
+45,2026-01-02 00:00:00,TR-20260102-00000003,Dibatalkan,Pulsa,25000,25000,Kota Makassar,Pembelian Dibatalkan,Telkomsel,Pulsa 25.000,E-Wallet,Agen,Sulawesi Selatan,Dibatalkan sistem (duplikat),Iya,0,25000
+46,2026-01-14 00:00:00,TR-20260114-00000001,Berhasil,Token Listrik,20000,0,Kota Bogor,Pembelian Berhasil,Tri,Token Listrik 20.000,E-Wallet,Aplikasi,Jawa Barat,-,Tidak,0,20000
+47,2026-01-01 00:00:00,TR-20260101-00000012,Berhasil,Kuota,75000,0,Kota Semarang,Pembelian Berhasil,Axis,Kuota 20 GB,Transfer Bank,Agen,Jawa Tengah,-,Iya,1500,73500
+48,2026-01-19 00:00:00,TR-20260119-00000001,Berhasil,Top Up E-Wallet,100000,0,Kota Depok,Pembelian Berhasil,Tri,Top Up E-Wallet 100.000,QRIS,WhatsApp,Jawa Barat,-,Tidak,0,100000
+49,2026-01-23 00:00:00,TR-20260123-00000004,Berhasil,Top Up E-Wallet,500000,0,Kota Tangerang,Pembelian Berhasil,Tri,Top Up E-Wallet 500.000,Transfer Bank,Agen,Banten,-,Tidak,0,500000
+50,2026-01-28 00:00:00,TR-20260128-00000003,Berhasil,Token Listrik,500000,0,Kota Makassar,Pembelian Berhasil,Telkomsel,Token Listrik 500.000,Virtual Account,Aplikasi,Sulawesi Selatan,-,Tidak,0,500000
+51,2026-01-23 00:00:00,TR-20260123-00000005,Berhasil,Voucher Game,100000,0,Kota Depok,Pembelian Berhasil,Telkomsel,Voucher Game 100.000,QRIS,Website,Jawa Barat,-,Iya,2000,98000
+52,2026-01-14 00:00:00,TR-20260114-00000002,Berhasil,Pulsa,25000,0,Semarang,Pembelian Berhasil,Tri,Pulsa 25.000,QRIS,WhatsApp,Jawa Tengah,-,Iya,500,24500
+53,2026-01-16 00:00:00,TR-20260116-00000003,Berhasil,Kuota,35000,0,Kota Bandung,Pembelian Berhasil,Indosat,Kuota 5 GB,QRIS,Aplikasi,Jawa Barat,-,Tidak,0,35000
+54,2026-01-25 00:00:00,TR-20260125-00000001,Berhasil,Top Up E-Wallet,500000,0,Kota Tangerang Selatan,Pembelian Berhasil,Indosat,Top Up E-Wallet 500.000,E-Wallet,Aplikasi,Banten,-,Tidak,0,500000
+55,2026-01-22 00:00:00,TR-20260122-00000001,Berhasil,Pulsa,50000,0,Kota Balikpapan,Pembelian Berhasil,Indosat,Pulsa 50.000,E-Wallet,Aplikasi,Kalimantan Timur,-,Iya,1000,49000
+56,2026-01-26 00:00:00,TR-20260126-00000002,Pending,Kuota,100000,0,Kota Tangerang Selatan,Pembelian Pending,XL,Kuota 50 GB,E-Wallet,Aplikasi,Banten,-,Tidak,0,100000
+57,2026-01-09 00:00:00,TR-20260109-00000001,Berhasil,Kuota,35000,0,Kota Bogor,Pembelian Berhasil,XL,Kuota 5 GB,Transfer Bank,Aplikasi,Jawa Barat,-,Tidak,0,35000
+58,2026-01-14 00:00:00,TR-20260114-00000003,Berhasil,Kuota,15000,0,Semarang,Pembelian Berhasil,Telkomsel,Kuota 1 GB,E-Wallet,Website,Jawa Tengah,-,Tidak,0,15000
+59,2026-01-15 00:00:00,TR-20260115-00000002,Berhasil,Voucher Game,10000,0,Semarang,Pembelian Berhasil,Telkomsel,Voucher Game 10.000,Virtual Account,Website,Jawa Tengah,-,Tidak,0,10000
+60,2026-01-24 00:00:00,TR-20260124-00000002,Berhasil,Pulsa,10000,0,Kabupaten Sleman,Pembelian Berhasil,Telkomsel,Pulsa 10.000,Transfer Bank,WhatsApp,DI Yogyakarta,-,Iya,200,9800
+61,2026-01-20 00:00:00,TR-20260120-00000002,Berhasil,Token Listrik,200000,0,Kota Depok,Pembelian Berhasil,Telkomsel,Token Listrik 200.000,Transfer Bank,Aplikasi,Jawa Barat,-,Tidak,0,200000
+62,2026-01-06 00:00:00,TR-20260106-00000001,Gagal,Pulsa,50000,50000,Kota Surabaya,Pembelian Gagal,Telkomsel,Pulsa 50.000,Transfer Bank,Aplikasi,Jawa Timur,Gangguan operator,Iya,0,50000
+63,2026-01-10 00:00:00,TR-20260110-00000003,Berhasil,Kuota,35000,0,Kota Semarang,Pembelian Berhasil,Indosat,Kuota 5 GB,E-Wallet,Aplikasi,Jawa Tengah,-,Iya,700,34300
+64,2026-01-19 00:00:00,TR-20260119-00000002,Berhasil,Pulsa,25000,0,Kabupaten Sleman,Pembelian Berhasil,Telkomsel,Pulsa 25.000,QRIS,WhatsApp,DI Yogyakarta,-,Iya,500,24500
+65,2026-01-19 00:00:00,TR-20260119-00000003,Gagal,Token Listrik,500000,500000,Kota Pekanbaru,Pembelian Gagal,Telkomsel,Token Listrik 500.000,QRIS,Website,Riau,Saldo tidak cukup,Tidak,0,500000
+66,2026-01-15 00:00:00,TR-20260115-00000003,Berhasil,Pulsa,25000,0,Deli Serdang,Pembelian Berhasil,Telkomsel,Pulsa 25.000,QRIS,Aplikasi,Sumatera Utara,-,Iya,500,24500
+67,2026-01-12 00:00:00,TR-20260112-00000003,Berhasil,Kuota,100000,0,Kota Tangerang Selatan,Pembelian Berhasil,Telkomsel,Kuota 50 GB,Virtual Account,Aplikasi,Banten,-,Tidak,0,100000
+68,2026-01-30 00:00:00,TR-20260130-00000005,Dibatalkan,Top Up E-Wallet,200000,200000,Kota Batam,Pembelian Dibatalkan,Indosat,Top Up E-Wallet 200.000,Transfer Bank,Agen,Kepulauan Riau,Dibatalkan sistem (duplikat),Tidak,0,200000
+69,2026-01-23 00:00:00,TR-20260123-00000006,Berhasil,Kuota,15000,0,Semarang,Pembelian Berhasil,Axis,Kuota 1 GB,E-Wallet,Agen,Jawa Tengah,-,Tidak,0,15000
+70,2026-01-02 00:00:00,TR-20260102-00000004,Berhasil,Pulsa,50000,0,Kota Denpasar,Pembelian Berhasil,Axis,Pulsa 50.000,E-Wallet,Website,Bali,-,Tidak,0,50000
+71,2026-01-28 00:00:00,TR-20260128-00000004,Berhasil,Pulsa,100000,0,Kota Palembang,Pembelian Berhasil,XL,Pulsa 100.000,E-Wallet,Aplikasi,Sumatera Selatan,-,Iya,2000,98000
+72,2026-01-13 00:00:00,TR-20260113-00000003,Dibatalkan,Kuota,75000,75000,Kota Tangerang Selatan,Pembelian Dibatalkan,XL,Kuota 20 GB,E-Wallet,Aplikasi,Banten,Dibatalkan pelanggan,Tidak,0,75000
+73,2026-01-08 00:00:00,TR-20260108-00000003,Berhasil,Pulsa,50000,0,Kota Bogor,Pembelian Berhasil,Indosat,Pulsa 50.000,E-Wallet,Aplikasi,Jawa Barat,-,Iya,1000,49000
+74,2026-01-31 00:00:00,TR-20260131-00000004,Berhasil,Voucher Game,50000,0,Kota Bogor,Pembelian Berhasil,Indosat,Voucher Game 50.000,E-Wallet,Website,Jawa Barat,-,Iya,1000,49000
+75,2026-01-07 00:00:00,TR-20260107-00000002,Dibatalkan,Kuota,50000,50000,Kota Medan,Pembelian Dibatalkan,Indosat,Kuota 10 GB,QRIS,Aplikasi,Sumatera Utara,Dibatalkan pelanggan,Tidak,0,50000
+76,2026-01-26 00:00:00,TR-20260126-00000003,Berhasil,Token Listrik,20000,0,Kota Surabaya,Pembelian Berhasil,Axis,Token Listrik 20.000,Transfer Bank,Aplikasi,Jawa Timur,-,Tidak,0,20000
+77,2026-01-15 00:00:00,TR-20260115-00000004,Berhasil,Token Listrik,50000,0,Kota Tangerang Selatan,Pembelian Berhasil,Indosat,Token Listrik 50.000,QRIS,Website,Banten,-,Tidak,0,50000
+78,2026-01-28 00:00:00,TR-20260128-00000005,Berhasil,Kuota,50000,0,Kota Jakarta Selatan,Pembelian Berhasil,Tri,Kuota 10 GB,QRIS,Aplikasi,DKI Jakarta,-,Tidak,0,50000
+79,2026-01-07 00:00:00,TR-20260107-00000003,Berhasil,Token Listrik,100000,0,Kota Bekasi,Pembelian Berhasil,Telkomsel,Token Listrik 100.000,QRIS,Aplikasi,Jawa Barat,-,Tidak,0,100000
+80,2026-01-16 00:00:00,TR-20260116-00000004,Berhasil,Token Listrik,20000,0,Kota Bekasi,Pembelian Berhasil,Indosat,Token Listrik 20.000,E-Wallet,Aplikasi,Jawa Barat,-,Iya,400,19600
+81,2026-01-23 00:00:00,TR-20260123-00000007,Berhasil,Pulsa,100000,0,Kota Jakarta Selatan,Pembelian Berhasil,Indosat,Pulsa 100.000,Transfer Bank,Agen,DKI Jakarta,-,Iya,2000,98000
+82,2026-01-08 00:00:00,TR-20260108-00000004,Dibatalkan,Voucher Game,50000,50000,Semarang,Pembelian Dibatalkan,Indosat,Voucher Game 50.000,QRIS,Aplikasi,Jawa Tengah,Dibatalkan pelanggan,Iya,0,50000
+83,2026-01-04 00:00:00,TR-20260104-00000001,Dibatalkan,Kuota,50000,50000,Kota Malang,Pembelian Dibatalkan,Axis,Kuota 10 GB,E-Wallet,Aplikasi,Jawa Timur,Dibatalkan pelanggan,Tidak,0,50000
+84,2026-01-10 00:00:00,TR-20260110-00000004,Berhasil,Pulsa,100000,0,Kota Solo,Pembelian Berhasil,Telkomsel,Pulsa 100.000,E-Wallet,Aplikasi,Jawa Tengah,-,Iya,2000,98000
+85,2026-01-26 00:00:00,TR-20260126-00000004,Pending,Voucher Game,100000,0,Kota Denpasar,Pembelian Pending,Axis,Voucher Game 100.000,E-Wallet,Aplikasi,Bali,-,Tidak,0,100000
+86,2026-01-31 00:00:00,TR-20260131-00000005,Berhasil,Pulsa,10000,0,Kabupaten Sleman,Pembelian Berhasil,Smartfren,Pulsa 10.000,E-Wallet,Website,DI Yogyakarta,-,Iya,200,9800
+87,2026-01-13 00:00:00,TR-20260113-00000004,Berhasil,Kuota,100000,0,Kota Semarang,Pembelian Berhasil,Telkomsel,Kuota 50 GB,Transfer Bank,Aplikasi,Jawa Tengah,-,Iya,2000,98000
+88,2026-01-22 00:00:00,TR-20260122-00000002,Berhasil,Kuota,50000,0,Kota Depok,Pembelian Berhasil,XL,Kuota 10 GB,E-Wallet,WhatsApp,Jawa Barat,-,Tidak,0,50000
+89,2026-01-22 00:00:00,TR-20260122-00000003,Berhasil,Pulsa,50000,0,Kota Tangerang,Pembelian Berhasil,XL,Pulsa 50.000,Transfer Bank,Agen,Banten,-,Iya,1000,49000
+90,2026-01-19 00:00:00,TR-20260119-00000004,Berhasil,Pulsa,100000,0,Deli Serdang,Pembelian Berhasil,Telkomsel,Pulsa 100.000,QRIS,Website,Sumatera Utara,-,Tidak,0,100000
+91,2026-01-07 00:00:00,TR-20260107-00000004,Berhasil,Top Up E-Wallet,200000,0,Kota Depok,Pembelian Berhasil,Tri,Top Up E-Wallet 200.000,Transfer Bank,Aplikasi,Jawa Barat,-,Tidak,0,200000
+92,2026-01-12 00:00:00,TR-20260112-00000004,Gagal,Voucher Game,50000,50000,Kabupaten Sleman,Pembelian Gagal,Telkomsel,Voucher Game 50.000,Transfer Bank,Aplikasi,DI Yogyakarta,Saldo tidak cukup,Tidak,0,50000
+93,2026-01-17 00:00:00,TR-20260117-00000001,Berhasil,Pulsa,10000,0,Kota Cirebon,Pembelian Berhasil,Smartfren,Pulsa 10.000,QRIS,WhatsApp,Jawa Barat,-,Tidak,0,10000
+94,2026-01-18 00:00:00,TR-20260118-00000001,Dibatalkan,Pulsa,200000,200000,Kota Denpasar,Pembelian Dibatalkan,Telkomsel,Pulsa 200.000,Transfer Bank,Agen,Bali,Dibatalkan pelanggan,Tidak,0,200000
+95,2026-01-04 00:00:00,TR-20260104-00000002,Berhasil,Voucher Game,10000,0,Kabupaten Bogor,Pembelian Berhasil,Axis,Voucher Game 10.000,E-Wallet,Aplikasi,Jawa Barat,-,Tidak,0,10000
+96,2026-01-07 00:00:00,TR-20260107-00000005,Berhasil,Token Listrik,20000,0,Kota Bandung,Pembelian Berhasil,Smartfren,Token Listrik 20.000,QRIS,Website,Jawa Barat,-,Tidak,0,20000
+97,2026-01-07 00:00:00,TR-20260107-00000006,Berhasil,Top Up E-Wallet,100000,0,Kota Bekasi,Pembelian Berhasil,Indosat,Top Up E-Wallet 100.000,E-Wallet,Aplikasi,Jawa Barat,-,Tidak,0,100000
+98,2026-01-21 00:00:00,TR-20260121-00000003,Gagal,Token Listrik,100000,100000,Kota Bekasi,Pembelian Gagal,XL,Token Listrik 100.000,Virtual Account,Website,Jawa Barat,Gangguan operator,Iya,0,100000
+99,2026-01-17 00:00:00,TR-20260117-00000002,Berhasil,Kuota,50000,0,Kota Jakarta Timur,Pembelian Berhasil,Tri,Kuota 10 GB,QRIS,Website,DKI Jakarta,-,Tidak,0,50000
+100,2026-01-04 00:00:00,TR-20260104-00000003,Berhasil,Token Listrik,200000,0,Kota Denpasar,Pembelian Berhasil,XL,Token Listrik 200.000,Tunai,Aplikasi,Bali,-,Iya,4000,196000
+101,2026-01-18 00:00:00,TR-20260118-00000002,Berhasil,Kuota,100000,0,Kota Palembang,Pembelian Berhasil,Indosat,Kuota 50 GB,E-Wallet,WhatsApp,Sumatera Selatan,-,Tidak,0,100000
+102,2026-01-03 00:00:00,TR-20260103-00000001,Gagal,Kuota,50000,50000,Kota Bandung,Pembelian Gagal,XL,Kuota 10 GB,E-Wallet,Website,Jawa Barat,Saldo tidak cukup,Tidak,0,50000
+103,2026-01-05 00:00:00,TR-20260105-00000001,Berhasil,Token Listrik,100000,0,Kota Jakarta Pusat,Pembelian Berhasil,Telkomsel,Token Listrik 100.000,QRIS,WhatsApp,DKI Jakarta,-,Tidak,0,100000
+104,2026-01-11 00:00:00,TR-20260111-00000002,Gagal,Top Up E-Wallet,50000,50000,Kota Pontianak,Pembelian Gagal,Indosat,Top Up E-Wallet 50.000,QRIS,Aplikasi,Kalimantan Barat,Timeout,Tidak,0,50000
+105,2026-01-12 00:00:00,TR-20260112-00000005,Pending,Voucher Game,100000,0,Deli Serdang,Pembelian Pending,XL,Voucher Game 100.000,Transfer Bank,Agen,Sumatera Utara,-,Iya,0,100000
+106,2026-01-12 00:00:00,TR-20260112-00000006,Berhasil,Token Listrik,20000,0,Kota Tangerang,Pembelian Berhasil,Telkomsel,Token Listrik 20.000,QRIS,Aplikasi,Banten,-,Tidak,0,20000
+107,2026-01-24 00:00:00,TR-20260124-00000003,Berhasil,Pulsa,200000,0,Kota Jakarta Timur,Pembelian Berhasil,XL,Pulsa 200.000,Transfer Bank,Website,DKI Jakarta,-,Iya,4000,196000
+108,2026-01-11 00:00:00,TR-20260111-00000003,Berhasil,Pulsa,100000,0,Kota Bekasi,Pembelian Berhasil,Telkomsel,Pulsa 100.000,QRIS,Aplikasi,Jawa Barat,-,Iya,2000,98000
+109,2026-01-02 00:00:00,TR-20260102-00000005,Berhasil,Pulsa,100000,0,Kabupaten Sleman,Pembelian Berhasil,XL,Pulsa 100.000,QRIS,Website,DI Yogyakarta,-,Iya,2000,98000
+110,2026-01-22 00:00:00,TR-20260122-00000004,Berhasil,Kuota,100000,0,Kota Bandung,Pembelian Berhasil,Indosat,Kuota 50 GB,E-Wallet,Aplikasi,Jawa Barat,-,Tidak,0,100000
+111,2026-01-06 00:00:00,TR-20260106-00000002,Berhasil,Top Up E-Wallet,500000,0,Kota Pontianak,Pembelian Berhasil,Smartfren,Top Up E-Wallet 500.000,E-Wallet,Website,Kalimantan Barat,-,Iya,25000,475000
+112,2026-01-05 00:00:00,TR-20260105-00000002,Berhasil,Kuota,50000,0,Kota Makassar,Pembelian Berhasil,Telkomsel,Kuota 10 GB,QRIS,Aplikasi,Sulawesi Selatan,-,Iya,1000,49000
+113,2026-01-03 00:00:00,TR-20260103-00000002,Dibatalkan,Token Listrik,200000,200000,Kota Jakarta Utara,Pembelian Dibatalkan,Indosat,Token Listrik 200.000,E-Wallet,Website,DKI Jakarta,Dibatalkan pelanggan,Tidak,0,200000
+114,2026-01-24 00:00:00,TR-20260124-00000004,Pending,Top Up E-Wallet,500000,0,Kota Bogor,Pembelian Pending,Smartfren,Top Up E-Wallet 500.000,QRIS,Aplikasi,Jawa Barat,-,Tidak,0,500000
+115,2026-01-28 00:00:00,TR-20260128-00000006,Dibatalkan,Token Listrik,200000,200000,Kota Bandung,Pembelian Dibatalkan,Smartfren,Token Listrik 200.000,QRIS,Aplikasi,Jawa Barat,Dibatalkan sistem (duplikat),Tidak,0,200000
+116,2026-01-12 00:00:00,TR-20260112-00000007,Berhasil,Pulsa,50000,0,Kabupaten Sleman,Pembelian Berhasil,Axis,Pulsa 50.000,E-Wallet,Aplikasi,DI Yogyakarta,-,Tidak,0,50000
+117,2026-01-01 00:00:00,TR-20260101-00000013,Berhasil,Top Up E-Wallet,200000,0,Kota Palembang,Pembelian Berhasil,Telkomsel,Top Up E-Wallet 200.000,QRIS,Aplikasi,Sumatera Selatan,-,Iya,4000,196000
+118,2026-01-29 00:00:00,TR-20260129-00000002,Berhasil,Voucher Game,100000,0,Kota Surabaya,Pembelian Berhasil,Telkomsel,Voucher Game 100.000,E-Wallet,Aplikasi,Jawa Timur,-,Tidak,0,100000
+119,2026-01-10 00:00:00,TR-20260110-00000005,Dibatalkan,Top Up E-Wallet,50000,50000,Kota Makassar,Pembelian Dibatalkan,Telkomsel,Top Up E-Wallet 50.000,Transfer Bank,Website,Sulawesi Selatan,Dibatalkan sistem (duplikat),Iya,0,50000
+120,2026-01-18 00:00:00,TR-20260118-00000003,Berhasil,Token Listrik,50000,0,Kota Jakarta Selatan,Pembelian Berhasil,Axis,Token Listrik 50.000,QRIS,Aplikasi,DKI Jakarta,-,Iya,1000,49000
+121,2026-01-23 00:00:00,TR-20260123-00000008,Dibatalkan,Pulsa,200000,200000,Kota Bekasi,Pembelian Dibatalkan,Indosat,Pulsa 200.000,QRIS,WhatsApp,Jawa Barat,Dibatalkan sistem (duplikat),Iya,0,200000
+122,2026-01-25 00:00:00,TR-20260125-00000002,Berhasil,Pulsa,10000,0,Kota Bekasi,Pembelian Berhasil,XL,Pulsa 10.000,QRIS,Website,Jawa Barat,-,Tidak,0,10000
+123,2026-01-05 00:00:00,TR-20260105-00000003,Berhasil,Top Up E-Wallet,500000,0,Kota Palembang,Pembelian Berhasil,Telkomsel,Top Up E-Wallet 500.000,E-Wallet,Agen,Sumatera Selatan,-,Iya,25000,475000
+124,2026-01-14 00:00:00,TR-20260114-00000004,Gagal,Kuota,35000,35000,Kota Surabaya,Pembelian Gagal,Tri,Kuota 5 GB,Transfer Bank,Aplikasi,Jawa Timur,Gangguan operator,Iya,0,35000
+125,2026-01-29 00:00:00,TR-20260129-00000003,Berhasil,Token Listrik,500000,0,Kota Bandung,Pembelian Berhasil,Axis,Token Listrik 500.000,Transfer Bank,Aplikasi,Jawa Barat,-,Iya,25000,475000
+126,2026-01-08 00:00:00,TR-20260108-00000005,Dibatalkan,Voucher Game,10000,10000,Kota Palembang,Pembelian Dibatalkan,Tri,Voucher Game 10.000,QRIS,WhatsApp,Sumatera Selatan,Dibatalkan sistem (duplikat),Tidak,0,10000
+127,2026-01-26 00:00:00,TR-20260126-00000005,Berhasil,Kuota,50000,0,Kota Jakarta Utara,Pembelian Berhasil,Smartfren,Kuota 10 GB,Transfer Bank,Website,DKI Jakarta,-,Tidak,0,50000
+128,2026-01-13 00:00:00,TR-20260113-00000005,Gagal,Pulsa,200000,200000,Kota Bekasi,Pembelian Gagal,Tri,Pulsa 200.000,Transfer Bank,Agen,Jawa Barat,Stok produk habis,Tidak,0,200000
+129,2026-01-05 00:00:00,TR-20260105-00000004,Berhasil,Pulsa,50000,0,Semarang,Pembelian Berhasil,Indosat,Pulsa 50.000,Transfer Bank,Aplikasi,Jawa Tengah,-,Tidak,0,50000
+130,2026-01-27 00:00:00,TR-20260127-00000001,Gagal,Token Listrik,200000,200000,Deli Serdang,Pembelian Gagal,Telkomsel,Token Listrik 200.000,Virtual Account,Aplikasi,Sumatera Utara,Nomor tidak valid,Iya,0,200000
+131,2026-01-29 00:00:00,TR-20260129-00000004,Berhasil,Pulsa,10000,0,Kota Malang,Pembelian Berhasil,XL,Pulsa 10.000,QRIS,Aplikasi,Jawa Timur,-,Iya,200,9800
+132,2026-01-16 00:00:00,TR-20260116-00000005,Berhasil,Top Up E-Wallet,100000,0,Kota Makassar,Pembelian Berhasil,Indosat,Top Up E-Wallet 100.000,QRIS,Agen,Sulawesi Selatan,-,Tidak,0,100000
+133,2026-01-16 00:00:00,TR-20260116-00000006,Berhasil,Pulsa,25000,0,Kota Bandung,Pembelian Berhasil,Indosat,Pulsa 25.000,Transfer Bank,Aplikasi,Jawa Barat,-,Tidak,0,25000
+134,2026-01-11 00:00:00,TR-20260111-00000004,Berhasil,Kuota,15000,0,Kota Bandung,Pembelian Berhasil,Telkomsel,Kuota 1 GB,Virtual Account,Aplikasi,Jawa Barat,-,Iya,300,14700
+135,2026-01-13 00:00:00,TR-20260113-00000006,Gagal,Top Up E-Wallet,500000,500000,Kota Surabaya,Pembelian Gagal,Telkomsel,Top Up E-Wallet 500.000,QRIS,Agen,Jawa Timur,Timeout,Iya,0,500000
+136,2026-01-17 00:00:00,TR-20260117-00000003,Berhasil,Kuota,100000,0,Kota Jakarta Barat,Pembelian Berhasil,XL,Kuota 50 GB,E-Wallet,Aplikasi,DKI Jakarta,-,Iya,2000,98000
+137,2026-01-01 00:00:00,TR-20260101-00000014,Berhasil,Kuota,75000,0,Kabupaten Sleman,Pembelian Berhasil,Axis,Kuota 20 GB,QRIS,Website,DI Yogyakarta,-,Iya,1500,73500
+138,2026-01-11 00:00:00,TR-20260111-00000005,Berhasil,Voucher Game,50000,0,Kota Palembang,Pembelian Berhasil,Smartfren,Voucher Game 50.000,Transfer Bank,Agen,Sumatera Selatan,-,Iya,1000,49000
+139,2026-01-14 00:00:00,TR-20260114-00000005,Berhasil,Kuota,15000,0,Kota Balikpapan,Pembelian Berhasil,Tri,Kuota 1 GB,QRIS,Agen,Kalimantan Timur,-,Iya,300,14700
+140,2026-01-23 00:00:00,TR-20260123-00000009,Berhasil,Pulsa,50000,0,Kota Denpasar,Pembelian Berhasil,Tri,Pulsa 50.000,E-Wallet,Agen,Bali,-,Tidak,0,50000
+141,2026-01-16 00:00:00,TR-20260116-00000007,Berhasil,Kuota,75000,0,Kota Tangerang,Pembelian Berhasil,Axis,Kuota 20 GB,QRIS,WhatsApp,Banten,-,Tidak,0,75000
+142,2026-01-25 00:00:00,TR-20260125-00000003,Berhasil,Kuota,35000,0,Kota Jakarta Timur,Pembelian Berhasil,XL,Kuota 5 GB,Transfer Bank,Aplikasi,DKI Jakarta,-,Iya,700,34300
+143,2026-01-02 00:00:00,TR-20260102-00000006,Berhasil,Kuota,75000,0,Kabupaten Bogor,Pembelian Berhasil,XL,Kuota 20 GB,E-Wallet,Aplikasi,Jawa Barat,-,Iya,1500,73500
+144,2026-01-11 00:00:00,TR-20260111-00000006,Berhasil,Kuota,15000,0,Kota Balikpapan,Pembelian Berhasil,XL,Kuota 1 GB,Transfer Bank,WhatsApp,Kalimantan Timur,-,Iya,300,14700
+145,2026-01-12 00:00:00,TR-20260112-00000008,Berhasil,Pulsa,10000,0,Semarang,Pembelian Berhasil,Axis,Pulsa 10.000,QRIS,Agen,Jawa Tengah,-,Tidak,0,10000
+146,2026-01-02 00:00:00,TR-20260102-00000007,Berhasil,Top Up E-Wallet,100000,0,Deli Serdang,Pembelian Berhasil,XL,Top Up E-Wallet 100.000,E-Wallet,Aplikasi,Sumatera Utara,-,Iya,2000,98000
+147,2026-01-18 00:00:00,TR-20260118-00000004,Berhasil,Pulsa,100000,0,Kota Pekanbaru,Pembelian Berhasil,Axis,Pulsa 100.000,E-Wallet,Website,Riau,-,Tidak,0,100000
+148,2026-01-13 00:00:00,TR-20260113-00000007,Berhasil,Pulsa,100000,0,Kota Bogor,Pembelian Berhasil,Telkomsel,Pulsa 100.000,E-Wallet,Website,Jawa Barat,-,Iya,2000,98000
+149,2026-01-15 00:00:00,TR-20260115-00000005,Gagal,Pulsa,25000,25000,Kabupaten Sleman,Pembelian Gagal,Indosat,Pulsa 25.000,Virtual Account,Aplikasi,DI Yogyakarta,Stok produk habis,Tidak,0,25000
+150,2026-01-12 00:00:00,TR-20260112-00000009,Berhasil,Pulsa,100000,0,Deli Serdang,Pembelian Berhasil,Axis,Pulsa 100.000,Transfer Bank,Website,Sumatera Utara,-,Tidak,0,100000
+151,2026-01-25 00:00:00,TR-20260125-00000004,Berhasil,Pulsa,50000,0,Kota Jakarta Utara,Pembelian Berhasil,Axis,Pulsa 50.000,QRIS,Aplikasi,DKI Jakarta,-,Tidak,0,50000
+152,2026-01-07 00:00:00,TR-20260107-00000007,Gagal,Top Up E-Wallet,500000,500000,Kota Cirebon,Pembelian Gagal,XL,Top Up E-Wallet 500.000,QRIS,WhatsApp,Jawa Barat,Gangguan operator,Tidak,0,500000
+153,2026-01-04 00:00:00,TR-20260104-00000004,Pending,Voucher Game,10000,0,Kota Jakarta Pusat,Pembelian Pending,Smartfren,Voucher Game 10.000,E-Wallet,Aplikasi,DKI Jakarta,-,Tidak,0,10000
+154,2026-01-26 00:00:00,TR-20260126-00000006,Berhasil,Kuota,75000,0,Kota Semarang,Pembelian Berhasil,XL,Kuota 20 GB,QRIS,WhatsApp,Jawa Tengah,-,Tidak,0,75000
+155,2026-01-11 00:00:00,TR-20260111-00000007,Berhasil,Kuota,35000,0,Kota Jakarta Pusat,Pembelian Berhasil,Indosat,Kuota 5 GB,QRIS,Website,DKI Jakarta,-,Tidak,0,35000
+156,2026-01-10 00:00:00,TR-20260110-00000006,Berhasil,Token Listrik,20000,0,Semarang,Pembelian Berhasil,Indosat,Token Listrik 20.000,E-Wallet,Aplikasi,Jawa Tengah,-,Tidak,0,20000
+157,2026-01-29 00:00:00,TR-20260129-00000005,Berhasil,Pulsa,200000,0,Kota Jakarta Pusat,Pembelian Berhasil,Tri,Pulsa 200.000,QRIS,Website,DKI Jakarta,-,Iya,4000,196000
+158,2026-01-25 00:00:00,TR-20260125-00000005,Gagal,Kuota,15000,15000,Kota Surabaya,Pembelian Gagal,Telkomsel,Kuota 1 GB,Virtual Account,Agen,Jawa Timur,Timeout,Iya,0,15000
+159,2026-01-31 00:00:00,TR-20260131-00000006,Berhasil,Kuota,35000,0,Kabupaten Bandung,Pembelian Berhasil,XL,Kuota 5 GB,Transfer Bank,Agen,Jawa Barat,-,Iya,700,34300
+160,2026-01-28 00:00:00,TR-20260128-00000007,Berhasil,Kuota,75000,0,Kota Pontianak,Pembelian Berhasil,XL,Kuota 20 GB,QRIS,Aplikasi,Kalimantan Barat,-,Tidak,0,75000
+161,2026-01-16 00:00:00,TR-20260116-00000008,Berhasil,Pulsa,25000,0,Kota Bandar Lampung,Pembelian Berhasil,Telkomsel,Pulsa 25.000,E-Wallet,Aplikasi,Lampung,-,Iya,500,24500
+162,2026-01-01 00:00:00,TR-20260101-00000015,Pending,Top Up E-Wallet,50000,0,Kota Bekasi,Pembelian Pending,Telkomsel,Top Up E-Wallet 50.000,Transfer Bank,Agen,Jawa Barat,-,Tidak,0,50000
+163,2026-01-17 00:00:00,TR-20260117-00000004,Berhasil,Top Up E-Wallet,200000,0,Kota Bekasi,Pembelian Berhasil,XL,Top Up E-Wallet 200.000,QRIS,Agen,Jawa Barat,-,Iya,4000,196000
+164,2026-01-20 00:00:00,TR-20260120-00000003,Berhasil,Pulsa,100000,0,Kota Tangerang,Pembelian Berhasil,XL,Pulsa 100.000,Tunai,Aplikasi,Banten,-,Iya,2000,98000
+165,2026-01-05 00:00:00,TR-20260105-00000005,Berhasil,Pulsa,200000,0,Kota Denpasar,Pembelian Berhasil,Smartfren,Pulsa 200.000,QRIS,Aplikasi,Bali,-,Tidak,0,200000
+166,2026-01-12 00:00:00,TR-20260112-00000010,Berhasil,Token Listrik,20000,0,Kota Bandung,Pembelian Berhasil,XL,Token Listrik 20.000,QRIS,Agen,Jawa Barat,-,Iya,400,19600
+167,2026-01-24 00:00:00,TR-20260124-00000005,Berhasil,Pulsa,200000,0,Kota Jakarta Pusat,Pembelian Berhasil,Tri,Pulsa 200.000,QRIS,Aplikasi,DKI Jakarta,-,Tidak,0,200000
+168,2026-01-16 00:00:00,TR-20260116-00000009,Berhasil,Pulsa,50000,0,Kota Makassar,Pembelian Berhasil,Axis,Pulsa 50.000,Transfer Bank,Website,Sulawesi Selatan,-,Tidak,0,50000
+169,2026-01-13 00:00:00,TR-20260113-00000008,Gagal,Voucher Game,150000,150000,Semarang,Pembelian Gagal,Telkomsel,Voucher Game 150.000,E-Wallet,Aplikasi,Jawa Tengah,Saldo tidak cukup,Tidak,0,150000
+170,2026-01-02 00:00:00,TR-20260102-00000008,Berhasil,Token Listrik,50000,0,Kota Malang,Pembelian Berhasil,Indosat,Token Listrik 50.000,Tunai,Aplikasi,Jawa Timur,-,Tidak,0,50000
+171,2026-01-11 00:00:00,TR-20260111-00000008,Berhasil,Kuota,100000,0,Kota Palembang,Pembelian Berhasil,Telkomsel,Kuota 50 GB,QRIS,Aplikasi,Sumatera Selatan,-,Tidak,0,100000
+172,2026-01-23 00:00:00,TR-20260123-00000010,Berhasil,Pulsa,200000,0,Kota Tangerang,Pembelian Berhasil,Axis,Pulsa 200.000,QRIS,Aplikasi,Banten,-,Tidak,0,200000
+173,2026-01-23 00:00:00,TR-20260123-00000011,Berhasil,Token Listrik,500000,0,Kota Solo,Pembelian Berhasil,Smartfren,Token Listrik 500.000,QRIS,Aplikasi,Jawa Tengah,-,Iya,25000,475000
+174,2026-01-14 00:00:00,TR-20260114-00000006,Berhasil,Top Up E-Wallet,50000,0,Kota Jakarta Barat,Pembelian Berhasil,Indosat,Top Up E-Wallet 50.000,Transfer Bank,Agen,DKI Jakarta,-,Iya,1000,49000
+175,2026-01-17 00:00:00,TR-20260117-00000005,Berhasil,Kuota,100000,0,Deli Serdang,Pembelian Berhasil,Telkomsel,Kuota 50 GB,Transfer Bank,Aplikasi,Sumatera Utara,-,Iya,2000,98000
+176,2026-01-29 00:00:00,TR-20260129-00000006,Gagal,Kuota,100000,100000,Kota Palembang,Pembelian Gagal,Indosat,Kuota 50 GB,Virtual Account,Aplikasi,Sumatera Selatan,Nomor tidak valid,Tidak,0,100000
+177,2026-01-26 00:00:00,TR-20260126-00000007,Pending,Top Up E-Wallet,50000,0,Kota Surabaya,Pembelian Pending,Axis,Top Up E-Wallet 50.000,QRIS,Aplikasi,Jawa Timur,-,Tidak,0,50000
+178,2026-01-30 00:00:00,TR-20260130-00000006,Berhasil,Pulsa,10000,0,Kota Bekasi,Pembelian Berhasil,Indosat,Pulsa 10.000,QRIS,Agen,Jawa Barat,-,Tidak,0,10000
+179,2026-01-20 00:00:00,TR-20260120-00000004,Gagal,Voucher Game,50000,50000,Kota Depok,Pembelian Gagal,Indosat,Voucher Game 50.000,E-Wallet,Aplikasi,Jawa Barat,Saldo tidak cukup,Iya,0,50000
+180,2026-01-15 00:00:00,TR-20260115-00000006,Berhasil,Top Up E-Wallet,500000,0,Kota Jakarta Selatan,Pembelian Berhasil,XL,Top Up E-Wallet 500.000,Tunai,Aplikasi,DKI Jakarta,-,Iya,25000,475000
+181,2026-01-06 00:00:00,TR-20260106-00000003,Berhasil,Voucher Game,150000,0,Semarang,Pembelian Berhasil,Tri,Voucher Game 150.000,E-Wallet,Aplikasi,Jawa Tengah,-,Tidak,0,150000
+182,2026-01-31 00:00:00,TR-20260131-00000007,Pending,Token Listrik,200000,0,Kota Bandung,Pembelian Pending,Telkomsel,Token Listrik 200.000,Transfer Bank,Website,Jawa Barat,-,Iya,0,200000
+183,2026-01-27 00:00:00,TR-20260127-00000002,Berhasil,Voucher Game,50000,0,Kota Jakarta Utara,Pembelian Berhasil,Telkomsel,Voucher Game 50.000,Transfer Bank,Website,DKI Jakarta,-,Iya,1000,49000
+184,2026-01-12 00:00:00,TR-20260112-00000011,Berhasil,Kuota,35000,0,Kota Bandung,Pembelian Berhasil,XL,Kuota 5 GB,Transfer Bank,Website,Jawa Barat,-,Iya,700,34300
+185,2026-01-09 00:00:00,TR-20260109-00000002,Gagal,Top Up E-Wallet,500000,500000,Deli Serdang,Pembelian Gagal,Telkomsel,Top Up E-Wallet 500.000,Tunai,WhatsApp,Sumatera Utara,Stok produk habis,Iya,0,500000
+186,2026-01-05 00:00:00,TR-20260105-00000006,Berhasil,Voucher Game,10000,0,Kota Jakarta Timur,Pembelian Berhasil,Tri,Voucher Game 10.000,Transfer Bank,Website,DKI Jakarta,-,Tidak,0,10000
+187,2026-01-11 00:00:00,TR-20260111-00000009,Gagal,Pulsa,50000,50000,Kota Jakarta Selatan,Pembelian Gagal,Axis,Pulsa 50.000,QRIS,Aplikasi,DKI Jakarta,Saldo tidak cukup,Tidak,0,50000
+188,2026-01-10 00:00:00,TR-20260110-00000007,Dibatalkan,Token Listrik,500000,500000,Kota Balikpapan,Pembelian Dibatalkan,Axis,Token Listrik 500.000,Transfer Bank,Aplikasi,Kalimantan Timur,Dibatalkan pelanggan,Iya,0,500000
+189,2026-01-12 00:00:00,TR-20260112-00000012,Berhasil,Kuota,100000,0,Kota Bekasi,Pembelian Berhasil,Indosat,Kuota 50 GB,Transfer Bank,Agen,Jawa Barat,-,Tidak,0,100000
+190,2026-01-11 00:00:00,TR-20260111-00000010,Berhasil,Kuota,75000,0,Kota Solo,Pembelian Berhasil,XL,Kuota 20 GB,QRIS,WhatsApp,Jawa Tengah,-,Tidak,0,75000
+191,2026-01-13 00:00:00,TR-20260113-00000009,Gagal,Pulsa,10000,10000,Kota Makassar,Pembelian Gagal,Tri,Pulsa 10.000,Transfer Bank,Aplikasi,Sulawesi Selatan,Stok produk habis,Tidak,0,10000
+192,2026-01-07 00:00:00,TR-20260107-00000008,Berhasil,Kuota,50000,0,Kota Bogor,Pembelian Berhasil,Telkomsel,Kuota 10 GB,QRIS,Aplikasi,Jawa Barat,-,Iya,1000,49000
+193,2026-01-12 00:00:00,TR-20260112-00000013,Berhasil,Top Up E-Wallet,100000,0,Kota Bandung,Pembelian Berhasil,Smartfren,Top Up E-Wallet 100.000,QRIS,WhatsApp,Jawa Barat,-,Iya,2000,98000
+194,2026-01-15 00:00:00,TR-20260115-00000007,Dibatalkan,Top Up E-Wallet,100000,100000,Kota Surabaya,Pembelian Dibatalkan,Indosat,Top Up E-Wallet 100.000,Transfer Bank,Website,Jawa Timur,Dibatalkan pelanggan,Iya,0,100000
+195,2026-01-26 00:00:00,TR-20260126-00000008,Berhasil,Pulsa,50000,0,Kota Tangerang,Pembelian Berhasil,Indosat,Pulsa 50.000,E-Wallet,Website,Banten,-,Tidak,0,50000
+196,2026-01-27 00:00:00,TR-20260127-00000003,Berhasil,Voucher Game,50000,0,Kota Jakarta Utara,Pembelian Berhasil,XL,Voucher Game 50.000,Transfer Bank,Aplikasi,DKI Jakarta,-,Iya,1000,49000
+197,2026-01-18 00:00:00,TR-20260118-00000005,Berhasil,Token Listrik,50000,0,Deli Serdang,Pembelian Berhasil,Indosat,Token Listrik 50.000,Virtual Account,Website,Sumatera Utara,-,Iya,1000,49000
+198,2026-01-11 00:00:00,TR-20260111-00000011,Gagal,Kuota,35000,35000,Kota Surabaya,Pembelian Gagal,Telkomsel,Kuota 5 GB,QRIS,Aplikasi,Jawa Timur,Saldo tidak cukup,Tidak,0,35000
+199,2026-01-31 00:00:00,TR-20260131-00000008,Berhasil,Pulsa,25000,0,Kota Tangerang,Pembelian Berhasil,Tri,Pulsa 25.000,QRIS,Aplikasi,Banten,-,Iya,500,24500
+200,2026-01-22 00:00:00,TR-20260122-00000005,Gagal,Top Up E-Wallet,500000,500000,Kota Yogyakarta,Pembelian Gagal,Telkomsel,Top Up E-Wallet 500.000,Transfer Bank,WhatsApp,DI Yogyakarta,Stok produk habis,Tidak,0,500000
+201,2026-01-24 00:00:00,TR-20260124-00000006,Berhasil,Token Listrik,500000,0,Semarang,Pembelian Berhasil,Telkomsel,Token Listrik 500.000,QRIS,Aplikasi,Jawa Tengah,-,Iya,25000,475000
+202,2026-01-31 00:00:00,TR-20260131-00000009,Gagal,Voucher Game,50000,50000,Semarang,Pembelian Gagal,Axis,Voucher Game 50.000,QRIS,Aplikasi,Jawa Tengah,Saldo tidak cukup,Tidak,0,50000
+203,2026-01-24 00:00:00,TR-20260124-00000007,Berhasil,Top Up E-Wallet,100000,0,Kota Jakarta Selatan,Pembelian Berhasil,XL,Top Up E-Wallet 100.000,QRIS,WhatsApp,DKI Jakarta,-,Iya,2000,98000
+204,2026-01-25 00:00:00,TR-20260125-00000006,Berhasil,Token Listrik,200000,0,Kota Surabaya,Pembelian Berhasil,Axis,Token Listrik 200.000,Virtual Account,Agen,Jawa Timur,-,Tidak,0,200000
+205,2026-01-08 00:00:00,TR-20260108-00000006,Berhasil,Pulsa,200000,0,Kota Jakarta Barat,Pembelian Berhasil,Telkomsel,Pulsa 200.000,E-Wallet,WhatsApp,DKI Jakarta,-,Iya,4000,196000
+206,2026-01-03 00:00:00,TR-20260103-00000003,Berhasil,Kuota,75000,0,Kota Bogor,Pembelian Berhasil,Telkomsel,Kuota 20 GB,QRIS,Agen,Jawa Barat,-,Iya,1500,73500
+207,2026-01-23 00:00:00,TR-20260123-00000012,Berhasil,Pulsa,25000,0,Kota Bekasi,Pembelian Berhasil,Tri,Pulsa 25.000,Virtual Account,Website,Jawa Barat,-,Tidak,0,25000
+208,2026-01-03 00:00:00,TR-20260103-00000004,Berhasil,Token Listrik,50000,0,Kota Jakarta Pusat,Pembelian Berhasil,Tri,Token Listrik 50.000,Transfer Bank,Aplikasi,DKI Jakarta,-,Tidak,0,50000
+209,2026-01-02 00:00:00,TR-20260102-00000009,Berhasil,Kuota,50000,0,Kota Bandung,Pembelian Berhasil,Axis,Kuota 10 GB,Transfer Bank,Aplikasi,Jawa Barat,-,Tidak,0,50000
+210,2026-01-11 00:00:00,TR-20260111-00000012,Berhasil,Kuota,35000,0,Deli Serdang,Pembelian Berhasil,XL,Kuota 5 GB,Transfer Bank,Aplikasi,Sumatera Utara,-,Tidak,0,35000
+211,2026-01-11 00:00:00,TR-20260111-00000013,Berhasil,Kuota,100000,0,Kota Pekanbaru,Pembelian Berhasil,XL,Kuota 50 GB,Transfer Bank,Aplikasi,Riau,-,Iya,2000,98000
+212,2026-01-17 00:00:00,TR-20260117-00000006,Berhasil,Pulsa,100000,0,Kabupaten Bogor,Pembelian Berhasil,Indosat,Pulsa 100.000,QRIS,Aplikasi,Jawa Barat,-,Tidak,0,100000
+213,2026-01-18 00:00:00,TR-20260118-00000006,Berhasil,Token Listrik,200000,0,Kota Jakarta Selatan,Pembelian Berhasil,Indosat,Token Listrik 200.000,Tunai,Aplikasi,DKI Jakarta,-,Tidak,0,200000
+214,2026-01-10 00:00:00,TR-20260110-00000008,Berhasil,Pulsa,100000,0,Kota Jakarta Selatan,Pembelian Berhasil,Telkomsel,Pulsa 100.000,Transfer Bank,Website,DKI Jakarta,-,Tidak,0,100000
+215,2026-01-29 00:00:00,TR-20260129-00000007,Gagal,Kuota,75000,75000,Kota Palembang,Pembelian Gagal,Indosat,Kuota 20 GB,QRIS,Website,Sumatera Selatan,Saldo tidak cukup,Iya,0,75000
+216,2026-01-05 00:00:00,TR-20260105-00000007,Gagal,Pulsa,100000,100000,Kota Jakarta Barat,Pembelian Gagal,Telkomsel,Pulsa 100.000,E-Wallet,Agen,DKI Jakarta,Nomor tidak valid,Iya,0,100000
+217,2026-01-22 00:00:00,TR-20260122-00000006,Berhasil,Kuota,100000,0,Kota Jakarta Timur,Pembelian Berhasil,Smartfren,Kuota 50 GB,QRIS,Aplikasi,DKI Jakarta,-,Iya,2000,98000
+218,2026-01-24 00:00:00,TR-20260124-00000008,Berhasil,Voucher Game,100000,0,Kota Pekanbaru,Pembelian Berhasil,XL,Voucher Game 100.000,E-Wallet,Aplikasi,Riau,-,Tidak,0,100000
+219,2026-01-08 00:00:00,TR-20260108-00000007,Berhasil,Top Up E-Wallet,100000,0,Kota Surabaya,Pembelian Berhasil,Axis,Top Up E-Wallet 100.000,Transfer Bank,WhatsApp,Jawa Timur,-,Tidak,0,100000
+220,2026-01-30 00:00:00,TR-20260130-00000007,Berhasil,Top Up E-Wallet,100000,0,Kota Tangerang Selatan,Pembelian Berhasil,Indosat,Top Up E-Wallet 100.000,Virtual Account,Website,Banten,-,Iya,2000,98000
+221,2026-01-11 00:00:00,TR-20260111-00000014,Berhasil,Kuota,35000,0,Deli Serdang,Pembelian Berhasil,Telkomsel,Kuota 5 GB,Transfer Bank,Website,Sumatera Utara,-,Tidak,0,35000
+222,2026-01-12 00:00:00,TR-20260112-00000014,Berhasil,Kuota,75000,0,Kota Tangerang,Pembelian Berhasil,XL,Kuota 20 GB,E-Wallet,Website,Banten,-,Iya,1500,73500
+223,2026-01-10 00:00:00,TR-20260110-00000009,Berhasil,Kuota,100000,0,Kabupaten Sleman,Pembelian Berhasil,XL,Kuota 50 GB,Transfer Bank,WhatsApp,DI Yogyakarta,-,Iya,2000,98000
+224,2026-01-20 00:00:00,TR-20260120-00000005,Berhasil,Kuota,100000,0,Kota Batam,Pembelian Berhasil,XL,Kuota 50 GB,Transfer Bank,Aplikasi,Kepulauan Riau,-,Iya,2000,98000
+225,2026-01-15 00:00:00,TR-20260115-00000008,Gagal,Voucher Game,150000,150000,Kota Bogor,Pembelian Gagal,Tri,Voucher Game 150.000,E-Wallet,WhatsApp,Jawa Barat,Timeout,Tidak,0,150000
+226,2026-01-22 00:00:00,TR-20260122-00000007,Berhasil,Voucher Game,150000,0,Kota Bandar Lampung,Pembelian Berhasil,Telkomsel,Voucher Game 150.000,Transfer Bank,Aplikasi,Lampung,-,Tidak,0,150000
+227,2026-01-30 00:00:00,TR-20260130-00000008,Berhasil,Kuota,15000,0,Kota Balikpapan,Pembelian Berhasil,Smartfren,Kuota 1 GB,QRIS,Aplikasi,Kalimantan Timur,-,Tidak,0,15000
+228,2026-01-12 00:00:00,TR-20260112-00000015,Berhasil,Kuota,50000,0,Kota Palembang,Pembelian Berhasil,Indosat,Kuota 10 GB,E-Wallet,Website,Sumatera Selatan,-,Tidak,0,50000
+229,2026-01-18 00:00:00,TR-20260118-00000007,Berhasil,Top Up E-Wallet,100000,0,Kota Bandung,Pembelian Berhasil,Indosat,Top Up E-Wallet 100.000,Virtual Account,Aplikasi,Jawa Barat,-,Tidak,0,100000
+230,2026-01-20 00:00:00,TR-20260120-00000006,Berhasil,Pulsa,10000,0,Kabupaten Sleman,Pembelian Berhasil,Smartfren,Pulsa 10.000,Transfer Bank,Website,DI Yogyakarta,-,Iya,200,9800
+231,2026-01-08 00:00:00,TR-20260108-00000008,Berhasil,Pulsa,50000,0,Kota Semarang,Pembelian Berhasil,XL,Pulsa 50.000,Transfer Bank,Aplikasi,Jawa Tengah,-,Iya,1000,49000
+232,2026-01-09 00:00:00,TR-20260109-00000003,Berhasil,Pulsa,50000,0,Kota Bekasi,Pembelian Berhasil,Axis,Pulsa 50.000,Transfer Bank,Agen,Jawa Barat,-,Tidak,0,50000
+233,2026-01-22 00:00:00,TR-20260122-00000008,Berhasil,Kuota,100000,0,Kota Surabaya,Pembelian Berhasil,Indosat,Kuota 50 GB,QRIS,Agen,Jawa Timur,-,Iya,2000,98000
+234,2026-01-02 00:00:00,TR-20260102-00000010,Berhasil,Pulsa,25000,0,Kota Solo,Pembelian Berhasil,Smartfren,Pulsa 25.000,Transfer Bank,Website,Jawa Tengah,-,Iya,500,24500
+235,2026-01-19 00:00:00,TR-20260119-00000005,Dibatalkan,Voucher Game,10000,10000,Kota Tangerang,Pembelian Dibatalkan,Axis,Voucher Game 10.000,Virtual Account,Aplikasi,Banten,Dibatalkan pelanggan,Iya,0,10000
+236,2026-01-08 00:00:00,TR-20260108-00000009,Gagal,Pulsa,10000,10000,Kota Bandung,Pembelian Gagal,Indosat,Pulsa 10.000,Tunai,Aplikasi,Jawa Barat,Nomor tidak valid,Tidak,0,10000
+237,2026-01-07 00:00:00,TR-20260107-00000009,Berhasil,Kuota,100000,0,Kota Bekasi,Pembelian Berhasil,Tri,Kuota 50 GB,QRIS,Aplikasi,Jawa Barat,-,Tidak,0,100000
+238,2026-01-15 00:00:00,TR-20260115-00000009,Gagal,Pulsa,100000,100000,Deli Serdang,Pembelian Gagal,XL,Pulsa 100.000,Transfer Bank,Aplikasi,Sumatera Utara,Timeout,Iya,0,100000
+239,2026-01-08 00:00:00,TR-20260108-00000010,Berhasil,Pulsa,10000,0,Kota Bandung,Pembelian Berhasil,Telkomsel,Pulsa 10.000,Virtual Account,WhatsApp,Jawa Barat,-,Iya,200,9800
+240,2026-01-04 00:00:00,TR-20260104-00000005,Gagal,Voucher Game,100000,100000,Kota Makassar,Pembelian Gagal,XL,Voucher Game 100.000,Virtual Account,Website,Sulawesi Selatan,Stok produk habis,Iya,0,100000
+241,2026-01-25 00:00:00,TR-20260125-00000007,Pending,Pulsa,25000,0,Kota Bekasi,Pembelian Pending,Telkomsel,Pulsa 25.000,Tunai,Agen,Jawa Barat,-,Tidak,0,25000
+242,2026-01-28 00:00:00,TR-20260128-00000008,Berhasil,Voucher Game,100000,0,Kota Jakarta Selatan,Pembelian Berhasil,Telkomsel,Voucher Game 100.000,Transfer Bank,Website,DKI Jakarta,-,Iya,2000,98000
+243,2026-01-21 00:00:00,TR-20260121-00000004,Berhasil,Pulsa,100000,0,Kota Jakarta Timur,Pembelian Berhasil,XL,Pulsa 100.000,Transfer Bank,Agen,DKI Jakarta,-,Tidak,0,100000
+244,2026-01-04 00:00:00,TR-20260104-00000006,Berhasil,Voucher Game,150000,0,Kota Jakarta Pusat,Pembelian Berhasil,Smartfren,Voucher Game 150.000,QRIS,Agen,DKI Jakarta,-,Tidak,0,150000
+245,2026-01-19 00:00:00,TR-20260119-00000006,Gagal,Voucher Game,50000,50000,Kota Bandung,Pembelian Gagal,Tri,Voucher Game 50.000,QRIS,Aplikasi,Jawa Barat,Stok produk habis,Tidak,0,50000
+246,2026-01-26 00:00:00,TR-20260126-00000009,Berhasil,Top Up E-Wallet,100000,0,Kota Makassar,Pembelian Berhasil,Indosat,Top Up E-Wallet 100.000,E-Wallet,Aplikasi,Sulawesi Selatan,-,Iya,2000,98000
+247,2026-01-13 00:00:00,TR-20260113-00000010,Berhasil,Voucher Game,150000,0,Kota Makassar,Pembelian Berhasil,Telkomsel,Voucher Game 150.000,QRIS,Website,Sulawesi Selatan,-,Tidak,0,150000
+248,2026-01-19 00:00:00,TR-20260119-00000007,Berhasil,Token Listrik,100000,0,Kota Palembang,Pembelian Berhasil,Smartfren,Token Listrik 100.000,QRIS,Website,Sumatera Selatan,-,Iya,2000,98000
+249,2026-01-14 00:00:00,TR-20260114-00000007,Gagal,Kuota,50000,50000,Kabupaten Bandung,Pembelian Gagal,Axis,Kuota 10 GB,QRIS,Aplikasi,Jawa Barat,Stok produk habis,Tidak,0,50000
+250,2026-01-26 00:00:00,TR-20260126-00000010,Berhasil,Kuota,100000,0,Kota Balikpapan,Pembelian Berhasil,Indosat,Kuota 50 GB,QRIS,Website,Kalimantan Timur,-,Iya,2000,98000
+251,2026-01-13 00:00:00,TR-20260113-00000011,Berhasil,Kuota,50000,0,Kota Bandung,Pembelian Berhasil,Telkomsel,Kuota 10 GB,E-Wallet,Website,Jawa Barat,-,Tidak,0,50000
+252,2026-01-27 00:00:00,TR-20260127-00000004,Berhasil,Pulsa,10000,0,Kota Bekasi,Pembelian Berhasil,XL,Pulsa 10.000,Transfer Bank,Agen,Jawa Barat,-,Iya,200,9800
+253,2026-01-30 00:00:00,TR-20260130-00000009,Berhasil,Token Listrik,500000,0,Kota Yogyakarta,Pembelian Berhasil,Telkomsel,Token Listrik 500.000,Virtual Account,Aplikasi,DI Yogyakarta,-,Tidak,0,500000
+254,2026-01-23 00:00:00,TR-20260123-00000013,Gagal,Token Listrik,100000,100000,Kabupaten Bogor,Pembelian Gagal,Smartfren,Token Listrik 100.000,E-Wallet,Aplikasi,Jawa Barat,Stok produk habis,Iya,0,100000
+255,2026-01-16 00:00:00,TR-20260116-00000010,Berhasil,Pulsa,25000,0,Kota Palembang,Pembelian Berhasil,XL,Pulsa 25.000,E-Wallet,WhatsApp,Sumatera Selatan,-,Tidak,0,25000
+256,2026-01-02 00:00:00,TR-20260102-00000011,Berhasil,Kuota,15000,0,Deli Serdang,Pembelian Berhasil,Telkomsel,Kuota 1 GB,E-Wallet,Aplikasi,Sumatera Utara,-,Tidak,0,15000
+257,2026-01-28 00:00:00,TR-20260128-00000009,Berhasil,Voucher Game,50000,0,Kota Bekasi,Pembelian Berhasil,Smartfren,Voucher Game 50.000,Transfer Bank,Aplikasi,Jawa Barat,-,Iya,1000,49000
+258,2026-01-11 00:00:00,TR-20260111-00000015,Berhasil,Voucher Game,10000,0,Kota Bekasi,Pembelian Berhasil,Smartfren,Voucher Game 10.000,QRIS,Website,Jawa Barat,-,Iya,200,9800
+259,2026-01-01 00:00:00,TR-20260101-00000016,Berhasil,Pulsa,10000,0,Deli Serdang,Pembelian Berhasil,XL,Pulsa 10.000,QRIS,Aplikasi,Sumatera Utara,-,Iya,200,9800
+260,2026-01-31 00:00:00,TR-20260131-00000010,Berhasil,Kuota,50000,0,Deli Serdang,Pembelian Berhasil,XL,Kuota 10 GB,Transfer Bank,Aplikasi,Sumatera Utara,-,Iya,1000,49000
+261,2026-01-11 00:00:00,TR-20260111-00000016,Berhasil,Voucher Game,100000,0,Kota Surabaya,Pembelian Berhasil,Tri,Voucher Game 100.000,QRIS,Website,Jawa Timur,-,Iya,2000,98000
+262,2026-01-04 00:00:00,TR-20260104-00000007,Pending,Voucher Game,100000,0,Kota Surabaya,Pembelian Pending,Tri,Voucher Game 100.000,QRIS,Agen,Jawa Timur,-,Tidak,0,100000
+263,2026-01-02 00:00:00,TR-20260102-00000012,Berhasil,Pulsa,100000,0,Kota Denpasar,Pembelian Berhasil,Indosat,Pulsa 100.000,E-Wallet,Aplikasi,Bali,-,Tidak,0,100000
+264,2026-01-16 00:00:00,TR-20260116-00000011,Berhasil,Pulsa,200000,0,Kota Jakarta Barat,Pembelian Berhasil,XL,Pulsa 200.000,QRIS,WhatsApp,DKI Jakarta,-,Iya,4000,196000
+265,2026-01-07 00:00:00,TR-20260107-00000010,Gagal,Top Up E-Wallet,100000,100000,Kota Bandung,Pembelian Gagal,Telkomsel,Top Up E-Wallet 100.000,QRIS,Website,Jawa Barat,Saldo tidak cukup,Tidak,0,100000
+266,2026-01-01 00:00:00,TR-20260101-00000017,Berhasil,Token Listrik,500000,0,Kota Jakarta Selatan,Pembelian Berhasil,Indosat,Token Listrik 500.000,Virtual Account,Aplikasi,DKI Jakarta,-,Tidak,0,500000
+267,2026-01-20 00:00:00,TR-20260120-00000007,Berhasil,Voucher Game,100000,0,Kota Jakarta Utara,Pembelian Berhasil,Telkomsel,Voucher Game 100.000,QRIS,Agen,DKI Jakarta,-,Iya,2000,98000
+268,2026-01-11 00:00:00,TR-20260111-00000017,Berhasil,Pulsa,10000,0,Kota Batam,Pembelian Berhasil,Telkomsel,Pulsa 10.000,QRIS,Website,Kepulauan Riau,-,Tidak,0,10000
+269,2026-01-26 00:00:00,TR-20260126-00000011,Berhasil,Pulsa,200000,0,Semarang,Pembelian Berhasil,Smartfren,Pulsa 200.000,E-Wallet,Agen,Jawa Tengah,-,Iya,4000,196000
+270,2026-01-12 00:00:00,TR-20260112-00000016,Berhasil,Token Listrik,20000,0,Kota Solo,Pembelian Berhasil,Indosat,Token Listrik 20.000,QRIS,Website,Jawa Tengah,-,Iya,400,19600
+271,2026-01-15 00:00:00,TR-20260115-00000010,Gagal,Pulsa,50000,50000,Kota Bogor,Pembelian Gagal,Telkomsel,Pulsa 50.000,Virtual Account,Aplikasi,Jawa Barat,Timeout,Tidak,0,50000
+272,2026-01-13 00:00:00,TR-20260113-00000012,Berhasil,Kuota,15000,0,Kota Semarang,Pembelian Berhasil,Smartfren,Kuota 1 GB,Transfer Bank,Website,Jawa Tengah,-,Iya,300,14700
+273,2026-01-17 00:00:00,TR-20260117-00000007,Gagal,Pulsa,100000,100000,Kota Jakarta Timur,Pembelian Gagal,Indosat,Pulsa 100.000,Transfer Bank,Aplikasi,DKI Jakarta,Stok produk habis,Iya,0,100000
+274,2026-01-15 00:00:00,TR-20260115-00000011,Pending,Pulsa,25000,0,Kota Tangerang,Pembelian Pending,Axis,Pulsa 25.000,Transfer Bank,Aplikasi,Banten,-,Iya,0,25000
+275,2026-01-12 00:00:00,TR-20260112-00000017,Berhasil,Kuota,35000,0,Kota Jakarta Selatan,Pembelian Berhasil,Smartfren,Kuota 5 GB,QRIS,Agen,DKI Jakarta,-,Tidak,0,35000
+276,2026-01-31 00:00:00,TR-20260131-00000011,Berhasil,Kuota,50000,0,Kota Surabaya,Pembelian Berhasil,Indosat,Kuota 10 GB,QRIS,Agen,Jawa Timur,-,Tidak,0,50000
+277,2026-01-23 00:00:00,TR-20260123-00000014,Berhasil,Kuota,50000,0,Kota Semarang,Pembelian Berhasil,Indosat,Kuota 10 GB,QRIS,Agen,Jawa Tengah,-,Iya,1000,49000
+278,2026-01-02 00:00:00,TR-20260102-00000013,Berhasil,Kuota,50000,0,Kota Bekasi,Pembelian Berhasil,Indosat,Kuota 10 GB,QRIS,Agen,Jawa Barat,-,Tidak,0,50000
+279,2026-01-04 00:00:00,TR-20260104-00000008,Berhasil,Kuota,35000,0,Semarang,Pembelian Berhasil,Indosat,Kuota 5 GB,QRIS,Aplikasi,Jawa Tengah,-,Iya,700,34300
+280,2026-01-14 00:00:00,TR-20260114-00000008,Gagal,Kuota,15000,15000,Kota Cirebon,Pembelian Gagal,Indosat,Kuota 1 GB,Virtual Account,Aplikasi,Jawa Barat,Gangguan operator,Tidak,0,15000
+281,2026-01-25 00:00:00,TR-20260125-00000008,Berhasil,Kuota,35000,0,Kota Yogyakarta,Pembelian Berhasil,XL,Kuota 5 GB,QRIS,Aplikasi,DI Yogyakarta,-,Tidak,0,35000
+282,2026-01-08 00:00:00,TR-20260108-00000011,Berhasil,Top Up E-Wallet,50000,0,Kota Malang,Pembelian Berhasil,Smartfren,Top Up E-Wallet 50.000,Tunai,Aplikasi,Jawa Timur,-,Tidak,0,50000
+283,2026-01-17 00:00:00,TR-20260117-00000008,Berhasil,Top Up E-Wallet,200000,0,Kota Malang,Pembelian Berhasil,Telkomsel,Top Up E-Wallet 200.000,E-Wallet,Aplikasi,Jawa Timur,-,Iya,4000,196000
+284,2026-01-08 00:00:00,TR-20260108-00000012,Gagal,Top Up E-Wallet,100000,100000,Kota Malang,Pembelian Gagal,Telkomsel,Top Up E-Wallet 100.000,Tunai,Aplikasi,Jawa Timur,Saldo tidak cukup,Tidak,0,100000
+285,2026-01-26 00:00:00,TR-20260126-00000012,Berhasil,Kuota,35000,0,Kota Jakarta Selatan,Pembelian Berhasil,Telkomsel,Kuota 5 GB,Transfer Bank,Aplikasi,DKI Jakarta,-,Iya,700,34300
+286,2026-01-04 00:00:00,TR-20260104-00000009,Berhasil,Kuota,50000,0,Kota Makassar,Pembelian Berhasil,Telkomsel,Kuota 10 GB,QRIS,Aplikasi,Sulawesi Selatan,-,Iya,1000,49000
+287,2026-01-03 00:00:00,TR-20260103-00000005,Dibatalkan,Token Listrik,20000,20000,Kabupaten Sleman,Pembelian Dibatalkan,Axis,Token Listrik 20.000,QRIS,Aplikasi,DI Yogyakarta,Dibatalkan pelanggan,Iya,0,20000
+288,2026-01-20 00:00:00,TR-20260120-00000008,Dibatalkan,Top Up E-Wallet,200000,200000,Semarang,Pembelian Dibatalkan,Axis,Top Up E-Wallet 200.000,QRIS,Website,Jawa Tengah,Dibatalkan pelanggan,Tidak,0,200000
+289,2026-01-24 00:00:00,TR-20260124-00000009,Berhasil,Pulsa,10000,0,Kota Makassar,Pembelian Berhasil,Indosat,Pulsa 10.000,Tunai,Aplikasi,Sulawesi Selatan,-,Iya,200,9800
+290,2026-01-25 00:00:00,TR-20260125-00000009,Gagal,Token Listrik,20000,20000,Kota Bekasi,Pembelian Gagal,Indosat,Token Listrik 20.000,E-Wallet,Aplikasi,Jawa Barat,Timeout,Iya,0,20000
+291,2026-01-21 00:00:00,TR-20260121-00000005,Berhasil,Kuota,75000,0,Deli Serdang,Pembelian Berhasil,Telkomsel,Kuota 20 GB,Transfer Bank,Aplikasi,Sumatera Utara,-,Iya,1500,73500
+292,2026-01-04 00:00:00,TR-20260104-00000010,Pending,Voucher Game,150000,0,Kota Tangerang Selatan,Pembelian Pending,Tri,Voucher Game 150.000,E-Wallet,Website,Banten,-,Tidak,0,150000
+293,2026-01-03 00:00:00,TR-20260103-00000006,Gagal,Pulsa,100000,100000,Kota Makassar,Pembelian Gagal,Telkomsel,Pulsa 100.000,E-Wallet,Website,Sulawesi Selatan,Stok produk habis,Tidak,0,100000
+294,2026-01-29 00:00:00,TR-20260129-00000008,Berhasil,Top Up E-Wallet,50000,0,Kota Surabaya,Pembelian Berhasil,XL,Top Up E-Wallet 50.000,QRIS,Aplikasi,Jawa Timur,-,Iya,1000,49000
+295,2026-01-13 00:00:00,TR-20260113-00000013,Berhasil,Voucher Game,100000,0,Kota Jakarta Timur,Pembelian Berhasil,XL,Voucher Game 100.000,Transfer Bank,Aplikasi,DKI Jakarta,-,Iya,2000,98000
+296,2026-01-14 00:00:00,TR-20260114-00000009,Berhasil,Top Up E-Wallet,50000,0,Semarang,Pembelian Berhasil,Telkomsel,Top Up E-Wallet 50.000,QRIS,Aplikasi,Jawa Tengah,-,Tidak,0,50000
+297,2026-01-25 00:00:00,TR-20260125-00000010,Berhasil,Pulsa,100000,0,Kota Tangerang Selatan,Pembelian Berhasil,Indosat,Pulsa 100.000,Tunai,Aplikasi,Banten,-,Tidak,0,100000
+298,2026-01-02 00:00:00,TR-20260102-00000014,Berhasil,Token Listrik,50000,0,Kota Bekasi,Pembelian Berhasil,Indosat,Token Listrik 50.000,QRIS,Aplikasi,Jawa Barat,-,Tidak,0,50000
+299,2026-01-18 00:00:00,TR-20260118-00000008,Berhasil,Voucher Game,100000,0,Kota Surabaya,Pembelian Berhasil,Telkomsel,Voucher Game 100.000,Virtual Account,Website,Jawa Timur,-,Tidak,0,100000
+300,2026-01-07 00:00:00,TR-20260107-00000011,Berhasil,Kuota,35000,0,Semarang,Pembelian Berhasil,XL,Kuota 5 GB,QRIS,Agen,Jawa Tengah,-,Iya,700,34300
+301,2026-01-06 00:00:00,TR-20260106-00000004,Berhasil,Pulsa,10000,0,Kota Pontianak,Pembelian Berhasil,Axis,Pulsa 10.000,QRIS,Website,Kalimantan Barat,-,Iya,200,9800
+302,2026-01-15 00:00:00,TR-20260115-00000012,Berhasil,Kuota,35000,0,Kabupaten Sleman,Pembelian Berhasil,Telkomsel,Kuota 5 GB,QRIS,Aplikasi,DI Yogyakarta,-,Iya,700,34300
+303,2026-01-10 00:00:00,TR-20260110-00000010,Berhasil,Kuota,15000,0,Kota Surabaya,Pembelian Berhasil,Indosat,Kuota 1 GB,Virtual Account,Agen,Jawa Timur,-,Iya,300,14700
+304,2026-01-10 00:00:00,TR-20260110-00000011,Berhasil,Token Listrik,500000,0,Kota Jakarta Timur,Pembelian Berhasil,Smartfren,Token Listrik 500.000,Virtual Account,Aplikasi,DKI Jakarta,-,Tidak,0,500000
+305,2026-01-30 00:00:00,TR-20260130-00000010,Pending,Kuota,100000,0,Kota Tangerang Selatan,Pembelian Pending,Indosat,Kuota 50 GB,QRIS,Agen,Banten,-,Iya,0,100000
+306,2026-01-09 00:00:00,TR-20260109-00000004,Berhasil,Token Listrik,100000,0,Kota Bogor,Pembelian Berhasil,Axis,Token Listrik 100.000,QRIS,Agen,Jawa Barat,-,Iya,2000,98000
+307,2026-01-11 00:00:00,TR-20260111-00000018,Berhasil,Pulsa,25000,0,Kota Bandung,Pembelian Berhasil,Telkomsel,Pulsa 25.000,QRIS,Website,Jawa Barat,-,Tidak,0,25000
+308,2026-01-07 00:00:00,TR-20260107-00000012,Gagal,Top Up E-Wallet,200000,200000,Kota Makassar,Pembelian Gagal,Axis,Top Up E-Wallet 200.000,Transfer Bank,Aplikasi,Sulawesi Selatan,Nomor tidak valid,Iya,0,200000
+309,2026-01-25 00:00:00,TR-20260125-00000011,Berhasil,Kuota,35000,0,Deli Serdang,Pembelian Berhasil,XL,Kuota 5 GB,Transfer Bank,Website,Sumatera Utara,-,Iya,700,34300
+310,2026-01-04 00:00:00,TR-20260104-00000011,Berhasil,Top Up E-Wallet,500000,0,Kota Makassar,Pembelian Berhasil,Telkomsel,Top Up E-Wallet 500.000,Transfer Bank,Aplikasi,Sulawesi Selatan,-,Iya,25000,475000
+311,2026-01-28 00:00:00,TR-20260128-00000010,Berhasil,Kuota,15000,0,Kota Surabaya,Pembelian Berhasil,XL,Kuota 1 GB,QRIS,Aplikasi,Jawa Timur,-,Tidak,0,15000
+312,2026-01-11 00:00:00,TR-20260111-00000019,Berhasil,Pulsa,50000,0,Kota Jakarta Selatan,Pembelian Berhasil,XL,Pulsa 50.000,E-Wallet,Aplikasi,DKI Jakarta,-,Tidak,0,50000
+313,2026-01-25 00:00:00,TR-20260125-00000012,Gagal,Kuota,100000,100000,Semarang,Pembelian Gagal,XL,Kuota 50 GB,E-Wallet,Agen,Jawa Tengah,Gangguan operator,Iya,0,100000
+314,2026-01-10 00:00:00,TR-20260110-00000012,Berhasil,Voucher Game,100000,0,Kota Balikpapan,Pembelian Berhasil,Telkomsel,Voucher Game 100.000,Transfer Bank,Aplikasi,Kalimantan Timur,-,Iya,2000,98000
+315,2026-01-02 00:00:00,TR-20260102-00000015,Berhasil,Voucher Game,10000,0,Kota Cirebon,Pembelian Berhasil,Telkomsel,Voucher Game 10.000,Transfer Bank,WhatsApp,Jawa Barat,-,Iya,200,9800
+316,2026-01-28 00:00:00,TR-20260128-00000011,Berhasil,Kuota,75000,0,Kota Jakarta Timur,Pembelian Berhasil,Telkomsel,Kuota 20 GB,Transfer Bank,Aplikasi,DKI Jakarta,-,Iya,1500,73500
+317,2026-01-08 00:00:00,TR-20260108-00000013,Berhasil,Kuota,100000,0,Kota Jakarta Utara,Pembelian Berhasil,Tri,Kuota 50 GB,Virtual Account,Aplikasi,DKI Jakarta,-,Iya,2000,98000
+318,2026-01-22 00:00:00,TR-20260122-00000009,Dibatalkan,Kuota,35000,35000,Kota Makassar,Pembelian Dibatalkan,XL,Kuota 5 GB,E-Wallet,WhatsApp,Sulawesi Selatan,Dibatalkan sistem (duplikat),Iya,0,35000
+319,2026-01-13 00:00:00,TR-20260113-00000014,Berhasil,Kuota,75000,0,Kota Bandung,Pembelian Berhasil,Tri,Kuota 20 GB,E-Wallet,Aplikasi,Jawa Barat,-,Tidak,0,75000
+320,2026-01-21 00:00:00,TR-20260121-00000006,Berhasil,Kuota,100000,0,Kota Tangerang,Pembelian Berhasil,Tri,Kuota 50 GB,E-Wallet,Website,Banten,-,Iya,2000,98000
+321,2026-01-24 00:00:00,TR-20260124-00000010,Berhasil,Top Up E-Wallet,50000,0,Kota Denpasar,Pembelian Berhasil,Telkomsel,Top Up E-Wallet 50.000,Transfer Bank,WhatsApp,Bali,-,Tidak,0,50000
+322,2026-01-23 00:00:00,TR-20260123-00000015,Berhasil,Top Up E-Wallet,100000,0,Kota Tangerang,Pembelian Berhasil,Smartfren,Top Up E-Wallet 100.000,Transfer Bank,Agen,Banten,-,Iya,2000,98000
+323,2026-01-07 00:00:00,TR-20260107-00000013,Gagal,Voucher Game,100000,100000,Kota Bekasi,Pembelian Gagal,Smartfren,Voucher Game 100.000,QRIS,Aplikasi,Jawa Barat,Gangguan operator,Iya,0,100000
+324,2026-01-18 00:00:00,TR-20260118-00000009,Pending,Token Listrik,100000,0,Semarang,Pembelian Pending,Telkomsel,Token Listrik 100.000,E-Wallet,Website,Jawa Tengah,-,Tidak,0,100000
+325,2026-01-09 00:00:00,TR-20260109-00000005,Berhasil,Top Up E-Wallet,100000,0,Kota Jakarta Utara,Pembelian Berhasil,Indosat,Top Up E-Wallet 100.000,QRIS,Aplikasi,DKI Jakarta,-,Iya,2000,98000
+326,2026-01-21 00:00:00,TR-20260121-00000007,Berhasil,Kuota,50000,0,Kota Solo,Pembelian Berhasil,Telkomsel,Kuota 10 GB,E-Wallet,Website,Jawa Tengah,-,Iya,1000,49000
+327,2026-01-28 00:00:00,TR-20260128-00000012,Berhasil,Top Up E-Wallet,500000,0,Kabupaten Bogor,Pembelian Berhasil,Telkomsel,Top Up E-Wallet 500.000,QRIS,WhatsApp,Jawa Barat,-,Iya,25000,475000
+328,2026-01-07 00:00:00,TR-20260107-00000014,Berhasil,Kuota,50000,0,Kota Semarang,Pembelian Berhasil,XL,Kuota 10 GB,Transfer Bank,Aplikasi,Jawa Tengah,-,Iya,1000,49000
+329,2026-01-07 00:00:00,TR-20260107-00000015,Berhasil,Top Up E-Wallet,500000,0,Kota Bandar Lampung,Pembelian Berhasil,Indosat,Top Up E-Wallet 500.000,Tunai,Website,Lampung,-,Iya,25000,475000
+330,2026-01-23 00:00:00,TR-20260123-00000016,Berhasil,Token Listrik,500000,0,Kota Pontianak,Pembelian Berhasil,Telkomsel,Token Listrik 500.000,Virtual Account,WhatsApp,Kalimantan Barat,-,Tidak,0,500000
+331,2026-01-13 00:00:00,TR-20260113-00000015,Berhasil,Voucher Game,150000,0,Kota Bandung,Pembelian Berhasil,Indosat,Voucher Game 150.000,QRIS,Aplikasi,Jawa Barat,-,Tidak,0,150000
+332,2026-01-23 00:00:00,TR-20260123-00000017,Berhasil,Top Up E-Wallet,200000,0,Kota Solo,Pembelian Berhasil,Tri,Top Up E-Wallet 200.000,QRIS,Agen,Jawa Tengah,-,Tidak,0,200000
+333,2026-01-24 00:00:00,TR-20260124-00000011,Berhasil,Kuota,100000,0,Kota Depok,Pembelian Berhasil,XL,Kuota 50 GB,Virtual Account,Website,Jawa Barat,-,Iya,2000,98000
+334,2026-01-01 00:00:00,TR-20260101-00000018,Berhasil,Kuota,75000,0,Kota Surabaya,Pembelian Berhasil,Tri,Kuota 20 GB,E-Wallet,Website,Jawa Timur,-,Iya,1500,73500
+335,2026-01-15 00:00:00,TR-20260115-00000013,Berhasil,Token Listrik,500000,0,Kota Bandar Lampung,Pembelian Berhasil,Telkomsel,Token Listrik 500.000,QRIS,WhatsApp,Lampung,-,Iya,25000,475000
+336,2026-01-11 00:00:00,TR-20260111-00000020,Berhasil,Pulsa,25000,0,Kota Jakarta Pusat,Pembelian Berhasil,XL,Pulsa 25.000,E-Wallet,Aplikasi,DKI Jakarta,-,Iya,500,24500
+337,2026-01-28 00:00:00,TR-20260128-00000013,Gagal,Kuota,15000,15000,Kota Bekasi,Pembelian Gagal,Indosat,Kuota 1 GB,Transfer Bank,Aplikasi,Jawa Barat,Gangguan operator,Tidak,0,15000
+338,2026-01-18 00:00:00,TR-20260118-00000010,Berhasil,Top Up E-Wallet,200000,0,Kota Solo,Pembelian Berhasil,XL,Top Up E-Wallet 200.000,Transfer Bank,Website,Jawa Tengah,-,Tidak,0,200000
+339,2026-01-15 00:00:00,TR-20260115-00000014,Berhasil,Pulsa,10000,0,Semarang,Pembelian Berhasil,XL,Pulsa 10.000,E-Wallet,Aplikasi,Jawa Tengah,-,Tidak,0,10000
+340,2026-01-22 00:00:00,TR-20260122-00000010,Berhasil,Pulsa,25000,0,Kota Depok,Pembelian Berhasil,XL,Pulsa 25.000,QRIS,Aplikasi,Jawa Barat,-,Tidak,0,25000
+341,2026-01-05 00:00:00,TR-20260105-00000008,Berhasil,Voucher Game,150000,0,Kota Bogor,Pembelian Berhasil,Indosat,Voucher Game 150.000,QRIS,Website,Jawa Barat,-,Tidak,0,150000
+342,2026-01-19 00:00:00,TR-20260119-00000008,Berhasil,Kuota,50000,0,Kota Makassar,Pembelian Berhasil,Telkomsel,Kuota 10 GB,QRIS,Aplikasi,Sulawesi Selatan,-,Iya,1000,49000
+343,2026-01-24 00:00:00,TR-20260124-00000012,Berhasil,Kuota,50000,0,Kota Bandung,Pembelian Berhasil,Indosat,Kuota 10 GB,E-Wallet,Aplikasi,Jawa Barat,-,Tidak,0,50000
+344,2026-01-14 00:00:00,TR-20260114-00000010,Dibatalkan,Token Listrik,20000,20000,Kota Jakarta Selatan,Pembelian Dibatalkan,Telkomsel,Token Listrik 20.000,Transfer Bank,Aplikasi,DKI Jakarta,Dibatalkan pelanggan,Iya,0,20000
+345,2026-01-23 00:00:00,TR-20260123-00000018,Dibatalkan,Pulsa,100000,100000,Kota Tangerang Selatan,Pembelian Dibatalkan,Telkomsel,Pulsa 100.000,QRIS,WhatsApp,Banten,Dibatalkan pelanggan,Tidak,0,100000
+346,2026-01-29 00:00:00,TR-20260129-00000009,Berhasil,Pulsa,50000,0,Kota Tangerang Selatan,Pembelian Berhasil,Telkomsel,Pulsa 50.000,E-Wallet,Agen,Banten,-,Iya,1000,49000
+347,2026-01-27 00:00:00,TR-20260127-00000005,Berhasil,Top Up E-Wallet,200000,0,Kota Makassar,Pembelian Berhasil,XL,Top Up E-Wallet 200.000,Transfer Bank,Aplikasi,Sulawesi Selatan,-,Iya,4000,196000
+348,2026-01-12 00:00:00,TR-20260112-00000018,Gagal,Top Up E-Wallet,50000,50000,Kota Jakarta Selatan,Pembelian Gagal,XL,Top Up E-Wallet 50.000,QRIS,Aplikasi,DKI Jakarta,Nomor tidak valid,Tidak,0,50000
+349,2026-01-13 00:00:00,TR-20260113-00000016,Berhasil,Voucher Game,50000,0,Kota Cirebon,Pembelian Berhasil,Tri,Voucher Game 50.000,Virtual Account,Agen,Jawa Barat,-,Iya,1000,49000
+350,2026-01-26 00:00:00,TR-20260126-00000013,Berhasil,Pulsa,50000,0,Deli Serdang,Pembelian Berhasil,Indosat,Pulsa 50.000,Tunai,Website,Sumatera Utara,-,Tidak,0,50000
+351,2026-01-18 00:00:00,TR-20260118-00000011,Berhasil,Pulsa,10000,0,Kota Bandung,Pembelian Berhasil,Indosat,Pulsa 10.000,Transfer Bank,Aplikasi,Jawa Barat,-,Iya,200,9800
+352,2026-01-15 00:00:00,TR-20260115-00000015,Gagal,Token Listrik,20000,20000,Kota Pekanbaru,Pembelian Gagal,Tri,Token Listrik 20.000,Transfer Bank,Aplikasi,Riau,Saldo tidak cukup,Tidak,0,20000
+353,2026-01-11 00:00:00,TR-20260111-00000021,Gagal,Kuota,100000,100000,Kota Tangerang Selatan,Pembelian Gagal,XL,Kuota 50 GB,Transfer Bank,Website,Banten,Timeout,Iya,0,100000
+354,2026-01-07 00:00:00,TR-20260107-00000016,Berhasil,Pulsa,200000,0,Kota Semarang,Pembelian Berhasil,XL,Pulsa 200.000,Virtual Account,Website,Jawa Tengah,-,Tidak,0,200000
+355,2026-01-03 00:00:00,TR-20260103-00000007,Berhasil,Token Listrik,100000,0,Kota Bandung,Pembelian Berhasil,Telkomsel,Token Listrik 100.000,QRIS,Agen,Jawa Barat,-,Iya,2000,98000
+356,2026-01-07 00:00:00,TR-20260107-00000017,Gagal,Pulsa,50000,50000,Kota Bekasi,Pembelian Gagal,XL,Pulsa 50.000,QRIS,Agen,Jawa Barat,Nomor tidak valid,Tidak,0,50000
+357,2026-01-01 00:00:00,TR-20260101-00000019,Berhasil,Top Up E-Wallet,50000,0,Kota Tangerang,Pembelian Berhasil,Telkomsel,Top Up E-Wallet 50.000,Tunai,Website,Banten,-,Iya,1000,49000
+358,2026-01-03 00:00:00,TR-20260103-00000008,Berhasil,Pulsa,50000,0,Kota Jakarta Utara,Pembelian Berhasil,Tri,Pulsa 50.000,QRIS,WhatsApp,DKI Jakarta,-,Iya,1000,49000
+359,2026-01-23 00:00:00,TR-20260123-00000019,Berhasil,Voucher Game,10000,0,Kabupaten Bogor,Pembelian Berhasil,Axis,Voucher Game 10.000,QRIS,Website,Jawa Barat,-,Iya,200,9800
+360,2026-01-26 00:00:00,TR-20260126-00000014,Berhasil,Token Listrik,200000,0,Deli Serdang,Pembelian Berhasil,Tri,Token Listrik 200.000,Transfer Bank,Aplikasi,Sumatera Utara,-,Iya,4000,196000
+361,2026-01-26 00:00:00,TR-20260126-00000015,Gagal,Voucher Game,100000,100000,Semarang,Pembelian Gagal,Smartfren,Voucher Game 100.000,QRIS,WhatsApp,Jawa Tengah,Timeout,Iya,0,100000
+362,2026-01-16 00:00:00,TR-20260116-00000012,Berhasil,Top Up E-Wallet,50000,0,Kota Tangerang Selatan,Pembelian Berhasil,Telkomsel,Top Up E-Wallet 50.000,QRIS,Aplikasi,Banten,-,Tidak,0,50000
+363,2026-01-18 00:00:00,TR-20260118-00000012,Gagal,Voucher Game,150000,150000,Kota Jakarta Selatan,Pembelian Gagal,Axis,Voucher Game 150.000,Transfer Bank,Website,DKI Jakarta,Timeout,Tidak,0,150000
+364,2026-01-19 00:00:00,TR-20260119-00000009,Berhasil,Token Listrik,100000,0,Kota Jakarta Utara,Pembelian Berhasil,Tri,Token Listrik 100.000,E-Wallet,Aplikasi,DKI Jakarta,-,Iya,2000,98000
+365,2026-01-27 00:00:00,TR-20260127-00000006,Berhasil,Pulsa,200000,0,Kabupaten Bogor,Pembelian Berhasil,Telkomsel,Pulsa 200.000,Transfer Bank,Aplikasi,Jawa Barat,-,Iya,4000,196000
+366,2026-01-20 00:00:00,TR-20260120-00000009,Berhasil,Kuota,15000,0,Kota Yogyakarta,Pembelian Berhasil,Telkomsel,Kuota 1 GB,Transfer Bank,Aplikasi,DI Yogyakarta,-,Iya,300,14700
+367,2026-01-04 00:00:00,TR-20260104-00000012,Berhasil,Voucher Game,100000,0,Kota Cirebon,Pembelian Berhasil,Telkomsel,Voucher Game 100.000,Transfer Bank,Aplikasi,Jawa Barat,-,Tidak,0,100000
+368,2026-01-11 00:00:00,TR-20260111-00000022,Pending,Pulsa,10000,0,Semarang,Pembelian Pending,Axis,Pulsa 10.000,QRIS,Agen,Jawa Tengah,-,Iya,0,10000
+369,2026-01-29 00:00:00,TR-20260129-00000010,Berhasil,Token Listrik,20000,0,Kota Pontianak,Pembelian Berhasil,Telkomsel,Token Listrik 20.000,QRIS,Aplikasi,Kalimantan Barat,-,Tidak,0,20000
+370,2026-01-15 00:00:00,TR-20260115-00000016,Pending,Kuota,100000,0,Kota Bandung,Pembelian Pending,Axis,Kuota 50 GB,QRIS,Website,Jawa Barat,-,Iya,0,100000
+371,2026-01-05 00:00:00,TR-20260105-00000009,Gagal,Token Listrik,20000,20000,Kota Bandar Lampung,Pembelian Gagal,Indosat,Token Listrik 20.000,QRIS,Agen,Lampung,Nomor tidak valid,Iya,0,20000
+372,2026-01-19 00:00:00,TR-20260119-00000010,Berhasil,Top Up E-Wallet,500000,0,Kota Cirebon,Pembelian Berhasil,Tri,Top Up E-Wallet 500.000,E-Wallet,Website,Jawa Barat,-,Iya,25000,475000
+373,2026-01-05 00:00:00,TR-20260105-00000010,Gagal,Kuota,15000,15000,Deli Serdang,Pembelian Gagal,Indosat,Kuota 1 GB,Transfer Bank,Aplikasi,Sumatera Utara,Stok produk habis,Tidak,0,15000
+374,2026-01-10 00:00:00,TR-20260110-00000013,Berhasil,Top Up E-Wallet,500000,0,Kota Jakarta Timur,Pembelian Berhasil,Telkomsel,Top Up E-Wallet 500.000,Transfer Bank,Website,DKI Jakarta,-,Tidak,0,500000
+375,2026-01-03 00:00:00,TR-20260103-00000009,Berhasil,Voucher Game,150000,0,Kota Bandung,Pembelian Berhasil,Indosat,Voucher Game 150.000,QRIS,Agen,Jawa Barat,-,Tidak,0,150000
+376,2026-01-17 00:00:00,TR-20260117-00000009,Berhasil,Pulsa,100000,0,Kota Surabaya,Pembelian Berhasil,Indosat,Pulsa 100.000,Virtual Account,WhatsApp,Jawa Timur,-,Iya,2000,98000
+377,2026-01-05 00:00:00,TR-20260105-00000011,Berhasil,Top Up E-Wallet,100000,0,Kota Yogyakarta,Pembelian Berhasil,XL,Top Up E-Wallet 100.000,Transfer Bank,Agen,DI Yogyakarta,-,Iya,2000,98000
+378,2026-01-23 00:00:00,TR-20260123-00000020,Berhasil,Kuota,35000,0,Kota Bandung,Pembelian Berhasil,Axis,Kuota 5 GB,QRIS,Website,Jawa Barat,-,Tidak,0,35000
+379,2026-01-27 00:00:00,TR-20260127-00000007,Berhasil,Kuota,100000,0,Kota Jakarta Timur,Pembelian Berhasil,Telkomsel,Kuota 50 GB,Virtual Account,Aplikasi,DKI Jakarta,-,Iya,2000,98000
+380,2026-01-12 00:00:00,TR-20260112-00000019,Berhasil,Token Listrik,200000,0,Kabupaten Bandung,Pembelian Berhasil,Indosat,Token Listrik 200.000,E-Wallet,WhatsApp,Jawa Barat,-,Iya,4000,196000
+381,2026-01-01 00:00:00,TR-20260101-00000020,Gagal,Kuota,35000,35000,Kota Jakarta Selatan,Pembelian Gagal,XL,Kuota 5 GB,QRIS,Agen,DKI Jakarta,Nomor tidak valid,Iya,0,35000
+382,2026-01-27 00:00:00,TR-20260127-00000008,Berhasil,Voucher Game,50000,0,Kota Denpasar,Pembelian Berhasil,Axis,Voucher Game 50.000,E-Wallet,Website,Bali,-,Iya,1000,49000
+383,2026-01-02 00:00:00,TR-20260102-00000016,Berhasil,Kuota,75000,0,Kota Bekasi,Pembelian Berhasil,Axis,Kuota 20 GB,E-Wallet,Agen,Jawa Barat,-,Iya,1500,73500
+384,2026-01-17 00:00:00,TR-20260117-00000010,Berhasil,Kuota,15000,0,Kota Batam,Pembelian Berhasil,XL,Kuota 1 GB,E-Wallet,Website,Kepulauan Riau,-,Tidak,0,15000
+385,2026-01-28 00:00:00,TR-20260128-00000014,Pending,Pulsa,100000,0,Kota Jakarta Selatan,Pembelian Pending,Indosat,Pulsa 100.000,Tunai,Aplikasi,DKI Jakarta,-,Iya,0,100000
+386,2026-01-23 00:00:00,TR-20260123-00000021,Berhasil,Pulsa,10000,0,Kota Jakarta Selatan,Pembelian Berhasil,Telkomsel,Pulsa 10.000,E-Wallet,Agen,DKI Jakarta,-,Iya,200,9800
+387,2026-01-10 00:00:00,TR-20260110-00000014,Gagal,Voucher Game,100000,100000,Kota Jakarta Pusat,Pembelian Gagal,Axis,Voucher Game 100.000,Virtual Account,Aplikasi,DKI Jakarta,Timeout,Tidak,0,100000
+388,2026-01-02 00:00:00,TR-20260102-00000017,Pending,Token Listrik,50000,0,Kota Pekanbaru,Pembelian Pending,XL,Token Listrik 50.000,Virtual Account,Aplikasi,Riau,-,Iya,0,50000
+389,2026-01-14 00:00:00,TR-20260114-00000011,Berhasil,Pulsa,100000,0,Kota Bandung,Pembelian Berhasil,Telkomsel,Pulsa 100.000,QRIS,Website,Jawa Barat,-,Tidak,0,100000
+390,2026-01-08 00:00:00,TR-20260108-00000014,Berhasil,Kuota,100000,0,Kota Malang,Pembelian Berhasil,Axis,Kuota 50 GB,Transfer Bank,Aplikasi,Jawa Timur,-,Iya,2000,98000
+391,2026-01-20 00:00:00,TR-20260120-00000010,Gagal,Token Listrik,200000,200000,Kota Pekanbaru,Pembelian Gagal,XL,Token Listrik 200.000,QRIS,Website,Riau,Stok produk habis,Iya,0,200000
+392,2026-01-09 00:00:00,TR-20260109-00000006,Berhasil,Token Listrik,100000,0,Kota Bandung,Pembelian Berhasil,XL,Token Listrik 100.000,QRIS,Website,Jawa Barat,-,Iya,2000,98000
+393,2026-01-16 00:00:00,TR-20260116-00000013,Berhasil,Kuota,35000,0,Kota Bogor,Pembelian Berhasil,Smartfren,Kuota 5 GB,Tunai,Aplikasi,Jawa Barat,-,Iya,700,34300
+394,2026-01-20 00:00:00,TR-20260120-00000011,Berhasil,Pulsa,100000,0,Kota Bekasi,Pembelian Berhasil,Telkomsel,Pulsa 100.000,E-Wallet,Agen,Jawa Barat,-,Iya,2000,98000
+395,2026-01-13 00:00:00,TR-20260113-00000017,Berhasil,Kuota,50000,0,Kota Denpasar,Pembelian Berhasil,XL,Kuota 10 GB,QRIS,Aplikasi,Bali,-,Tidak,0,50000
+396,2026-01-22 00:00:00,TR-20260122-00000011,Berhasil,Kuota,100000,0,Deli Serdang,Pembelian Berhasil,Telkomsel,Kuota 50 GB,QRIS,Website,Sumatera Utara,-,Tidak,0,100000
+397,2026-01-06 00:00:00,TR-20260106-00000005,Berhasil,Kuota,15000,0,Semarang,Pembelian Berhasil,Indosat,Kuota 1 GB,Tunai,Website,Jawa Tengah,-,Tidak,0,15000
+398,2026-01-28 00:00:00,TR-20260128-00000015,Berhasil,Voucher Game,10000,0,Semarang,Pembelian Berhasil,Telkomsel,Voucher Game 10.000,QRIS,Agen,Jawa Tengah,-,Tidak,0,10000
+399,2026-01-16 00:00:00,TR-20260116-00000014,Berhasil,Top Up E-Wallet,200000,0,Kota Bekasi,Pembelian Berhasil,Indosat,Top Up E-Wallet 200.000,Virtual Account,Agen,Jawa Barat,-,Iya,4000,196000
+400,2026-01-13 00:00:00,TR-20260113-00000018,Berhasil,Top Up E-Wallet,500000,0,Kota Jakarta Barat,Pembelian Berhasil,Telkomsel,Top Up E-Wallet 500.000,QRIS,Website,DKI Jakarta,-,Tidak,0,500000
+401,2026-01-29 00:00:00,TR-20260129-00000011,Berhasil,Top Up E-Wallet,50000,0,Kota Jakarta Pusat,Pembelian Berhasil,Telkomsel,Top Up E-Wallet 50.000,E-Wallet,Agen,DKI Jakarta,-,Iya,1000,49000
+402,2026-01-30 00:00:00,TR-20260130-00000011,Gagal,Top Up E-Wallet,500000,500000,Kota Medan,Pembelian Gagal,Indosat,Top Up E-Wallet 500.000,QRIS,Aplikasi,Sumatera Utara,Saldo tidak cukup,Iya,0,500000
+403,2026-01-04 00:00:00,TR-20260104-00000013,Berhasil,Kuota,35000,0,Kota Semarang,Pembelian Berhasil,Smartfren,Kuota 5 GB,E-Wallet,Website,Jawa Tengah,-,Tidak,0,35000
+404,2026-01-18 00:00:00,TR-20260118-00000013,Berhasil,Kuota,35000,0,Kota Bandung,Pembelian Berhasil,Telkomsel,Kuota 5 GB,Virtual Account,Agen,Jawa Barat,-,Iya,700,34300
+405,2026-01-08 00:00:00,TR-20260108-00000015,Berhasil,Kuota,50000,0,Kota Bandung,Pembelian Berhasil,Tri,Kuota 10 GB,QRIS,WhatsApp,Jawa Barat,-,Iya,1000,49000
+406,2026-01-12 00:00:00,TR-20260112-00000020,Berhasil,Kuota,50000,0,Kota Medan,Pembelian Berhasil,Tri,Kuota 10 GB,QRIS,Website,Sumatera Utara,-,Tidak,0,50000
+407,2026-01-10 00:00:00,TR-20260110-00000015,Berhasil,Pulsa,200000,0,Kota Bandung,Pembelian Berhasil,Telkomsel,Pulsa 200.000,Transfer Bank,Aplikasi,Jawa Barat,-,Iya,4000,196000
+408,2026-01-21 00:00:00,TR-20260121-00000008,Berhasil,Pulsa,25000,0,Kota Solo,Pembelian Berhasil,Tri,Pulsa 25.000,Transfer Bank,Website,Jawa Tengah,-,Tidak,0,25000
+409,2026-01-27 00:00:00,TR-20260127-00000009,Berhasil,Pulsa,25000,0,Deli Serdang,Pembelian Berhasil,Telkomsel,Pulsa 25.000,Transfer Bank,Aplikasi,Sumatera Utara,-,Iya,500,24500
+410,2026-01-19 00:00:00,TR-20260119-00000011,Berhasil,Kuota,100000,0,Deli Serdang,Pembelian Berhasil,XL,Kuota 50 GB,QRIS,Agen,Sumatera Utara,-,Iya,2000,98000
+411,2026-01-22 00:00:00,TR-20260122-00000012,Berhasil,Voucher Game,100000,0,Kota Surabaya,Pembelian Berhasil,Telkomsel,Voucher Game 100.000,E-Wallet,Aplikasi,Jawa Timur,-,Iya,2000,98000
+412,2026-01-02 00:00:00,TR-20260102-00000018,Berhasil,Top Up E-Wallet,500000,0,Kota Makassar,Pembelian Berhasil,Tri,Top Up E-Wallet 500.000,Transfer Bank,Aplikasi,Sulawesi Selatan,-,Iya,25000,475000
+413,2026-01-29 00:00:00,TR-20260129-00000012,Berhasil,Pulsa,50000,0,Kota Jakarta Selatan,Pembelian Berhasil,XL,Pulsa 50.000,Virtual Account,Website,DKI Jakarta,-,Tidak,0,50000
+414,2026-01-04 00:00:00,TR-20260104-00000014,Dibatalkan,Pulsa,200000,200000,Kota Bandung,Pembelian Dibatalkan,XL,Pulsa 200.000,E-Wallet,Aplikasi,Jawa Barat,Dibatalkan sistem (duplikat),Iya,0,200000
+415,2026-01-22 00:00:00,TR-20260122-00000013,Berhasil,Kuota,15000,0,Kota Makassar,Pembelian Berhasil,Indosat,Kuota 1 GB,Tunai,Aplikasi,Sulawesi Selatan,-,Tidak,0,15000
+416,2026-01-17 00:00:00,TR-20260117-00000011,Berhasil,Pulsa,25000,0,Semarang,Pembelian Berhasil,Telkomsel,Pulsa 25.000,QRIS,WhatsApp,Jawa Tengah,-,Iya,500,24500
+417,2026-01-26 00:00:00,TR-20260126-00000016,Gagal,Pulsa,50000,50000,Kota Jakarta Pusat,Pembelian Gagal,Telkomsel,Pulsa 50.000,E-Wallet,Aplikasi,DKI Jakarta,Saldo tidak cukup,Iya,0,50000
+418,2026-01-13 00:00:00,TR-20260113-00000019,Berhasil,Token Listrik,200000,0,Kota Denpasar,Pembelian Berhasil,Telkomsel,Token Listrik 200.000,Tunai,Agen,Bali,-,Tidak,0,200000
+419,2026-01-19 00:00:00,TR-20260119-00000012,Berhasil,Kuota,75000,0,Kota Semarang,Pembelian Berhasil,Tri,Kuota 20 GB,QRIS,Aplikasi,Jawa Tengah,-,Tidak,0,75000
+420,2026-01-13 00:00:00,TR-20260113-00000020,Berhasil,Top Up E-Wallet,100000,0,Kota Tangerang,Pembelian Berhasil,Telkomsel,Top Up E-Wallet 100.000,QRIS,Aplikasi,Banten,-,Iya,2000,98000
+421,2026-01-28 00:00:00,TR-20260128-00000016,Berhasil,Pulsa,25000,0,Kota Medan,Pembelian Berhasil,Telkomsel,Pulsa 25.000,QRIS,Website,Sumatera Utara,-,Tidak,0,25000
+422,2026-01-20 00:00:00,TR-20260120-00000012,Berhasil,Voucher Game,10000,0,Kota Palembang,Pembelian Berhasil,Telkomsel,Voucher Game 10.000,Tunai,Website,Sumatera Selatan,-,Iya,200,9800
+423,2026-01-17 00:00:00,TR-20260117-00000012,Gagal,Voucher Game,50000,50000,Kota Cirebon,Pembelian Gagal,Telkomsel,Voucher Game 50.000,Virtual Account,Agen,Jawa Barat,Timeout,Iya,0,50000
+424,2026-01-19 00:00:00,TR-20260119-00000013,Berhasil,Kuota,15000,0,Kota Jakarta Selatan,Pembelian Berhasil,Telkomsel,Kuota 1 GB,Transfer Bank,Aplikasi,DKI Jakarta,-,Tidak,0,15000
+425,2026-01-29 00:00:00,TR-20260129-00000013,Pending,Top Up E-Wallet,200000,0,Kota Semarang,Pembelian Pending,XL,Top Up E-Wallet 200.000,Transfer Bank,Website,Jawa Tengah,-,Iya,0,200000
+426,2026-01-07 00:00:00,TR-20260107-00000018,Gagal,Token Listrik,50000,50000,Kota Jakarta Pusat,Pembelian Gagal,XL,Token Listrik 50.000,Virtual Account,Website,DKI Jakarta,Stok produk habis,Iya,0,50000
+427,2026-01-04 00:00:00,TR-20260104-00000015,Berhasil,Voucher Game,100000,0,Semarang,Pembelian Berhasil,Telkomsel,Voucher Game 100.000,QRIS,Aplikasi,Jawa Tengah,-,Iya,2000,98000
+428,2026-01-25 00:00:00,TR-20260125-00000013,Berhasil,Top Up E-Wallet,100000,0,Semarang,Pembelian Berhasil,XL,Top Up E-Wallet 100.000,E-Wallet,Agen,Jawa Tengah,-,Iya,2000,98000
+429,2026-01-15 00:00:00,TR-20260115-00000017,Berhasil,Top Up E-Wallet,50000,0,Kota Surabaya,Pembelian Berhasil,Indosat,Top Up E-Wallet 50.000,QRIS,Aplikasi,Jawa Timur,-,Tidak,0,50000
+430,2026-01-20 00:00:00,TR-20260120-00000013,Gagal,Token Listrik,500000,500000,Kota Bekasi,Pembelian Gagal,Indosat,Token Listrik 500.000,QRIS,Aplikasi,Jawa Barat,Saldo tidak cukup,Iya,0,500000
+431,2026-01-15 00:00:00,TR-20260115-00000018,Berhasil,Token Listrik,200000,0,Kota Yogyakarta,Pembelian Berhasil,Tri,Token Listrik 200.000,QRIS,Aplikasi,DI Yogyakarta,-,Iya,4000,196000
+432,2026-01-18 00:00:00,TR-20260118-00000014,Berhasil,Token Listrik,20000,0,Kota Bandar Lampung,Pembelian Berhasil,Smartfren,Token Listrik 20.000,E-Wallet,Aplikasi,Lampung,-,Tidak,0,20000
+433,2026-01-25 00:00:00,TR-20260125-00000014,Berhasil,Pulsa,10000,0,Deli Serdang,Pembelian Berhasil,Axis,Pulsa 10.000,Transfer Bank,Aplikasi,Sumatera Utara,-,Iya,200,9800
+434,2026-01-12 00:00:00,TR-20260112-00000021,Gagal,Voucher Game,150000,150000,Kota Bandung,Pembelian Gagal,XL,Voucher Game 150.000,QRIS,Agen,Jawa Barat,Saldo tidak cukup,Tidak,0,150000
+435,2026-01-19 00:00:00,TR-20260119-00000014,Berhasil,Kuota,35000,0,Kota Bandung,Pembelian Berhasil,Telkomsel,Kuota 5 GB,Transfer Bank,Aplikasi,Jawa Barat,-,Iya,700,34300
+436,2026-01-20 00:00:00,TR-20260120-00000014,Berhasil,Pulsa,200000,0,Kota Jakarta Utara,Pembelian Berhasil,XL,Pulsa 200.000,E-Wallet,Website,DKI Jakarta,-,Tidak,0,200000
+437,2026-01-18 00:00:00,TR-20260118-00000015,Berhasil,Voucher Game,100000,0,Kota Tangerang Selatan,Pembelian Berhasil,Smartfren,Voucher Game 100.000,E-Wallet,Aplikasi,Banten,-,Iya,2000,98000
+438,2026-01-11 00:00:00,TR-20260111-00000023,Berhasil,Kuota,50000,0,Kota Jakarta Utara,Pembelian Berhasil,XL,Kuota 10 GB,Virtual Account,WhatsApp,DKI Jakarta,-,Tidak,0,50000
+439,2026-01-03 00:00:00,TR-20260103-00000010,Berhasil,Pulsa,50000,0,Kota Bandung,Pembelian Berhasil,Axis,Pulsa 50.000,QRIS,Aplikasi,Jawa Barat,-,Tidak,0,50000
+440,2026-01-31 00:00:00,TR-20260131-00000012,Berhasil,Pulsa,50000,0,Kabupaten Bandung,Pembelian Berhasil,XL,Pulsa 50.000,Transfer Bank,WhatsApp,Jawa Barat,-,Iya,1000,49000
+441,2026-01-09 00:00:00,TR-20260109-00000007,Berhasil,Pulsa,100000,0,Kota Jakarta Barat,Pembelian Berhasil,Tri,Pulsa 100.000,E-Wallet,Website,DKI Jakarta,-,Iya,2000,98000
+442,2026-01-19 00:00:00,TR-20260119-00000015,Berhasil,Top Up E-Wallet,100000,0,Kota Jakarta Selatan,Pembelian Berhasil,Telkomsel,Top Up E-Wallet 100.000,E-Wallet,Website,DKI Jakarta,-,Tidak,0,100000
+443,2026-01-04 00:00:00,TR-20260104-00000016,Berhasil,Top Up E-Wallet,100000,0,Kota Jakarta Selatan,Pembelian Berhasil,XL,Top Up E-Wallet 100.000,Transfer Bank,Agen,DKI Jakarta,-,Tidak,0,100000
+444,2026-01-06 00:00:00,TR-20260106-00000006,Berhasil,Token Listrik,50000,0,Kota Surabaya,Pembelian Berhasil,Indosat,Token Listrik 50.000,QRIS,Agen,Jawa Timur,-,Iya,1000,49000
+445,2026-01-11 00:00:00,TR-20260111-00000024,Berhasil,Pulsa,200000,0,Kabupaten Bogor,Pembelian Berhasil,Smartfren,Pulsa 200.000,QRIS,Website,Jawa Barat,-,Tidak,0,200000
+446,2026-01-22 00:00:00,TR-20260122-00000014,Berhasil,Kuota,50000,0,Semarang,Pembelian Berhasil,Tri,Kuota 10 GB,Transfer Bank,Website,Jawa Tengah,-,Iya,1000,49000
+447,2026-01-17 00:00:00,TR-20260117-00000013,Berhasil,Voucher Game,150000,0,Kota Pontianak,Pembelian Berhasil,XL,Voucher Game 150.000,Virtual Account,Aplikasi,Kalimantan Barat,-,Iya,3000,147000
+448,2026-01-01 00:00:00,TR-20260101-00000021,Gagal,Kuota,35000,35000,Kota Jakarta Pusat,Pembelian Gagal,Smartfren,Kuota 5 GB,Transfer Bank,Website,DKI Jakarta,Nomor tidak valid,Tidak,0,35000
+449,2026-01-16 00:00:00,TR-20260116-00000015,Gagal,Token Listrik,100000,100000,Kota Jakarta Selatan,Pembelian Gagal,Smartfren,Token Listrik 100.000,Transfer Bank,Aplikasi,DKI Jakarta,Stok produk habis,Iya,0,100000
+450,2026-01-30 00:00:00,TR-20260130-00000012,Berhasil,Kuota,75000,0,Kota Solo,Pembelian Berhasil,Axis,Kuota 20 GB,Transfer Bank,Website,Jawa Tengah,-,Tidak,0,75000
+451,2026-01-14 00:00:00,TR-20260114-00000012,Dibatalkan,Pulsa,10000,10000,Kota Jakarta Selatan,Pembelian Dibatalkan,XL,Pulsa 10.000,Virtual Account,Website,DKI Jakarta,Dibatalkan pelanggan,Iya,0,10000
+452,2026-01-24 00:00:00,TR-20260124-00000013,Dibatalkan,Pulsa,200000,200000,Deli Serdang,Pembelian Dibatalkan,Telkomsel,Pulsa 200.000,QRIS,Aplikasi,Sumatera Utara,Dibatalkan pelanggan,Iya,0,200000
+453,2026-01-26 00:00:00,TR-20260126-00000017,Pending,Token Listrik,20000,0,Deli Serdang,Pembelian Pending,Tri,Token Listrik 20.000,Transfer Bank,Aplikasi,Sumatera Utara,-,Tidak,0,20000
+454,2026-01-18 00:00:00,TR-20260118-00000016,Berhasil,Pulsa,25000,0,Kota Tangerang,Pembelian Berhasil,Telkomsel,Pulsa 25.000,Virtual Account,Aplikasi,Banten,-,Iya,500,24500
+455,2026-01-10 00:00:00,TR-20260110-00000016,Berhasil,Pulsa,25000,0,Kota Jakarta Pusat,Pembelian Berhasil,XL,Pulsa 25.000,Virtual Account,Aplikasi,DKI Jakarta,-,Tidak,0,25000
+456,2026-01-08 00:00:00,TR-20260108-00000016,Berhasil,Voucher Game,10000,0,Kabupaten Bandung,Pembelian Berhasil,Telkomsel,Voucher Game 10.000,QRIS,Agen,Jawa Barat,-,Iya,200,9800
+457,2026-01-30 00:00:00,TR-20260130-00000013,Berhasil,Top Up E-Wallet,500000,0,Kota Bandung,Pembelian Berhasil,Indosat,Top Up E-Wallet 500.000,Transfer Bank,Agen,Jawa Barat,-,Tidak,0,500000
+458,2026-01-11 00:00:00,TR-20260111-00000025,Berhasil,Pulsa,25000,0,Semarang,Pembelian Berhasil,Telkomsel,Pulsa 25.000,QRIS,Aplikasi,Jawa Tengah,-,Tidak,0,25000
+459,2026-01-23 00:00:00,TR-20260123-00000022,Berhasil,Token Listrik,100000,0,Kota Jakarta Pusat,Pembelian Berhasil,Axis,Token Listrik 100.000,E-Wallet,Website,DKI Jakarta,-,Tidak,0,100000
+460,2026-01-28 00:00:00,TR-20260128-00000017,Berhasil,Kuota,35000,0,Kabupaten Sleman,Pembelian Berhasil,Telkomsel,Kuota 5 GB,QRIS,Aplikasi,DI Yogyakarta,-,Tidak,0,35000
+461,2026-01-06 00:00:00,TR-20260106-00000007,Berhasil,Kuota,100000,0,Semarang,Pembelian Berhasil,Indosat,Kuota 50 GB,E-Wallet,WhatsApp,Jawa Tengah,-,Iya,2000,98000
+462,2026-01-09 00:00:00,TR-20260109-00000008,Berhasil,Token Listrik,50000,0,Kota Pekanbaru,Pembelian Berhasil,XL,Token Listrik 50.000,QRIS,Website,Riau,-,Tidak,0,50000
+463,2026-01-20 00:00:00,TR-20260120-00000015,Berhasil,Pulsa,100000,0,Kota Cirebon,Pembelian Berhasil,Axis,Pulsa 100.000,E-Wallet,Aplikasi,Jawa Barat,-,Iya,2000,98000
+464,2026-01-11 00:00:00,TR-20260111-00000026,Berhasil,Voucher Game,100000,0,Kota Malang,Pembelian Berhasil,Axis,Voucher Game 100.000,Transfer Bank,Aplikasi,Jawa Timur,-,Iya,2000,98000
+465,2026-01-03 00:00:00,TR-20260103-00000011,Gagal,Token Listrik,20000,20000,Kota Semarang,Pembelian Gagal,Telkomsel,Token Listrik 20.000,Transfer Bank,Website,Jawa Tengah,Saldo tidak cukup,Iya,0,20000
+466,2026-01-24 00:00:00,TR-20260124-00000014,Berhasil,Top Up E-Wallet,100000,0,Kota Makassar,Pembelian Berhasil,Smartfren,Top Up E-Wallet 100.000,Virtual Account,Aplikasi,Sulawesi Selatan,-,Tidak,0,100000
+467,2026-01-14 00:00:00,TR-20260114-00000013,Berhasil,Voucher Game,100000,0,Kota Malang,Pembelian Berhasil,XL,Voucher Game 100.000,E-Wallet,Aplikasi,Jawa Timur,-,Tidak,0,100000
+468,2026-01-31 00:00:00,TR-20260131-00000013,Pending,Kuota,35000,0,Kota Jakarta Timur,Pembelian Pending,Telkomsel,Kuota 5 GB,QRIS,Aplikasi,DKI Jakarta,-,Iya,0,35000
+469,2026-01-09 00:00:00,TR-20260109-00000009,Pending,Kuota,100000,0,Kabupaten Bandung,Pembelian Pending,Telkomsel,Kuota 50 GB,Tunai,Website,Jawa Barat,-,Tidak,0,100000
+470,2026-01-24 00:00:00,TR-20260124-00000015,Berhasil,Pulsa,25000,0,Kota Bandung,Pembelian Berhasil,Axis,Pulsa 25.000,QRIS,Aplikasi,Jawa Barat,-,Tidak,0,25000
+471,2026-01-30 00:00:00,TR-20260130-00000014,Gagal,Token Listrik,200000,200000,Kabupaten Sleman,Pembelian Gagal,Smartfren,Token Listrik 200.000,Transfer Bank,Aplikasi,DI Yogyakarta,Saldo tidak cukup,Tidak,0,200000
+472,2026-01-04 00:00:00,TR-20260104-00000017,Berhasil,Token Listrik,100000,0,Kota Depok,Pembelian Berhasil,Tri,Token Listrik 100.000,QRIS,WhatsApp,Jawa Barat,-,Tidak,0,100000
+473,2026-01-23 00:00:00,TR-20260123-00000023,Berhasil,Pulsa,10000,0,Kota Bekasi,Pembelian Berhasil,Smartfren,Pulsa 10.000,QRIS,Website,Jawa Barat,-,Iya,200,9800
+474,2026-01-13 00:00:00,TR-20260113-00000021,Berhasil,Kuota,50000,0,Kota Depok,Pembelian Berhasil,Telkomsel,Kuota 10 GB,E-Wallet,Website,Jawa Barat,-,Iya,1000,49000
+475,2026-01-05 00:00:00,TR-20260105-00000012,Berhasil,Token Listrik,200000,0,Kota Jakarta Utara,Pembelian Berhasil,Indosat,Token Listrik 200.000,QRIS,Agen,DKI Jakarta,-,Tidak,0,200000
+476,2026-01-30 00:00:00,TR-20260130-00000015,Berhasil,Token Listrik,200000,0,Kota Depok,Pembelian Berhasil,Smartfren,Token Listrik 200.000,QRIS,Aplikasi,Jawa Barat,-,Tidak,0,200000
+477,2026-01-11 00:00:00,TR-20260111-00000027,Berhasil,Token Listrik,50000,0,Deli Serdang,Pembelian Berhasil,XL,Token Listrik 50.000,Transfer Bank,Agen,Sumatera Utara,-,Tidak,0,50000
+478,2026-01-28 00:00:00,TR-20260128-00000018,Berhasil,Voucher Game,150000,0,Kota Bekasi,Pembelian Berhasil,Tri,Voucher Game 150.000,QRIS,Aplikasi,Jawa Barat,-,Tidak,0,150000
+479,2026-01-25 00:00:00,TR-20260125-00000015,Dibatalkan,Kuota,35000,35000,Kota Makassar,Pembelian Dibatalkan,Axis,Kuota 5 GB,QRIS,Aplikasi,Sulawesi Selatan,Dibatalkan sistem (duplikat),Tidak,0,35000
+480,2026-01-30 00:00:00,TR-20260130-00000016,Berhasil,Token Listrik,500000,0,Kota Bandar Lampung,Pembelian Berhasil,Smartfren,Token Listrik 500.000,Transfer Bank,WhatsApp,Lampung,-,Iya,25000,475000
+481,2026-01-11 00:00:00,TR-20260111-00000028,Berhasil,Kuota,35000,0,Kota Depok,Pembelian Berhasil,Axis,Kuota 5 GB,QRIS,Agen,Jawa Barat,-,Iya,700,34300
+482,2026-01-15 00:00:00,TR-20260115-00000019,Berhasil,Pulsa,50000,0,Kota Bandung,Pembelian Berhasil,Tri,Pulsa 50.000,Transfer Bank,Aplikasi,Jawa Barat,-,Tidak,0,50000
+483,2026-01-10 00:00:00,TR-20260110-00000017,Berhasil,Kuota,50000,0,Semarang,Pembelian Berhasil,Telkomsel,Kuota 10 GB,QRIS,Website,Jawa Tengah,-,Iya,1000,49000
+484,2026-01-06 00:00:00,TR-20260106-00000008,Berhasil,Kuota,75000,0,Kota Semarang,Pembelian Berhasil,Smartfren,Kuota 20 GB,Transfer Bank,Aplikasi,Jawa Tengah,-,Iya,1500,73500
+485,2026-01-27 00:00:00,TR-20260127-00000010,Berhasil,Pulsa,50000,0,Kota Malang,Pembelian Berhasil,Telkomsel,Pulsa 50.000,E-Wallet,Website,Jawa Timur,-,Tidak,0,50000
+486,2026-01-20 00:00:00,TR-20260120-00000016,Berhasil,Pulsa,50000,0,Kabupaten Bogor,Pembelian Berhasil,Telkomsel,Pulsa 50.000,QRIS,Aplikasi,Jawa Barat,-,Tidak,0,50000
+487,2026-01-14 00:00:00,TR-20260114-00000014,Berhasil,Pulsa,10000,0,Kota Pontianak,Pembelian Berhasil,XL,Pulsa 10.000,QRIS,Aplikasi,Kalimantan Barat,-,Iya,200,9800
+488,2026-01-24 00:00:00,TR-20260124-00000016,Berhasil,Kuota,15000,0,Kota Bekasi,Pembelian Berhasil,Telkomsel,Kuota 1 GB,E-Wallet,Aplikasi,Jawa Barat,-,Tidak,0,15000
+489,2026-01-23 00:00:00,TR-20260123-00000024,Berhasil,Top Up E-Wallet,100000,0,Kota Palembang,Pembelian Berhasil,XL,Top Up E-Wallet 100.000,Transfer Bank,Website,Sumatera Selatan,-,Iya,2000,98000
+490,2026-01-02 00:00:00,TR-20260102-00000019,Pending,Kuota,50000,0,Kota Bekasi,Pembelian Pending,Smartfren,Kuota 10 GB,QRIS,Aplikasi,Jawa Barat,-,Iya,0,50000
+491,2026-01-24 00:00:00,TR-20260124-00000017,Berhasil,Kuota,75000,0,Kota Bekasi,Pembelian Berhasil,Telkomsel,Kuota 20 GB,Tunai,Aplikasi,Jawa Barat,-,Iya,1500,73500
+492,2026-01-29 00:00:00,TR-20260129-00000014,Berhasil,Voucher Game,100000,0,Kota Jakarta Timur,Pembelian Berhasil,Indosat,Voucher Game 100.000,QRIS,Aplikasi,DKI Jakarta,-,Tidak,0,100000
+493,2026-01-31 00:00:00,TR-20260131-00000014,Berhasil,Voucher Game,50000,0,Kota Pontianak,Pembelian Berhasil,Indosat,Voucher Game 50.000,QRIS,Agen,Kalimantan Barat,-,Tidak,0,50000
+494,2026-01-02 00:00:00,TR-20260102-00000020,Gagal,Voucher Game,50000,50000,Kota Solo,Pembelian Gagal,Telkomsel,Voucher Game 50.000,QRIS,Website,Jawa Tengah,Saldo tidak cukup,Iya,0,50000
+495,2026-01-28 00:00:00,TR-20260128-00000019,Berhasil,Token Listrik,100000,0,Kota Medan,Pembelian Berhasil,Telkomsel,Token Listrik 100.000,E-Wallet,Agen,Sumatera Utara,-,Iya,2000,98000
+496,2026-01-20 00:00:00,TR-20260120-00000017,Berhasil,Kuota,35000,0,Kabupaten Sleman,Pembelian Berhasil,XL,Kuota 5 GB,QRIS,Aplikasi,DI Yogyakarta,-,Tidak,0,35000
+497,2026-01-10 00:00:00,TR-20260110-00000018,Berhasil,Token Listrik,50000,0,Kota Semarang,Pembelian Berhasil,XL,Token Listrik 50.000,Transfer Bank,Website,Jawa Tengah,-,Iya,1000,49000
+498,2026-01-14 00:00:00,TR-20260114-00000015,Berhasil,Kuota,50000,0,Kota Jakarta Utara,Pembelian Berhasil,XL,Kuota 10 GB,Transfer Bank,Website,DKI Jakarta,-,Tidak,0,50000
+499,2026-01-07 00:00:00,TR-20260107-00000019,Berhasil,Kuota,75000,0,Kota Denpasar,Pembelian Berhasil,Indosat,Kuota 20 GB,Virtual Account,Aplikasi,Bali,-,Tidak,0,75000
+500,2026-01-05 00:00:00,TR-20260105-00000013,Gagal,Top Up E-Wallet,50000,50000,Kota Depok,Pembelian Gagal,Tri,Top Up E-Wallet 50.000,Tunai,Website,Jawa Barat,Stok produk habis,Tidak,0,50000
+501,2026-01-24 00:00:00,TR-20260124-00000018,Berhasil,Pulsa,50000,0,Kota Jakarta Timur,Pembelian Berhasil,Telkomsel,Pulsa 50.000,QRIS,Aplikasi,DKI Jakarta,-,Iya,1000,49000
+502,2026-01-28 00:00:00,TR-20260128-00000020,Berhasil,Kuota,50000,0,Kabupaten Sleman,Pembelian Berhasil,Indosat,Kuota 10 GB,QRIS,Agen,DI Yogyakarta,-,Tidak,0,50000
+503,2026-01-02 00:00:00,TR-20260102-00000021,Gagal,Voucher Game,150000,150000,Kabupaten Sleman,Pembelian Gagal,XL,Voucher Game 150.000,E-Wallet,Website,DI Yogyakarta,Stok produk habis,Iya,0,150000
+504,2026-01-30 00:00:00,TR-20260130-00000017,Berhasil,Kuota,100000,0,Semarang,Pembelian Berhasil,Telkomsel,Kuota 50 GB,Transfer Bank,WhatsApp,Jawa Tengah,-,Iya,2000,98000
+505,2026-01-03 00:00:00,TR-20260103-00000012,Gagal,Kuota,75000,75000,Kota Bogor,Pembelian Gagal,Telkomsel,Kuota 20 GB,QRIS,Website,Jawa Barat,Nomor tidak valid,Iya,0,75000
+506,2026-01-05 00:00:00,TR-20260105-00000014,Berhasil,Pulsa,10000,0,Kota Cirebon,Pembelian Berhasil,XL,Pulsa 10.000,Transfer Bank,Website,Jawa Barat,-,Iya,200,9800
+507,2026-01-09 00:00:00,TR-20260109-00000010,Berhasil,Pulsa,10000,0,Kota Jakarta Selatan,Pembelian Berhasil,Axis,Pulsa 10.000,E-Wallet,Aplikasi,DKI Jakarta,-,Tidak,0,10000
+508,2026-01-10 00:00:00,TR-20260110-00000019,Berhasil,Kuota,50000,0,Kota Jakarta Selatan,Pembelian Berhasil,XL,Kuota 10 GB,QRIS,Aplikasi,DKI Jakarta,-,Tidak,0,50000
+509,2026-01-27 00:00:00,TR-20260127-00000011,Berhasil,Pulsa,25000,0,Kabupaten Bogor,Pembelian Berhasil,Tri,Pulsa 25.000,Transfer Bank,Aplikasi,Jawa Barat,-,Tidak,0,25000
+510,2026-01-31 00:00:00,TR-20260131-00000015,Berhasil,Pulsa,100000,0,Deli Serdang,Pembelian Berhasil,XL,Pulsa 100.000,Transfer Bank,Aplikasi,Sumatera Utara,-,Tidak,0,100000
+511,2026-01-12 00:00:00,TR-20260112-00000022,Berhasil,Top Up E-Wallet,100000,0,Kabupaten Sleman,Pembelian Berhasil,Indosat,Top Up E-Wallet 100.000,Transfer Bank,Agen,DI Yogyakarta,-,Iya,2000,98000
+512,2026-01-03 00:00:00,TR-20260103-00000013,Pending,Pulsa,25000,0,Kota Bandung,Pembelian Pending,Indosat,Pulsa 25.000,E-Wallet,Aplikasi,Jawa Barat,-,Tidak,0,25000
+513,2026-01-15 00:00:00,TR-20260115-00000020,Berhasil,Top Up E-Wallet,200000,0,Kota Tangerang Selatan,Pembelian Berhasil,XL,Top Up E-Wallet 200.000,E-Wallet,Aplikasi,Banten,-,Iya,4000,196000
+514,2026-01-14 00:00:00,TR-20260114-00000016,Berhasil,Pulsa,25000,0,Kota Cirebon,Pembelian Berhasil,Telkomsel,Pulsa 25.000,Tunai,Website,Jawa Barat,-,Iya,500,24500
+515,2026-01-06 00:00:00,TR-20260106-00000009,Berhasil,Pulsa,25000,0,Kota Batam,Pembelian Berhasil,Telkomsel,Pulsa 25.000,QRIS,Website,Kepulauan Riau,-,Iya,500,24500
+516,2026-01-20 00:00:00,TR-20260120-00000018,Berhasil,Voucher Game,150000,0,Kota Jakarta Timur,Pembelian Berhasil,Indosat,Voucher Game 150.000,QRIS,Agen,DKI Jakarta,-,Iya,3000,147000
+517,2026-01-01 00:00:00,TR-20260101-00000022,Berhasil,Voucher Game,50000,0,Kota Makassar,Pembelian Berhasil,Indosat,Voucher Game 50.000,E-Wallet,Aplikasi,Sulawesi Selatan,-,Tidak,0,50000
+518,2026-01-20 00:00:00,TR-20260120-00000019,Pending,Top Up E-Wallet,50000,0,Kota Surabaya,Pembelian Pending,Telkomsel,Top Up E-Wallet 50.000,QRIS,Aplikasi,Jawa Timur,-,Iya,0,50000
+519,2026-01-18 00:00:00,TR-20260118-00000017,Berhasil,Pulsa,200000,0,Kota Jakarta Barat,Pembelian Berhasil,Indosat,Pulsa 200.000,QRIS,Aplikasi,DKI Jakarta,-,Tidak,0,200000
+520,2026-01-25 00:00:00,TR-20260125-00000016,Berhasil,Pulsa,10000,0,Deli Serdang,Pembelian Berhasil,Tri,Pulsa 10.000,QRIS,Website,Sumatera Utara,-,Tidak,0,10000
+521,2026-01-19 00:00:00,TR-20260119-00000016,Berhasil,Pulsa,200000,0,Kota Jakarta Timur,Pembelian Berhasil,XL,Pulsa 200.000,QRIS,Aplikasi,DKI Jakarta,-,Tidak,0,200000
+522,2026-01-07 00:00:00,TR-20260107-00000020,Berhasil,Pulsa,10000,0,Kabupaten Bandung,Pembelian Berhasil,Tri,Pulsa 10.000,QRIS,Aplikasi,Jawa Barat,-,Tidak,0,10000
+523,2026-01-27 00:00:00,TR-20260127-00000012,Pending,Pulsa,200000,0,Kota Batam,Pembelian Pending,Telkomsel,Pulsa 200.000,QRIS,Aplikasi,Kepulauan Riau,-,Iya,0,200000
+524,2026-01-21 00:00:00,TR-20260121-00000009,Pending,Kuota,35000,0,Kota Bekasi,Pembelian Pending,Axis,Kuota 5 GB,QRIS,Aplikasi,Jawa Barat,-,Tidak,0,35000
+525,2026-01-01 00:00:00,TR-20260101-00000023,Berhasil,Kuota,50000,0,Kota Jakarta Timur,Pembelian Berhasil,Indosat,Kuota 10 GB,QRIS,Agen,DKI Jakarta,-,Tidak,0,50000
+526,2026-01-15 00:00:00,TR-20260115-00000021,Pending,Kuota,35000,0,Kota Bandung,Pembelian Pending,XL,Kuota 5 GB,Transfer Bank,Agen,Jawa Barat,-,Iya,0,35000
+527,2026-01-17 00:00:00,TR-20260117-00000014,Berhasil,Top Up E-Wallet,50000,0,Kota Palembang,Pembelian Berhasil,Telkomsel,Top Up E-Wallet 50.000,Transfer Bank,Aplikasi,Sumatera Selatan,-,Tidak,0,50000
+528,2026-01-16 00:00:00,TR-20260116-00000016,Berhasil,Voucher Game,50000,0,Semarang,Pembelian Berhasil,Indosat,Voucher Game 50.000,Transfer Bank,Aplikasi,Jawa Tengah,-,Iya,1000,49000
+529,2026-01-09 00:00:00,TR-20260109-00000011,Berhasil,Voucher Game,50000,0,Kabupaten Bogor,Pembelian Berhasil,Tri,Voucher Game 50.000,E-Wallet,Aplikasi,Jawa Barat,-,Tidak,0,50000
+530,2026-01-19 00:00:00,TR-20260119-00000017,Berhasil,Kuota,75000,0,Kota Malang,Pembelian Berhasil,Tri,Kuota 20 GB,QRIS,Website,Jawa Timur,-,Tidak,0,75000
+531,2026-01-17 00:00:00,TR-20260117-00000015,Pending,Token Listrik,200000,0,Kota Malang,Pembelian Pending,XL,Token Listrik 200.000,QRIS,WhatsApp,Jawa Timur,-,Tidak,0,200000
+532,2026-01-28 00:00:00,TR-20260128-00000021,Berhasil,Token Listrik,200000,0,Kota Malang,Pembelian Berhasil,Telkomsel,Token Listrik 200.000,QRIS,Aplikasi,Jawa Timur,-,Tidak,0,200000
+533,2026-01-24 00:00:00,TR-20260124-00000019,Berhasil,Pulsa,200000,0,Kota Makassar,Pembelian Berhasil,Telkomsel,Pulsa 200.000,E-Wallet,Website,Sulawesi Selatan,-,Iya,4000,196000
+534,2026-01-24 00:00:00,TR-20260124-00000020,Berhasil,Token Listrik,50000,0,Kota Depok,Pembelian Berhasil,XL,Token Listrik 50.000,E-Wallet,Website,Jawa Barat,-,Iya,1000,49000
+535,2026-01-07 00:00:00,TR-20260107-00000021,Berhasil,Voucher Game,150000,0,Kota Bekasi,Pembelian Berhasil,Telkomsel,Voucher Game 150.000,QRIS,Agen,Jawa Barat,-,Tidak,0,150000
+536,2026-01-29 00:00:00,TR-20260129-00000015,Gagal,Voucher Game,10000,10000,Kabupaten Sleman,Pembelian Gagal,Indosat,Voucher Game 10.000,Transfer Bank,Website,DI Yogyakarta,Saldo tidak cukup,Iya,0,10000
+537,2026-01-16 00:00:00,TR-20260116-00000017,Berhasil,Token Listrik,100000,0,Deli Serdang,Pembelian Berhasil,XL,Token Listrik 100.000,Transfer Bank,Aplikasi,Sumatera Utara,-,Tidak,0,100000
+538,2026-01-11 00:00:00,TR-20260111-00000029,Berhasil,Kuota,15000,0,Kota Yogyakarta,Pembelian Berhasil,XL,Kuota 1 GB,QRIS,Aplikasi,DI Yogyakarta,-,Tidak,0,15000
+539,2026-01-12 00:00:00,TR-20260112-00000023,Berhasil,Voucher Game,10000,0,Kota Pekanbaru,Pembelian Berhasil,Indosat,Voucher Game 10.000,E-Wallet,Aplikasi,Riau,-,Iya,200,9800
+540,2026-01-22 00:00:00,TR-20260122-00000015,Berhasil,Voucher Game,10000,0,Kota Palembang,Pembelian Berhasil,XL,Voucher Game 10.000,Virtual Account,Agen,Sumatera Selatan,-,Iya,200,9800
+541,2026-01-20 00:00:00,TR-20260120-00000020,Berhasil,Token Listrik,20000,0,Kota Bandar Lampung,Pembelian Berhasil,Indosat,Token Listrik 20.000,Tunai,Aplikasi,Lampung,-,Tidak,0,20000
+542,2026-01-31 00:00:00,TR-20260131-00000016,Berhasil,Pulsa,200000,0,Kota Bekasi,Pembelian Berhasil,XL,Pulsa 200.000,QRIS,WhatsApp,Jawa Barat,-,Tidak,0,200000
+543,2026-01-20 00:00:00,TR-20260120-00000021,Berhasil,Token Listrik,100000,0,Kota Yogyakarta,Pembelian Berhasil,Telkomsel,Token Listrik 100.000,Transfer Bank,Agen,DI Yogyakarta,-,Tidak,0,100000
+544,2026-01-01 00:00:00,TR-20260101-00000024,Berhasil,Token Listrik,50000,0,Kabupaten Sleman,Pembelian Berhasil,Telkomsel,Token Listrik 50.000,Tunai,Website,DI Yogyakarta,-,Tidak,0,50000
+545,2026-01-09 00:00:00,TR-20260109-00000012,Pending,Pulsa,50000,0,Kota Pontianak,Pembelian Pending,Telkomsel,Pulsa 50.000,Transfer Bank,Website,Kalimantan Barat,-,Iya,0,50000
+546,2026-01-02 00:00:00,TR-20260102-00000022,Berhasil,Pulsa,50000,0,Kota Jakarta Selatan,Pembelian Berhasil,Axis,Pulsa 50.000,Virtual Account,Agen,DKI Jakarta,-,Tidak,0,50000
+547,2026-01-15 00:00:00,TR-20260115-00000022,Berhasil,Pulsa,25000,0,Kota Balikpapan,Pembelian Berhasil,Telkomsel,Pulsa 25.000,Virtual Account,Aplikasi,Kalimantan Timur,-,Tidak,0,25000
+548,2026-01-19 00:00:00,TR-20260119-00000018,Berhasil,Pulsa,25000,0,Kota Makassar,Pembelian Berhasil,Tri,Pulsa 25.000,Virtual Account,Website,Sulawesi Selatan,-,Tidak,0,25000
+549,2026-01-06 00:00:00,TR-20260106-00000010,Dibatalkan,Kuota,100000,100000,Kota Jakarta Selatan,Pembelian Dibatalkan,Tri,Kuota 50 GB,Virtual Account,Aplikasi,DKI Jakarta,Dibatalkan sistem (duplikat),Tidak,0,100000
+550,2026-01-30 00:00:00,TR-20260130-00000018,Berhasil,Pulsa,100000,0,Kota Bekasi,Pembelian Berhasil,Telkomsel,Pulsa 100.000,E-Wallet,Website,Jawa Barat,-,Tidak,0,100000
+551,2026-01-07 00:00:00,TR-20260107-00000022,Berhasil,Top Up E-Wallet,200000,0,Kota Depok,Pembelian Berhasil,XL,Top Up E-Wallet 200.000,Transfer Bank,WhatsApp,Jawa Barat,-,Tidak,0,200000
+552,2026-01-07 00:00:00,TR-20260107-00000023,Berhasil,Kuota,50000,0,Kota Bekasi,Pembelian Berhasil,Indosat,Kuota 10 GB,QRIS,Aplikasi,Jawa Barat,-,Tidak,0,50000
+553,2026-01-17 00:00:00,TR-20260117-00000016,Berhasil,Kuota,50000,0,Kabupaten Bogor,Pembelian Berhasil,Telkomsel,Kuota 10 GB,E-Wallet,WhatsApp,Jawa Barat,-,Tidak,0,50000
+554,2026-01-19 00:00:00,TR-20260119-00000019,Gagal,Voucher Game,100000,100000,Kota Makassar,Pembelian Gagal,Telkomsel,Voucher Game 100.000,QRIS,Agen,Sulawesi Selatan,Stok produk habis,Tidak,0,100000
+555,2026-01-05 00:00:00,TR-20260105-00000015,Berhasil,Kuota,100000,0,Kota Pekanbaru,Pembelian Berhasil,Tri,Kuota 50 GB,QRIS,Website,Riau,-,Tidak,0,100000
+556,2026-01-21 00:00:00,TR-20260121-00000010,Berhasil,Pulsa,50000,0,Kota Bandung,Pembelian Berhasil,Indosat,Pulsa 50.000,QRIS,Aplikasi,Jawa Barat,-,Tidak,0,50000
+557,2026-01-27 00:00:00,TR-20260127-00000013,Berhasil,Voucher Game,50000,0,Kota Jakarta Pusat,Pembelian Berhasil,XL,Voucher Game 50.000,Transfer Bank,Aplikasi,DKI Jakarta,-,Iya,1000,49000
+558,2026-01-26 00:00:00,TR-20260126-00000018,Berhasil,Kuota,75000,0,Kota Jakarta Utara,Pembelian Berhasil,Telkomsel,Kuota 20 GB,Virtual Account,WhatsApp,DKI Jakarta,-,Tidak,0,75000
+559,2026-01-21 00:00:00,TR-20260121-00000011,Berhasil,Top Up E-Wallet,200000,0,Kota Batam,Pembelian Berhasil,Axis,Top Up E-Wallet 200.000,QRIS,Aplikasi,Kepulauan Riau,-,Iya,4000,196000
+560,2026-01-07 00:00:00,TR-20260107-00000024,Berhasil,Pulsa,50000,0,Kota Malang,Pembelian Berhasil,Axis,Pulsa 50.000,QRIS,WhatsApp,Jawa Timur,-,Iya,1000,49000
+561,2026-01-24 00:00:00,TR-20260124-00000021,Berhasil,Pulsa,10000,0,Kota Batam,Pembelian Berhasil,Axis,Pulsa 10.000,QRIS,Website,Kepulauan Riau,-,Tidak,0,10000
+562,2026-01-27 00:00:00,TR-20260127-00000014,Berhasil,Kuota,50000,0,Kota Yogyakarta,Pembelian Berhasil,Telkomsel,Kuota 10 GB,E-Wallet,Aplikasi,DI Yogyakarta,-,Tidak,0,50000
+563,2026-01-02 00:00:00,TR-20260102-00000023,Berhasil,Voucher Game,10000,0,Kota Bekasi,Pembelian Berhasil,Axis,Voucher Game 10.000,Transfer Bank,Website,Jawa Barat,-,Tidak,0,10000
+564,2026-01-28 00:00:00,TR-20260128-00000022,Berhasil,Token Listrik,20000,0,Kota Makassar,Pembelian Berhasil,Indosat,Token Listrik 20.000,QRIS,Website,Sulawesi Selatan,-,Tidak,0,20000
+565,2026-01-23 00:00:00,TR-20260123-00000025,Berhasil,Pulsa,200000,0,Kota Bandung,Pembelian Berhasil,Telkomsel,Pulsa 200.000,Virtual Account,Website,Jawa Barat,-,Tidak,0,200000
+566,2026-01-22 00:00:00,TR-20260122-00000016,Berhasil,Pulsa,25000,0,Kota Medan,Pembelian Berhasil,Smartfren,Pulsa 25.000,E-Wallet,Aplikasi,Sumatera Utara,-,Tidak,0,25000
+567,2026-01-01 00:00:00,TR-20260101-00000025,Gagal,Kuota,100000,100000,Kota Bandar Lampung,Pembelian Gagal,Tri,Kuota 50 GB,QRIS,Website,Lampung,Saldo tidak cukup,Tidak,0,100000
+568,2026-01-08 00:00:00,TR-20260108-00000017,Berhasil,Kuota,75000,0,Kota Pekanbaru,Pembelian Berhasil,Tri,Kuota 20 GB,E-Wallet,Website,Riau,-,Iya,1500,73500
+569,2026-01-26 00:00:00,TR-20260126-00000019,Gagal,Pulsa,200000,200000,Kota Denpasar,Pembelian Gagal,XL,Pulsa 200.000,E-Wallet,Website,Bali,Saldo tidak cukup,Tidak,0,200000
+570,2026-01-23 00:00:00,TR-20260123-00000026,Gagal,Kuota,75000,75000,Kota Bandung,Pembelian Gagal,Telkomsel,Kuota 20 GB,Virtual Account,WhatsApp,Jawa Barat,Saldo tidak cukup,Iya,0,75000
+571,2026-01-19 00:00:00,TR-20260119-00000020,Berhasil,Pulsa,50000,0,Kota Malang,Pembelian Berhasil,Telkomsel,Pulsa 50.000,QRIS,Aplikasi,Jawa Timur,-,Iya,1000,49000
+572,2026-01-26 00:00:00,TR-20260126-00000020,Berhasil,Token Listrik,20000,0,Kota Jakarta Utara,Pembelian Berhasil,Indosat,Token Listrik 20.000,Transfer Bank,WhatsApp,DKI Jakarta,-,Tidak,0,20000
+573,2026-01-09 00:00:00,TR-20260109-00000013,Berhasil,Pulsa,25000,0,Kota Pekanbaru,Pembelian Berhasil,Axis,Pulsa 25.000,Transfer Bank,Aplikasi,Riau,-,Tidak,0,25000
+574,2026-01-04 00:00:00,TR-20260104-00000018,Berhasil,Kuota,100000,0,Kota Jakarta Pusat,Pembelian Berhasil,Smartfren,Kuota 50 GB,Virtual Account,Agen,DKI Jakarta,-,Tidak,0,100000
+575,2026-01-07 00:00:00,TR-20260107-00000025,Berhasil,Kuota,75000,0,Deli Serdang,Pembelian Berhasil,Telkomsel,Kuota 20 GB,QRIS,Website,Sumatera Utara,-,Tidak,0,75000
+576,2026-01-13 00:00:00,TR-20260113-00000022,Berhasil,Pulsa,100000,0,Kabupaten Bandung,Pembelian Berhasil,Indosat,Pulsa 100.000,QRIS,Aplikasi,Jawa Barat,-,Tidak,0,100000
+577,2026-01-25 00:00:00,TR-20260125-00000017,Berhasil,Top Up E-Wallet,200000,0,Kota Jakarta Timur,Pembelian Berhasil,Tri,Top Up E-Wallet 200.000,QRIS,Website,DKI Jakarta,-,Tidak,0,200000
+578,2026-01-17 00:00:00,TR-20260117-00000017,Berhasil,Voucher Game,10000,0,Kota Cirebon,Pembelian Berhasil,Telkomsel,Voucher Game 10.000,Tunai,Aplikasi,Jawa Barat,-,Iya,200,9800
+579,2026-01-02 00:00:00,TR-20260102-00000024,Gagal,Pulsa,100000,100000,Kota Jakarta Selatan,Pembelian Gagal,XL,Pulsa 100.000,E-Wallet,Website,DKI Jakarta,Saldo tidak cukup,Iya,0,100000
+580,2026-01-20 00:00:00,TR-20260120-00000022,Berhasil,Token Listrik,100000,0,Semarang,Pembelian Berhasil,Indosat,Token Listrik 100.000,E-Wallet,WhatsApp,Jawa Tengah,-,Iya,2000,98000
+581,2026-01-23 00:00:00,TR-20260123-00000027,Berhasil,Voucher Game,150000,0,Kota Solo,Pembelian Berhasil,Axis,Voucher Game 150.000,E-Wallet,Aplikasi,Jawa Tengah,-,Iya,3000,147000
+582,2026-01-30 00:00:00,TR-20260130-00000019,Berhasil,Token Listrik,50000,0,Kota Pontianak,Pembelian Berhasil,Indosat,Token Listrik 50.000,E-Wallet,Website,Kalimantan Barat,-,Iya,1000,49000
+583,2026-01-08 00:00:00,TR-20260108-00000018,Gagal,Token Listrik,100000,100000,Deli Serdang,Pembelian Gagal,Telkomsel,Token Listrik 100.000,Virtual Account,Agen,Sumatera Utara,Nomor tidak valid,Iya,0,100000
+584,2026-01-04 00:00:00,TR-20260104-00000019,Dibatalkan,Token Listrik,20000,20000,Kota Bandung,Pembelian Dibatalkan,XL,Token Listrik 20.000,Transfer Bank,Website,Jawa Barat,Dibatalkan sistem (duplikat),Tidak,0,20000
+585,2026-01-03 00:00:00,TR-20260103-00000014,Berhasil,Voucher Game,150000,0,Kota Malang,Pembelian Berhasil,Indosat,Voucher Game 150.000,Transfer Bank,Aplikasi,Jawa Timur,-,Iya,3000,147000
+586,2026-01-14 00:00:00,TR-20260114-00000017,Gagal,Kuota,35000,35000,Semarang,Pembelian Gagal,Telkomsel,Kuota 5 GB,QRIS,Agen,Jawa Tengah,Saldo tidak cukup,Tidak,0,35000
+587,2026-01-12 00:00:00,TR-20260112-00000024,Berhasil,Voucher Game,150000,0,Kota Surabaya,Pembelian Berhasil,Indosat,Voucher Game 150.000,E-Wallet,Website,Jawa Timur,-,Iya,3000,147000
+588,2026-01-27 00:00:00,TR-20260127-00000015,Berhasil,Token Listrik,50000,0,Kota Surabaya,Pembelian Berhasil,Indosat,Token Listrik 50.000,QRIS,Aplikasi,Jawa Timur,-,Tidak,0,50000
+589,2026-01-09 00:00:00,TR-20260109-00000014,Berhasil,Pulsa,10000,0,Kota Jakarta Timur,Pembelian Berhasil,Indosat,Pulsa 10.000,QRIS,Website,DKI Jakarta,-,Tidak,0,10000
+590,2026-01-27 00:00:00,TR-20260127-00000016,Gagal,Pulsa,25000,25000,Kota Bandung,Pembelian Gagal,Axis,Pulsa 25.000,Transfer Bank,Website,Jawa Barat,Stok produk habis,Iya,0,25000
+591,2026-01-04 00:00:00,TR-20260104-00000020,Gagal,Voucher Game,10000,10000,Kota Depok,Pembelian Gagal,Axis,Voucher Game 10.000,QRIS,Aplikasi,Jawa Barat,Stok produk habis,Tidak,0,10000
+592,2026-01-03 00:00:00,TR-20260103-00000015,Berhasil,Voucher Game,150000,0,Kota Jakarta Timur,Pembelian Berhasil,Tri,Voucher Game 150.000,QRIS,Aplikasi,DKI Jakarta,-,Iya,3000,147000
+593,2026-01-05 00:00:00,TR-20260105-00000016,Gagal,Token Listrik,100000,100000,Kota Jakarta Selatan,Pembelian Gagal,Indosat,Token Listrik 100.000,Transfer Bank,WhatsApp,DKI Jakarta,Saldo tidak cukup,Tidak,0,100000
+594,2026-01-04 00:00:00,TR-20260104-00000021,Berhasil,Pulsa,50000,0,Semarang,Pembelian Berhasil,Indosat,Pulsa 50.000,QRIS,Aplikasi,Jawa Tengah,-,Tidak,0,50000
+595,2026-01-01 00:00:00,TR-20260101-00000026,Dibatalkan,Kuota,75000,75000,Kota Jakarta Barat,Pembelian Dibatalkan,Indosat,Kuota 20 GB,Transfer Bank,Aplikasi,DKI Jakarta,Dibatalkan pelanggan,Tidak,0,75000
+596,2026-01-24 00:00:00,TR-20260124-00000022,Berhasil,Kuota,15000,0,Kota Batam,Pembelian Berhasil,XL,Kuota 1 GB,Transfer Bank,Aplikasi,Kepulauan Riau,-,Iya,300,14700
+597,2026-01-20 00:00:00,TR-20260120-00000023,Berhasil,Kuota,75000,0,Kota Yogyakarta,Pembelian Berhasil,Telkomsel,Kuota 20 GB,Tunai,Aplikasi,DI Yogyakarta,-,Tidak,0,75000
+598,2026-01-01 00:00:00,TR-20260101-00000027,Berhasil,Token Listrik,50000,0,Kota Surabaya,Pembelian Berhasil,Telkomsel,Token Listrik 50.000,QRIS,Agen,Jawa Timur,-,Tidak,0,50000
+599,2026-01-18 00:00:00,TR-20260118-00000018,Berhasil,Top Up E-Wallet,500000,0,Kota Bandung,Pembelian Berhasil,Telkomsel,Top Up E-Wallet 500.000,QRIS,Aplikasi,Jawa Barat,-,Iya,25000,475000
+600,2026-01-02 00:00:00,TR-20260102-00000025,Berhasil,Kuota,50000,0,Kota Pontianak,Pembelian Berhasil,Axis,Kuota 10 GB,E-Wallet,Agen,Kalimantan Barat,-,Iya,1000,49000
+601,2026-01-12 00:00:00,TR-20260112-00000025,Berhasil,Kuota,15000,0,Kota Jakarta Selatan,Pembelian Berhasil,Indosat,Kuota 1 GB,QRIS,Agen,DKI Jakarta,-,Iya,300,14700
+602,2026-01-26 00:00:00,TR-20260126-00000021,Dibatalkan,Pulsa,200000,200000,Kota Jakarta Pusat,Pembelian Dibatalkan,Axis,Pulsa 200.000,Transfer Bank,Aplikasi,DKI Jakarta,Dibatalkan sistem (duplikat),Iya,0,200000
+603,2026-01-09 00:00:00,TR-20260109-00000015,Berhasil,Top Up E-Wallet,50000,0,Kota Jakarta Timur,Pembelian Berhasil,Axis,Top Up E-Wallet 50.000,Virtual Account,Aplikasi,DKI Jakarta,-,Iya,1000,49000
+604,2026-01-01 00:00:00,TR-20260101-00000028,Pending,Kuota,100000,0,Kota Pekanbaru,Pembelian Pending,Telkomsel,Kuota 50 GB,QRIS,Aplikasi,Riau,-,Tidak,0,100000
+605,2026-01-20 00:00:00,TR-20260120-00000024,Berhasil,Top Up E-Wallet,500000,0,Kota Bekasi,Pembelian Berhasil,Smartfren,Top Up E-Wallet 500.000,QRIS,WhatsApp,Jawa Barat,-,Tidak,0,500000
+606,2026-01-22 00:00:00,TR-20260122-00000017,Berhasil,Pulsa,50000,0,Kota Jakarta Pusat,Pembelian Berhasil,Axis,Pulsa 50.000,Tunai,Aplikasi,DKI Jakarta,-,Iya,1000,49000
+607,2026-01-06 00:00:00,TR-20260106-00000011,Berhasil,Pulsa,10000,0,Semarang,Pembelian Berhasil,Telkomsel,Pulsa 10.000,E-Wallet,Agen,Jawa Tengah,-,Tidak,0,10000
+608,2026-01-26 00:00:00,TR-20260126-00000022,Gagal,Kuota,35000,35000,Kota Tangerang,Pembelian Gagal,Smartfren,Kuota 5 GB,E-Wallet,Aplikasi,Banten,Timeout,Iya,0,35000
+609,2026-01-21 00:00:00,TR-20260121-00000012,Pending,Token Listrik,200000,0,Kota Batam,Pembelian Pending,Telkomsel,Token Listrik 200.000,QRIS,Aplikasi,Kepulauan Riau,-,Tidak,0,200000
+610,2026-01-15 00:00:00,TR-20260115-00000023,Berhasil,Top Up E-Wallet,100000,0,Kota Jakarta Timur,Pembelian Berhasil,Telkomsel,Top Up E-Wallet 100.000,QRIS,Website,DKI Jakarta,-,Iya,2000,98000
+611,2026-01-15 00:00:00,TR-20260115-00000024,Berhasil,Pulsa,25000,0,Kota Solo,Pembelian Berhasil,Telkomsel,Pulsa 25.000,E-Wallet,Agen,Jawa Tengah,-,Tidak,0,25000
+612,2026-01-26 00:00:00,TR-20260126-00000023,Berhasil,Token Listrik,100000,0,Kota Makassar,Pembelian Berhasil,Telkomsel,Token Listrik 100.000,E-Wallet,Website,Sulawesi Selatan,-,Tidak,0,100000
+613,2026-01-24 00:00:00,TR-20260124-00000023,Berhasil,Token Listrik,50000,0,Kota Batam,Pembelian Berhasil,Telkomsel,Token Listrik 50.000,QRIS,Aplikasi,Kepulauan Riau,-,Tidak,0,50000
+614,2026-01-11 00:00:00,TR-20260111-00000030,Pending,Voucher Game,100000,0,Semarang,Pembelian Pending,Indosat,Voucher Game 100.000,E-Wallet,Aplikasi,Jawa Tengah,-,Iya,0,100000
+615,2026-01-13 00:00:00,TR-20260113-00000023,Berhasil,Pulsa,50000,0,Kabupaten Bandung,Pembelian Berhasil,XL,Pulsa 50.000,Transfer Bank,Aplikasi,Jawa Barat,-,Iya,1000,49000
+616,2026-01-15 00:00:00,TR-20260115-00000025,Berhasil,Voucher Game,10000,0,Kota Jakarta Selatan,Pembelian Berhasil,Telkomsel,Voucher Game 10.000,E-Wallet,Website,DKI Jakarta,-,Iya,200,9800
+617,2026-01-17 00:00:00,TR-20260117-00000018,Berhasil,Kuota,100000,0,Kota Bandar Lampung,Pembelian Berhasil,XL,Kuota 50 GB,E-Wallet,Website,Lampung,-,Tidak,0,100000
+618,2026-01-26 00:00:00,TR-20260126-00000024,Gagal,Pulsa,10000,10000,Kota Balikpapan,Pembelian Gagal,Smartfren,Pulsa 10.000,Transfer Bank,Aplikasi,Kalimantan Timur,Nomor tidak valid,Iya,0,10000
+619,2026-01-30 00:00:00,TR-20260130-00000020,Gagal,Pulsa,10000,10000,Kota Jakarta Selatan,Pembelian Gagal,XL,Pulsa 10.000,E-Wallet,Aplikasi,DKI Jakarta,Stok produk habis,Iya,0,10000
+620,2026-01-13 00:00:00,TR-20260113-00000024,Berhasil,Top Up E-Wallet,500000,0,Kota Tangerang Selatan,Pembelian Berhasil,Tri,Top Up E-Wallet 500.000,E-Wallet,Aplikasi,Banten,-,Tidak,0,500000
+621,2026-01-20 00:00:00,TR-20260120-00000025,Berhasil,Pulsa,100000,0,Kota Denpasar,Pembelian Berhasil,Telkomsel,Pulsa 100.000,QRIS,Website,Bali,-,Tidak,0,100000
+622,2026-01-18 00:00:00,TR-20260118-00000019,Berhasil,Top Up E-Wallet,50000,0,Kota Cirebon,Pembelian Berhasil,Telkomsel,Top Up E-Wallet 50.000,E-Wallet,Aplikasi,Jawa Barat,-,Tidak,0,50000
+623,2026-01-15 00:00:00,TR-20260115-00000026,Dibatalkan,Kuota,50000,50000,Kota Tangerang,Pembelian Dibatalkan,XL,Kuota 10 GB,Virtual Account,Website,Banten,Dibatalkan sistem (duplikat),Iya,0,50000
+624,2026-01-25 00:00:00,TR-20260125-00000018,Berhasil,Pulsa,25000,0,Kota Cirebon,Pembelian Berhasil,Tri,Pulsa 25.000,Transfer Bank,Aplikasi,Jawa Barat,-,Iya,500,24500
+625,2026-01-03 00:00:00,TR-20260103-00000016,Berhasil,Kuota,75000,0,Deli Serdang,Pembelian Berhasil,Smartfren,Kuota 20 GB,Transfer Bank,Agen,Sumatera Utara,-,Iya,1500,73500
+626,2026-01-21 00:00:00,TR-20260121-00000013,Berhasil,Top Up E-Wallet,50000,0,Kota Jakarta Pusat,Pembelian Berhasil,Indosat,Top Up E-Wallet 50.000,Tunai,Aplikasi,DKI Jakarta,-,Tidak,0,50000
+627,2026-01-06 00:00:00,TR-20260106-00000012,Berhasil,Pulsa,100000,0,Kota Surabaya,Pembelian Berhasil,Indosat,Pulsa 100.000,QRIS,Aplikasi,Jawa Timur,-,Tidak,0,100000
+628,2026-01-29 00:00:00,TR-20260129-00000016,Pending,Token Listrik,20000,0,Kota Tangerang,Pembelian Pending,Smartfren,Token Listrik 20.000,Virtual Account,Agen,Banten,-,Tidak,0,20000
+629,2026-01-30 00:00:00,TR-20260130-00000021,Berhasil,Token Listrik,20000,0,Kota Solo,Pembelian Berhasil,Indosat,Token Listrik 20.000,Transfer Bank,WhatsApp,Jawa Tengah,-,Iya,400,19600
+630,2026-01-24 00:00:00,TR-20260124-00000024,Berhasil,Token Listrik,100000,0,Kota Tangerang,Pembelian Berhasil,Indosat,Token Listrik 100.000,E-Wallet,Aplikasi,Banten,-,Iya,2000,98000
+631,2026-01-11 00:00:00,TR-20260111-00000031,Berhasil,Voucher Game,10000,0,Kota Balikpapan,Pembelian Berhasil,Tri,Voucher Game 10.000,QRIS,Website,Kalimantan Timur,-,Iya,200,9800
+632,2026-01-24 00:00:00,TR-20260124-00000025,Gagal,Kuota,50000,50000,Kota Tangerang Selatan,Pembelian Gagal,Telkomsel,Kuota 10 GB,E-Wallet,Agen,Banten,Nomor tidak valid,Tidak,0,50000
+633,2026-01-24 00:00:00,TR-20260124-00000026,Berhasil,Pulsa,50000,0,Kota Bekasi,Pembelian Berhasil,Indosat,Pulsa 50.000,QRIS,Website,Jawa Barat,-,Tidak,0,50000
+634,2026-01-25 00:00:00,TR-20260125-00000019,Berhasil,Kuota,50000,0,Kota Jakarta Selatan,Pembelian Berhasil,Telkomsel,Kuota 10 GB,E-Wallet,Aplikasi,DKI Jakarta,-,Iya,1000,49000
+635,2026-01-16 00:00:00,TR-20260116-00000018,Berhasil,Kuota,100000,0,Kota Jakarta Timur,Pembelian Berhasil,Telkomsel,Kuota 50 GB,QRIS,Website,DKI Jakarta,-,Iya,2000,98000
+636,2026-01-06 00:00:00,TR-20260106-00000013,Berhasil,Top Up E-Wallet,200000,0,Semarang,Pembelian Berhasil,Telkomsel,Top Up E-Wallet 200.000,QRIS,Aplikasi,Jawa Tengah,-,Iya,4000,196000
+637,2026-01-11 00:00:00,TR-20260111-00000032,Berhasil,Kuota,100000,0,Kota Semarang,Pembelian Berhasil,XL,Kuota 50 GB,Transfer Bank,Aplikasi,Jawa Tengah,-,Iya,2000,98000
+638,2026-01-22 00:00:00,TR-20260122-00000018,Berhasil,Pulsa,25000,0,Kota Cirebon,Pembelian Berhasil,Telkomsel,Pulsa 25.000,E-Wallet,Agen,Jawa Barat,-,Tidak,0,25000
+639,2026-01-02 00:00:00,TR-20260102-00000026,Pending,Kuota,15000,0,Kota Cirebon,Pembelian Pending,Indosat,Kuota 1 GB,QRIS,Aplikasi,Jawa Barat,-,Iya,0,15000
+640,2026-01-16 00:00:00,TR-20260116-00000019,Berhasil,Kuota,100000,0,Kota Bekasi,Pembelian Berhasil,Telkomsel,Kuota 50 GB,Transfer Bank,WhatsApp,Jawa Barat,-,Tidak,0,100000
+641,2026-01-12 00:00:00,TR-20260112-00000026,Berhasil,Kuota,75000,0,Kota Batam,Pembelian Berhasil,XL,Kuota 20 GB,QRIS,Agen,Kepulauan Riau,-,Tidak,0,75000
+642,2026-01-11 00:00:00,TR-20260111-00000033,Berhasil,Pulsa,100000,0,Kota Jakarta Selatan,Pembelian Berhasil,Indosat,Pulsa 100.000,Transfer Bank,Agen,DKI Jakarta,-,Tidak,0,100000
+643,2026-01-05 00:00:00,TR-20260105-00000017,Dibatalkan,Top Up E-Wallet,500000,500000,Kota Pontianak,Pembelian Dibatalkan,Indosat,Top Up E-Wallet 500.000,Virtual Account,Aplikasi,Kalimantan Barat,Dibatalkan sistem (duplikat),Iya,0,500000
+644,2026-01-14 00:00:00,TR-20260114-00000018,Berhasil,Token Listrik,20000,0,Semarang,Pembelian Berhasil,Telkomsel,Token Listrik 20.000,Virtual Account,Agen,Jawa Tengah,-,Tidak,0,20000
+645,2026-01-20 00:00:00,TR-20260120-00000026,Berhasil,Kuota,35000,0,Kota Surabaya,Pembelian Berhasil,XL,Kuota 5 GB,Transfer Bank,Agen,Jawa Timur,-,Iya,700,34300
+646,2026-01-08 00:00:00,TR-20260108-00000019,Berhasil,Pulsa,25000,0,Kota Semarang,Pembelian Berhasil,Telkomsel,Pulsa 25.000,QRIS,Website,Jawa Tengah,-,Tidak,0,25000
+647,2026-01-10 00:00:00,TR-20260110-00000020,Berhasil,Top Up E-Wallet,50000,0,Kota Malang,Pembelian Berhasil,Smartfren,Top Up E-Wallet 50.000,QRIS,Website,Jawa Timur,-,Tidak,0,50000
+648,2026-01-27 00:00:00,TR-20260127-00000017,Berhasil,Voucher Game,50000,0,Semarang,Pembelian Berhasil,Telkomsel,Voucher Game 50.000,QRIS,Aplikasi,Jawa Tengah,-,Tidak,0,50000
+649,2026-01-15 00:00:00,TR-20260115-00000027,Berhasil,Kuota,15000,0,Kota Jakarta Selatan,Pembelian Berhasil,Axis,Kuota 1 GB,QRIS,Aplikasi,DKI Jakarta,-,Iya,300,14700
+650,2026-01-09 00:00:00,TR-20260109-00000016,Berhasil,Pulsa,100000,0,Kota Bekasi,Pembelian Berhasil,XL,Pulsa 100.000,QRIS,Aplikasi,Jawa Barat,-,Iya,2000,98000
+651,2026-01-20 00:00:00,TR-20260120-00000027,Berhasil,Top Up E-Wallet,500000,0,Kota Denpasar,Pembelian Berhasil,Smartfren,Top Up E-Wallet 500.000,E-Wallet,Aplikasi,Bali,-,Iya,25000,475000
+652,2026-01-20 00:00:00,TR-20260120-00000028,Berhasil,Voucher Game,100000,0,Kota Bandar Lampung,Pembelian Berhasil,Telkomsel,Voucher Game 100.000,QRIS,WhatsApp,Lampung,-,Tidak,0,100000
+653,2026-01-12 00:00:00,TR-20260112-00000027,Gagal,Pulsa,200000,200000,Kota Jakarta Selatan,Pembelian Gagal,Telkomsel,Pulsa 200.000,E-Wallet,Agen,DKI Jakarta,Timeout,Tidak,0,200000
+654,2026-01-06 00:00:00,TR-20260106-00000014,Berhasil,Voucher Game,150000,0,Kota Makassar,Pembelian Berhasil,XL,Voucher Game 150.000,E-Wallet,Website,Sulawesi Selatan,-,Iya,3000,147000
+655,2026-01-28 00:00:00,TR-20260128-00000023,Berhasil,Kuota,50000,0,Kota Jakarta Utara,Pembelian Berhasil,XL,Kuota 10 GB,Transfer Bank,Aplikasi,DKI Jakarta,-,Iya,1000,49000
+656,2026-01-17 00:00:00,TR-20260117-00000019,Gagal,Kuota,100000,100000,Kota Pekanbaru,Pembelian Gagal,Telkomsel,Kuota 50 GB,E-Wallet,Aplikasi,Riau,Nomor tidak valid,Iya,0,100000
+657,2026-01-01 00:00:00,TR-20260101-00000029,Berhasil,Kuota,75000,0,Semarang,Pembelian Berhasil,Telkomsel,Kuota 20 GB,QRIS,Aplikasi,Jawa Tengah,-,Tidak,0,75000
+658,2026-01-19 00:00:00,TR-20260119-00000021,Dibatalkan,Kuota,75000,75000,Kota Surabaya,Pembelian Dibatalkan,Telkomsel,Kuota 20 GB,QRIS,Agen,Jawa Timur,Dibatalkan pelanggan,Tidak,0,75000
+659,2026-01-30 00:00:00,TR-20260130-00000022,Berhasil,Token Listrik,500000,0,Kota Tangerang Selatan,Pembelian Berhasil,XL,Token Listrik 500.000,E-Wallet,Agen,Banten,-,Iya,25000,475000
+660,2026-01-17 00:00:00,TR-20260117-00000020,Gagal,Kuota,100000,100000,Kota Bekasi,Pembelian Gagal,XL,Kuota 50 GB,Virtual Account,Aplikasi,Jawa Barat,Nomor tidak valid,Tidak,0,100000
+661,2026-01-18 00:00:00,TR-20260118-00000020,Pending,Voucher Game,10000,0,Kota Surabaya,Pembelian Pending,Tri,Voucher Game 10.000,Virtual Account,Aplikasi,Jawa Timur,-,Tidak,0,10000
+662,2026-01-25 00:00:00,TR-20260125-00000020,Berhasil,Pulsa,25000,0,Kota Semarang,Pembelian Berhasil,Tri,Pulsa 25.000,E-Wallet,Website,Jawa Tengah,-,Iya,500,24500
+663,2026-01-10 00:00:00,TR-20260110-00000021,Gagal,Kuota,75000,75000,Kota Tangerang,Pembelian Gagal,Axis,Kuota 20 GB,QRIS,Aplikasi,Banten,Timeout,Tidak,0,75000
+664,2026-01-09 00:00:00,TR-20260109-00000017,Dibatalkan,Kuota,50000,50000,Kota Surabaya,Pembelian Dibatalkan,Telkomsel,Kuota 10 GB,Transfer Bank,Website,Jawa Timur,Dibatalkan sistem (duplikat),Tidak,0,50000
+665,2026-01-06 00:00:00,TR-20260106-00000015,Berhasil,Kuota,50000,0,Kota Bekasi,Pembelian Berhasil,XL,Kuota 10 GB,QRIS,Aplikasi,Jawa Barat,-,Iya,1000,49000
+666,2026-01-02 00:00:00,TR-20260102-00000027,Berhasil,Pulsa,100000,0,Kota Jakarta Selatan,Pembelian Berhasil,Telkomsel,Pulsa 100.000,QRIS,Aplikasi,DKI Jakarta,-,Iya,2000,98000
+667,2026-01-13 00:00:00,TR-20260113-00000025,Gagal,Top Up E-Wallet,200000,200000,Kota Denpasar,Pembelian Gagal,Telkomsel,Top Up E-Wallet 200.000,QRIS,Agen,Bali,Stok produk habis,Iya,0,200000
+668,2026-01-29 00:00:00,TR-20260129-00000017,Berhasil,Pulsa,100000,0,Kota Tangerang Selatan,Pembelian Berhasil,Telkomsel,Pulsa 100.000,E-Wallet,Website,Banten,-,Tidak,0,100000
+669,2026-01-06 00:00:00,TR-20260106-00000016,Gagal,Kuota,100000,100000,Kota Tangerang,Pembelian Gagal,Smartfren,Kuota 50 GB,Virtual Account,Website,Banten,Gangguan operator,Tidak,0,100000
+670,2026-01-04 00:00:00,TR-20260104-00000022,Berhasil,Pulsa,100000,0,Kota Bogor,Pembelian Berhasil,Telkomsel,Pulsa 100.000,E-Wallet,Aplikasi,Jawa Barat,-,Tidak,0,100000
+671,2026-01-24 00:00:00,TR-20260124-00000027,Berhasil,Pulsa,200000,0,Kota Jakarta Selatan,Pembelian Berhasil,Indosat,Pulsa 200.000,QRIS,Aplikasi,DKI Jakarta,-,Iya,4000,196000
+672,2026-01-02 00:00:00,TR-20260102-00000028,Berhasil,Voucher Game,100000,0,Kabupaten Sleman,Pembelian Berhasil,Telkomsel,Voucher Game 100.000,E-Wallet,Agen,DI Yogyakarta,-,Iya,2000,98000
+673,2026-01-01 00:00:00,TR-20260101-00000030,Berhasil,Pulsa,50000,0,Deli Serdang,Pembelian Berhasil,Axis,Pulsa 50.000,QRIS,WhatsApp,Sumatera Utara,-,Iya,1000,49000
+674,2026-01-23 00:00:00,TR-20260123-00000028,Berhasil,Kuota,15000,0,Kota Yogyakarta,Pembelian Berhasil,Telkomsel,Kuota 1 GB,QRIS,Aplikasi,DI Yogyakarta,-,Tidak,0,15000
+675,2026-01-26 00:00:00,TR-20260126-00000025,Berhasil,Voucher Game,10000,0,Kota Tangerang Selatan,Pembelian Berhasil,Telkomsel,Voucher Game 10.000,Virtual Account,Agen,Banten,-,Iya,200,9800
+676,2026-01-13 00:00:00,TR-20260113-00000026,Berhasil,Pulsa,25000,0,Kota Surabaya,Pembelian Berhasil,Indosat,Pulsa 25.000,QRIS,Aplikasi,Jawa Timur,-,Tidak,0,25000
+677,2026-01-18 00:00:00,TR-20260118-00000021,Berhasil,Token Listrik,500000,0,Kota Jakarta Selatan,Pembelian Berhasil,XL,Token Listrik 500.000,E-Wallet,Website,DKI Jakarta,-,Iya,25000,475000
+678,2026-01-21 00:00:00,TR-20260121-00000014,Berhasil,Top Up E-Wallet,200000,0,Kota Semarang,Pembelian Berhasil,Tri,Top Up E-Wallet 200.000,E-Wallet,Website,Jawa Tengah,-,Tidak,0,200000
+679,2026-01-26 00:00:00,TR-20260126-00000026,Berhasil,Kuota,75000,0,Kota Makassar,Pembelian Berhasil,XL,Kuota 20 GB,E-Wallet,Website,Sulawesi Selatan,-,Tidak,0,75000
+680,2026-01-18 00:00:00,TR-20260118-00000022,Berhasil,Voucher Game,150000,0,Kota Jakarta Selatan,Pembelian Berhasil,Tri,Voucher Game 150.000,QRIS,WhatsApp,DKI Jakarta,-,Tidak,0,150000
+681,2026-01-07 00:00:00,TR-20260107-00000026,Pending,Top Up E-Wallet,100000,0,Kabupaten Sleman,Pembelian Pending,Telkomsel,Top Up E-Wallet 100.000,E-Wallet,Aplikasi,DI Yogyakarta,-,Iya,0,100000
+682,2026-01-10 00:00:00,TR-20260110-00000022,Berhasil,Kuota,35000,0,Kota Bandung,Pembelian Berhasil,Telkomsel,Kuota 5 GB,Transfer Bank,Aplikasi,Jawa Barat,-,Tidak,0,35000
+683,2026-01-10 00:00:00,TR-20260110-00000023,Berhasil,Pulsa,100000,0,Kota Bekasi,Pembelian Berhasil,Indosat,Pulsa 100.000,Virtual Account,Website,Jawa Barat,-,Tidak,0,100000
+684,2026-01-14 00:00:00,TR-20260114-00000019,Dibatalkan,Kuota,50000,50000,Deli Serdang,Pembelian Dibatalkan,XL,Kuota 10 GB,QRIS,Website,Sumatera Utara,Dibatalkan pelanggan,Tidak,0,50000
+685,2026-01-15 00:00:00,TR-20260115-00000028,Berhasil,Pulsa,50000,0,Kota Makassar,Pembelian Berhasil,Telkomsel,Pulsa 50.000,QRIS,Website,Sulawesi Selatan,-,Tidak,0,50000
+686,2026-01-26 00:00:00,TR-20260126-00000027,Gagal,Voucher Game,100000,100000,Kota Bekasi,Pembelian Gagal,Telkomsel,Voucher Game 100.000,Virtual Account,Agen,Jawa Barat,Saldo tidak cukup,Iya,0,100000
+687,2026-01-03 00:00:00,TR-20260103-00000017,Berhasil,Kuota,35000,0,Deli Serdang,Pembelian Berhasil,Tri,Kuota 5 GB,E-Wallet,Website,Sumatera Utara,-,Iya,700,34300
+688,2026-01-08 00:00:00,TR-20260108-00000020,Berhasil,Pulsa,100000,0,Kota Makassar,Pembelian Berhasil,Telkomsel,Pulsa 100.000,Transfer Bank,Agen,Sulawesi Selatan,-,Iya,2000,98000
+689,2026-01-10 00:00:00,TR-20260110-00000024,Berhasil,Voucher Game,10000,0,Kota Pontianak,Pembelian Berhasil,Telkomsel,Voucher Game 10.000,QRIS,Website,Kalimantan Barat,-,Tidak,0,10000
+690,2026-01-15 00:00:00,TR-20260115-00000029,Berhasil,Token Listrik,100000,0,Kota Balikpapan,Pembelian Berhasil,Axis,Token Listrik 100.000,QRIS,Agen,Kalimantan Timur,-,Iya,2000,98000
+691,2026-01-14 00:00:00,TR-20260114-00000020,Pending,Pulsa,200000,0,Kota Jakarta Barat,Pembelian Pending,XL,Pulsa 200.000,QRIS,Website,DKI Jakarta,-,Tidak,0,200000
+692,2026-01-10 00:00:00,TR-20260110-00000025,Berhasil,Token Listrik,20000,0,Kota Denpasar,Pembelian Berhasil,Telkomsel,Token Listrik 20.000,E-Wallet,Website,Bali,-,Tidak,0,20000
+693,2026-01-06 00:00:00,TR-20260106-00000017,Berhasil,Token Listrik,50000,0,Kota Palembang,Pembelian Berhasil,XL,Token Listrik 50.000,E-Wallet,Aplikasi,Sumatera Selatan,-,Tidak,0,50000
+694,2026-01-17 00:00:00,TR-20260117-00000021,Berhasil,Top Up E-Wallet,50000,0,Kota Surabaya,Pembelian Berhasil,Telkomsel,Top Up E-Wallet 50.000,E-Wallet,Aplikasi,Jawa Timur,-,Iya,1000,49000
+695,2026-01-27 00:00:00,TR-20260127-00000018,Berhasil,Kuota,75000,0,Kota Jakarta Pusat,Pembelian Berhasil,Telkomsel,Kuota 20 GB,E-Wallet,Website,DKI Jakarta,-,Iya,1500,73500
+696,2026-01-04 00:00:00,TR-20260104-00000023,Berhasil,Pulsa,200000,0,Kota Bekasi,Pembelian Berhasil,Tri,Pulsa 200.000,QRIS,WhatsApp,Jawa Barat,-,Tidak,0,200000
+697,2026-01-28 00:00:00,TR-20260128-00000024,Berhasil,Token Listrik,100000,0,Kota Depok,Pembelian Berhasil,Telkomsel,Token Listrik 100.000,QRIS,Website,Jawa Barat,-,Iya,2000,98000
+698,2026-01-04 00:00:00,TR-20260104-00000024,Berhasil,Pulsa,50000,0,Kota Yogyakarta,Pembelian Berhasil,Axis,Pulsa 50.000,QRIS,Website,DI Yogyakarta,-,Tidak,0,50000
+699,2026-01-03 00:00:00,TR-20260103-00000018,Berhasil,Voucher Game,100000,0,Kota Jakarta Selatan,Pembelian Berhasil,Smartfren,Voucher Game 100.000,E-Wallet,WhatsApp,DKI Jakarta,-,Tidak,0,100000
+700,2026-01-18 00:00:00,TR-20260118-00000023,Gagal,Token Listrik,200000,200000,Kota Jakarta Selatan,Pembelian Gagal,XL,Token Listrik 200.000,E-Wallet,Aplikasi,DKI Jakarta,Stok produk habis,Iya,0,200000
+701,2026-01-15 00:00:00,TR-20260115-00000030,Berhasil,Top Up E-Wallet,200000,0,Kota Balikpapan,Pembelian Berhasil,Telkomsel,Top Up E-Wallet 200.000,Tunai,Aplikasi,Kalimantan Timur,-,Iya,4000,196000
+702,2026-01-18 00:00:00,TR-20260118-00000024,Berhasil,Kuota,100000,0,Kota Balikpapan,Pembelian Berhasil,Tri,Kuota 50 GB,QRIS,Aplikasi,Kalimantan Timur,-,Tidak,0,100000
+703,2026-01-26 00:00:00,TR-20260126-00000028,Gagal,Pulsa,25000,25000,Kota Jakarta Utara,Pembelian Gagal,Telkomsel,Pulsa 25.000,E-Wallet,WhatsApp,DKI Jakarta,Stok produk habis,Tidak,0,25000
+704,2026-01-05 00:00:00,TR-20260105-00000018,Berhasil,Pulsa,100000,0,Kota Jakarta Pusat,Pembelian Berhasil,Telkomsel,Pulsa 100.000,Transfer Bank,Website,DKI Jakarta,-,Tidak,0,100000
+705,2026-01-02 00:00:00,TR-20260102-00000029,Pending,Token Listrik,20000,0,Kota Bandung,Pembelian Pending,Telkomsel,Token Listrik 20.000,QRIS,Website,Jawa Barat,-,Tidak,0,20000
+706,2026-01-14 00:00:00,TR-20260114-00000021,Berhasil,Kuota,35000,0,Kota Depok,Pembelian Berhasil,Axis,Kuota 5 GB,QRIS,Aplikasi,Jawa Barat,-,Iya,700,34300
+707,2026-01-04 00:00:00,TR-20260104-00000025,Berhasil,Kuota,75000,0,Kabupaten Sleman,Pembelian Berhasil,Tri,Kuota 20 GB,Transfer Bank,Agen,DI Yogyakarta,-,Iya,1500,73500
+708,2026-01-07 00:00:00,TR-20260107-00000027,Berhasil,Kuota,35000,0,Deli Serdang,Pembelian Berhasil,Indosat,Kuota 5 GB,Transfer Bank,Website,Sumatera Utara,-,Tidak,0,35000
+709,2026-01-24 00:00:00,TR-20260124-00000028,Berhasil,Top Up E-Wallet,500000,0,Kota Depok,Pembelian Berhasil,Tri,Top Up E-Wallet 500.000,Virtual Account,Agen,Jawa Barat,-,Tidak,0,500000
+710,2026-01-12 00:00:00,TR-20260112-00000028,Pending,Top Up E-Wallet,100000,0,Kota Bekasi,Pembelian Pending,Tri,Top Up E-Wallet 100.000,E-Wallet,Aplikasi,Jawa Barat,-,Iya,0,100000
+711,2026-01-12 00:00:00,TR-20260112-00000029,Berhasil,Token Listrik,500000,0,Kota Jakarta Timur,Pembelian Berhasil,Telkomsel,Token Listrik 500.000,Tunai,Agen,DKI Jakarta,-,Iya,25000,475000
+712,2026-01-10 00:00:00,TR-20260110-00000026,Berhasil,Kuota,50000,0,Kabupaten Bandung,Pembelian Berhasil,Telkomsel,Kuota 10 GB,Tunai,Aplikasi,Jawa Barat,-,Tidak,0,50000
+713,2026-01-28 00:00:00,TR-20260128-00000025,Berhasil,Pulsa,100000,0,Kota Jakarta Utara,Pembelian Berhasil,Indosat,Pulsa 100.000,E-Wallet,Agen,DKI Jakarta,-,Tidak,0,100000
+714,2026-01-30 00:00:00,TR-20260130-00000023,Berhasil,Kuota,100000,0,Kota Bandung,Pembelian Berhasil,Axis,Kuota 50 GB,E-Wallet,Website,Jawa Barat,-,Iya,2000,98000
+715,2026-01-11 00:00:00,TR-20260111-00000034,Berhasil,Top Up E-Wallet,500000,0,Kota Denpasar,Pembelian Berhasil,Axis,Top Up E-Wallet 500.000,QRIS,Aplikasi,Bali,-,Iya,25000,475000
+716,2026-01-16 00:00:00,TR-20260116-00000020,Pending,Pulsa,100000,0,Kota Depok,Pembelian Pending,Axis,Pulsa 100.000,QRIS,WhatsApp,Jawa Barat,-,Iya,0,100000
+717,2026-01-28 00:00:00,TR-20260128-00000026,Berhasil,Top Up E-Wallet,50000,0,Kota Makassar,Pembelian Berhasil,Telkomsel,Top Up E-Wallet 50.000,E-Wallet,Aplikasi,Sulawesi Selatan,-,Tidak,0,50000
+718,2026-01-12 00:00:00,TR-20260112-00000030,Berhasil,Voucher Game,50000,0,Kota Bandar Lampung,Pembelian Berhasil,Indosat,Voucher Game 50.000,QRIS,Website,Lampung,-,Iya,1000,49000
+719,2026-01-10 00:00:00,TR-20260110-00000027,Berhasil,Kuota,75000,0,Kota Bogor,Pembelian Berhasil,Tri,Kuota 20 GB,E-Wallet,Aplikasi,Jawa Barat,-,Iya,1500,73500
+720,2026-01-05 00:00:00,TR-20260105-00000019,Gagal,Kuota,15000,15000,Kota Tangerang,Pembelian Gagal,Smartfren,Kuota 1 GB,E-Wallet,Aplikasi,Banten,Saldo tidak cukup,Tidak,0,15000
+721,2026-01-09 00:00:00,TR-20260109-00000018,Berhasil,Kuota,35000,0,Kabupaten Sleman,Pembelian Berhasil,Telkomsel,Kuota 5 GB,E-Wallet,Aplikasi,DI Yogyakarta,-,Iya,700,34300
+722,2026-01-01 00:00:00,TR-20260101-00000031,Gagal,Top Up E-Wallet,200000,200000,Kota Bandung,Pembelian Gagal,XL,Top Up E-Wallet 200.000,QRIS,Agen,Jawa Barat,Timeout,Tidak,0,200000
+723,2026-01-21 00:00:00,TR-20260121-00000015,Berhasil,Top Up E-Wallet,500000,0,Kota Jakarta Utara,Pembelian Berhasil,Smartfren,Top Up E-Wallet 500.000,QRIS,Aplikasi,DKI Jakarta,-,Tidak,0,500000
+724,2026-01-14 00:00:00,TR-20260114-00000022,Berhasil,Voucher Game,150000,0,Kota Balikpapan,Pembelian Berhasil,Axis,Voucher Game 150.000,Transfer Bank,Agen,Kalimantan Timur,-,Tidak,0,150000
+725,2026-01-10 00:00:00,TR-20260110-00000028,Gagal,Pulsa,10000,10000,Semarang,Pembelian Gagal,Indosat,Pulsa 10.000,Virtual Account,Aplikasi,Jawa Tengah,Saldo tidak cukup,Tidak,0,10000
+726,2026-01-11 00:00:00,TR-20260111-00000035,Berhasil,Voucher Game,150000,0,Kota Bandar Lampung,Pembelian Berhasil,Indosat,Voucher Game 150.000,E-Wallet,Aplikasi,Lampung,-,Iya,3000,147000
+727,2026-01-26 00:00:00,TR-20260126-00000029,Berhasil,Pulsa,50000,0,Kota Makassar,Pembelian Berhasil,Indosat,Pulsa 50.000,E-Wallet,Agen,Sulawesi Selatan,-,Iya,1000,49000
+728,2026-01-25 00:00:00,TR-20260125-00000021,Berhasil,Voucher Game,50000,0,Kota Depok,Pembelian Berhasil,Telkomsel,Voucher Game 50.000,E-Wallet,Aplikasi,Jawa Barat,-,Iya,1000,49000
+729,2026-01-04 00:00:00,TR-20260104-00000026,Berhasil,Voucher Game,100000,0,Semarang,Pembelian Berhasil,Axis,Voucher Game 100.000,Virtual Account,Agen,Jawa Tengah,-,Iya,2000,98000
+730,2026-01-10 00:00:00,TR-20260110-00000029,Pending,Token Listrik,200000,0,Kota Semarang,Pembelian Pending,XL,Token Listrik 200.000,Transfer Bank,Aplikasi,Jawa Tengah,-,Tidak,0,200000
+731,2026-01-18 00:00:00,TR-20260118-00000025,Dibatalkan,Pulsa,100000,100000,Kota Depok,Pembelian Dibatalkan,Axis,Pulsa 100.000,E-Wallet,Agen,Jawa Barat,Dibatalkan pelanggan,Tidak,0,100000
+732,2026-01-06 00:00:00,TR-20260106-00000018,Pending,Top Up E-Wallet,500000,0,Kota Pontianak,Pembelian Pending,Telkomsel,Top Up E-Wallet 500.000,Transfer Bank,Aplikasi,Kalimantan Barat,-,Tidak,0,500000
+733,2026-01-19 00:00:00,TR-20260119-00000022,Berhasil,Kuota,50000,0,Kota Denpasar,Pembelian Berhasil,Telkomsel,Kuota 10 GB,QRIS,Website,Bali,-,Tidak,0,50000
+734,2026-01-04 00:00:00,TR-20260104-00000027,Gagal,Pulsa,50000,50000,Deli Serdang,Pembelian Gagal,Axis,Pulsa 50.000,Transfer Bank,Aplikasi,Sumatera Utara,Gangguan operator,Iya,0,50000
+735,2026-01-17 00:00:00,TR-20260117-00000022,Gagal,Pulsa,100000,100000,Kota Jakarta Selatan,Pembelian Gagal,Tri,Pulsa 100.000,E-Wallet,Aplikasi,DKI Jakarta,Nomor tidak valid,Iya,0,100000
+736,2026-01-08 00:00:00,TR-20260108-00000021,Berhasil,Token Listrik,100000,0,Kota Cirebon,Pembelian Berhasil,Tri,Token Listrik 100.000,Tunai,Website,Jawa Barat,-,Tidak,0,100000
+737,2026-01-12 00:00:00,TR-20260112-00000031,Berhasil,Top Up E-Wallet,100000,0,Kota Bandar Lampung,Pembelian Berhasil,Telkomsel,Top Up E-Wallet 100.000,Transfer Bank,Agen,Lampung,-,Tidak,0,100000
+738,2026-01-18 00:00:00,TR-20260118-00000026,Berhasil,Pulsa,50000,0,Kota Bekasi,Pembelian Berhasil,XL,Pulsa 50.000,QRIS,Website,Jawa Barat,-,Tidak,0,50000
+739,2026-01-01 00:00:00,TR-20260101-00000032,Berhasil,Kuota,100000,0,Kota Cirebon,Pembelian Berhasil,Telkomsel,Kuota 50 GB,Virtual Account,Agen,Jawa Barat,-,Iya,2000,98000
+740,2026-01-18 00:00:00,TR-20260118-00000027,Berhasil,Token Listrik,500000,0,Deli Serdang,Pembelian Berhasil,Indosat,Token Listrik 500.000,Transfer Bank,WhatsApp,Sumatera Utara,-,Iya,25000,475000
+741,2026-01-11 00:00:00,TR-20260111-00000036,Berhasil,Kuota,35000,0,Kota Jakarta Pusat,Pembelian Berhasil,Indosat,Kuota 5 GB,QRIS,Agen,DKI Jakarta,-,Iya,700,34300
+742,2026-01-04 00:00:00,TR-20260104-00000028,Berhasil,Kuota,50000,0,Kota Jakarta Pusat,Pembelian Berhasil,Telkomsel,Kuota 10 GB,QRIS,Aplikasi,DKI Jakarta,-,Tidak,0,50000
+743,2026-01-31 00:00:00,TR-20260131-00000017,Berhasil,Pulsa,100000,0,Kota Cirebon,Pembelian Berhasil,Telkomsel,Pulsa 100.000,QRIS,Website,Jawa Barat,-,Iya,2000,98000
+744,2026-01-19 00:00:00,TR-20260119-00000023,Berhasil,Token Listrik,100000,0,Kota Surabaya,Pembelian Berhasil,XL,Token Listrik 100.000,QRIS,Aplikasi,Jawa Timur,-,Iya,2000,98000
+745,2026-01-18 00:00:00,TR-20260118-00000028,Gagal,Kuota,100000,100000,Kota Bekasi,Pembelian Gagal,Indosat,Kuota 50 GB,Transfer Bank,WhatsApp,Jawa Barat,Timeout,Tidak,0,100000
+746,2026-01-13 00:00:00,TR-20260113-00000027,Berhasil,Kuota,50000,0,Kota Jakarta Utara,Pembelian Berhasil,Smartfren,Kuota 10 GB,Transfer Bank,Website,DKI Jakarta,-,Tidak,0,50000
+747,2026-01-24 00:00:00,TR-20260124-00000029,Berhasil,Voucher Game,10000,0,Kota Bandar Lampung,Pembelian Berhasil,Indosat,Voucher Game 10.000,QRIS,Aplikasi,Lampung,-,Iya,200,9800
+748,2026-01-10 00:00:00,TR-20260110-00000030,Berhasil,Pulsa,200000,0,Kota Tangerang,Pembelian Berhasil,Telkomsel,Pulsa 200.000,QRIS,Aplikasi,Banten,-,Tidak,0,200000
+749,2026-01-19 00:00:00,TR-20260119-00000024,Berhasil,Pulsa,50000,0,Kota Bekasi,Pembelian Berhasil,Tri,Pulsa 50.000,Transfer Bank,Aplikasi,Jawa Barat,-,Tidak,0,50000
+750,2026-01-18 00:00:00,TR-20260118-00000029,Berhasil,Pulsa,100000,0,Semarang,Pembelian Berhasil,Telkomsel,Pulsa 100.000,QRIS,Aplikasi,Jawa Tengah,-,Iya,2000,98000
+751,2026-01-31 00:00:00,TR-20260131-00000018,Berhasil,Voucher Game,50000,0,Kota Jakarta Timur,Pembelian Berhasil,XL,Voucher Game 50.000,E-Wallet,Website,DKI Jakarta,-,Tidak,0,50000
+752,2026-01-29 00:00:00,TR-20260129-00000018,Berhasil,Pulsa,100000,0,Kota Yogyakarta,Pembelian Berhasil,Telkomsel,Pulsa 100.000,Tunai,Agen,DI Yogyakarta,-,Iya,2000,98000
+753,2026-01-24 00:00:00,TR-20260124-00000030,Berhasil,Kuota,75000,0,Kota Depok,Pembelian Berhasil,Axis,Kuota 20 GB,Transfer Bank,Aplikasi,Jawa Barat,-,Tidak,0,75000
+754,2026-01-02 00:00:00,TR-20260102-00000030,Berhasil,Token Listrik,200000,0,Kota Pekanbaru,Pembelian Berhasil,Axis,Token Listrik 200.000,QRIS,Website,Riau,-,Iya,4000,196000
+755,2026-01-12 00:00:00,TR-20260112-00000032,Dibatalkan,Kuota,35000,35000,Semarang,Pembelian Dibatalkan,Telkomsel,Kuota 5 GB,QRIS,Aplikasi,Jawa Tengah,Dibatalkan pelanggan,Tidak,0,35000
+756,2026-01-14 00:00:00,TR-20260114-00000023,Berhasil,Token Listrik,20000,0,Kota Bekasi,Pembelian Berhasil,XL,Token Listrik 20.000,Virtual Account,Website,Jawa Barat,-,Iya,400,19600
+757,2026-01-17 00:00:00,TR-20260117-00000023,Berhasil,Kuota,50000,0,Kota Bandung,Pembelian Berhasil,Telkomsel,Kuota 10 GB,E-Wallet,Aplikasi,Jawa Barat,-,Iya,1000,49000
+758,2026-01-26 00:00:00,TR-20260126-00000030,Berhasil,Token Listrik,200000,0,Deli Serdang,Pembelian Berhasil,Telkomsel,Token Listrik 200.000,Transfer Bank,Aplikasi,Sumatera Utara,-,Tidak,0,200000
+759,2026-01-23 00:00:00,TR-20260123-00000029,Berhasil,Token Listrik,50000,0,Kota Cirebon,Pembelian Berhasil,Indosat,Token Listrik 50.000,Tunai,Agen,Jawa Barat,-,Iya,1000,49000
+760,2026-01-24 00:00:00,TR-20260124-00000031,Berhasil,Kuota,35000,0,Kota Jakarta Utara,Pembelian Berhasil,Indosat,Kuota 5 GB,E-Wallet,WhatsApp,DKI Jakarta,-,Tidak,0,35000
+761,2026-01-19 00:00:00,TR-20260119-00000025,Pending,Kuota,15000,0,Kota Tangerang,Pembelian Pending,XL,Kuota 1 GB,Transfer Bank,Website,Banten,-,Iya,0,15000
+762,2026-01-16 00:00:00,TR-20260116-00000021,Berhasil,Pulsa,25000,0,Deli Serdang,Pembelian Berhasil,Indosat,Pulsa 25.000,Transfer Bank,Agen,Sumatera Utara,-,Iya,500,24500
+763,2026-01-26 00:00:00,TR-20260126-00000031,Berhasil,Voucher Game,10000,0,Kota Semarang,Pembelian Berhasil,Telkomsel,Voucher Game 10.000,Transfer Bank,WhatsApp,Jawa Tengah,-,Tidak,0,10000
+764,2026-01-27 00:00:00,TR-20260127-00000019,Berhasil,Kuota,100000,0,Kota Bekasi,Pembelian Berhasil,Telkomsel,Kuota 50 GB,QRIS,Agen,Jawa Barat,-,Tidak,0,100000
+765,2026-01-25 00:00:00,TR-20260125-00000022,Berhasil,Kuota,15000,0,Deli Serdang,Pembelian Berhasil,Telkomsel,Kuota 1 GB,QRIS,Aplikasi,Sumatera Utara,-,Tidak,0,15000
+766,2026-01-14 00:00:00,TR-20260114-00000024,Berhasil,Top Up E-Wallet,500000,0,Kabupaten Sleman,Pembelian Berhasil,Telkomsel,Top Up E-Wallet 500.000,E-Wallet,Aplikasi,DI Yogyakarta,-,Iya,25000,475000
+767,2026-01-27 00:00:00,TR-20260127-00000020,Gagal,Voucher Game,150000,150000,Kota Bekasi,Pembelian Gagal,Telkomsel,Voucher Game 150.000,QRIS,Aplikasi,Jawa Barat,Nomor tidak valid,Iya,0,150000
+768,2026-01-15 00:00:00,TR-20260115-00000031,Berhasil,Kuota,35000,0,Kota Makassar,Pembelian Berhasil,Smartfren,Kuota 5 GB,Transfer Bank,WhatsApp,Sulawesi Selatan,-,Tidak,0,35000
+769,2026-01-22 00:00:00,TR-20260122-00000019,Berhasil,Kuota,100000,0,Kabupaten Bogor,Pembelian Berhasil,Tri,Kuota 50 GB,QRIS,Aplikasi,Jawa Barat,-,Iya,2000,98000
+770,2026-01-14 00:00:00,TR-20260114-00000025,Pending,Kuota,75000,0,Kota Bandung,Pembelian Pending,Tri,Kuota 20 GB,Transfer Bank,Aplikasi,Jawa Barat,-,Tidak,0,75000
+771,2026-01-29 00:00:00,TR-20260129-00000019,Berhasil,Kuota,50000,0,Kota Jakarta Selatan,Pembelian Berhasil,Telkomsel,Kuota 10 GB,E-Wallet,Aplikasi,DKI Jakarta,-,Tidak,0,50000
+772,2026-01-27 00:00:00,TR-20260127-00000021,Berhasil,Voucher Game,100000,0,Kota Tangerang Selatan,Pembelian Berhasil,Telkomsel,Voucher Game 100.000,Transfer Bank,Aplikasi,Banten,-,Tidak,0,100000
+773,2026-01-23 00:00:00,TR-20260123-00000030,Berhasil,Kuota,50000,0,Kota Pontianak,Pembelian Berhasil,Indosat,Kuota 10 GB,Transfer Bank,Website,Kalimantan Barat,-,Tidak,0,50000
+774,2026-01-03 00:00:00,TR-20260103-00000019,Berhasil,Token Listrik,500000,0,Kota Bekasi,Pembelian Berhasil,Telkomsel,Token Listrik 500.000,Transfer Bank,Aplikasi,Jawa Barat,-,Iya,25000,475000
+775,2026-01-10 00:00:00,TR-20260110-00000031,Berhasil,Token Listrik,50000,0,Kota Solo,Pembelian Berhasil,Telkomsel,Token Listrik 50.000,QRIS,Aplikasi,Jawa Tengah,-,Tidak,0,50000
+776,2026-01-29 00:00:00,TR-20260129-00000020,Berhasil,Pulsa,25000,0,Kabupaten Bandung,Pembelian Berhasil,Tri,Pulsa 25.000,QRIS,Aplikasi,Jawa Barat,-,Tidak,0,25000
+777,2026-01-17 00:00:00,TR-20260117-00000024,Berhasil,Voucher Game,100000,0,Semarang,Pembelian Berhasil,Axis,Voucher Game 100.000,Transfer Bank,Aplikasi,Jawa Tengah,-,Iya,2000,98000
+778,2026-01-09 00:00:00,TR-20260109-00000019,Berhasil,Top Up E-Wallet,200000,0,Kota Yogyakarta,Pembelian Berhasil,Smartfren,Top Up E-Wallet 200.000,QRIS,Aplikasi,DI Yogyakarta,-,Iya,4000,196000
+779,2026-01-12 00:00:00,TR-20260112-00000033,Berhasil,Top Up E-Wallet,100000,0,Kabupaten Sleman,Pembelian Berhasil,XL,Top Up E-Wallet 100.000,E-Wallet,Agen,DI Yogyakarta,-,Iya,2000,98000
+780,2026-01-16 00:00:00,TR-20260116-00000022,Berhasil,Token Listrik,100000,0,Semarang,Pembelian Berhasil,Telkomsel,Token Listrik 100.000,E-Wallet,Aplikasi,Jawa Tengah,-,Tidak,0,100000
+781,2026-01-19 00:00:00,TR-20260119-00000026,Berhasil,Pulsa,200000,0,Semarang,Pembelian Berhasil,Tri,Pulsa 200.000,E-Wallet,Website,Jawa Tengah,-,Iya,4000,196000
+782,2026-01-01 00:00:00,TR-20260101-00000033,Berhasil,Top Up E-Wallet,100000,0,Kabupaten Bandung,Pembelian Berhasil,Axis,Top Up E-Wallet 100.000,QRIS,Agen,Jawa Barat,-,Iya,2000,98000
+783,2026-01-02 00:00:00,TR-20260102-00000031,Berhasil,Pulsa,50000,0,Deli Serdang,Pembelian Berhasil,Telkomsel,Pulsa 50.000,QRIS,WhatsApp,Sumatera Utara,-,Tidak,0,50000
+784,2026-01-21 00:00:00,TR-20260121-00000016,Gagal,Pulsa,200000,200000,Kota Jakarta Barat,Pembelian Gagal,Indosat,Pulsa 200.000,E-Wallet,WhatsApp,DKI Jakarta,Nomor tidak valid,Tidak,0,200000
+785,2026-01-29 00:00:00,TR-20260129-00000021,Berhasil,Pulsa,50000,0,Kota Solo,Pembelian Berhasil,Telkomsel,Pulsa 50.000,Transfer Bank,Aplikasi,Jawa Tengah,-,Tidak,0,50000
+786,2026-01-05 00:00:00,TR-20260105-00000020,Berhasil,Pulsa,200000,0,Kota Jakarta Selatan,Pembelian Berhasil,Tri,Pulsa 200.000,E-Wallet,Aplikasi,DKI Jakarta,-,Iya,4000,196000
+787,2026-01-19 00:00:00,TR-20260119-00000027,Berhasil,Kuota,75000,0,Kabupaten Bandung,Pembelian Berhasil,Axis,Kuota 20 GB,E-Wallet,Aplikasi,Jawa Barat,-,Tidak,0,75000
+788,2026-01-17 00:00:00,TR-20260117-00000025,Berhasil,Kuota,35000,0,Kota Tangerang Selatan,Pembelian Berhasil,Smartfren,Kuota 5 GB,E-Wallet,Aplikasi,Banten,-,Iya,700,34300
+789,2026-01-04 00:00:00,TR-20260104-00000029,Berhasil,Voucher Game,10000,0,Kota Pekanbaru,Pembelian Berhasil,XL,Voucher Game 10.000,QRIS,Agen,Riau,-,Iya,200,9800
+790,2026-01-20 00:00:00,TR-20260120-00000029,Berhasil,Kuota,75000,0,Kota Jakarta Selatan,Pembelian Berhasil,Axis,Kuota 20 GB,QRIS,Aplikasi,DKI Jakarta,-,Tidak,0,75000
+791,2026-01-20 00:00:00,TR-20260120-00000030,Berhasil,Kuota,100000,0,Kota Makassar,Pembelian Berhasil,Indosat,Kuota 50 GB,QRIS,Website,Sulawesi Selatan,-,Tidak,0,100000
+792,2026-01-29 00:00:00,TR-20260129-00000022,Berhasil,Pulsa,10000,0,Kota Bandung,Pembelian Berhasil,Telkomsel,Pulsa 10.000,QRIS,Aplikasi,Jawa Barat,-,Tidak,0,10000
+793,2026-01-15 00:00:00,TR-20260115-00000032,Berhasil,Kuota,35000,0,Kota Balikpapan,Pembelian Berhasil,Axis,Kuota 5 GB,Transfer Bank,Website,Kalimantan Timur,-,Tidak,0,35000
+794,2026-01-03 00:00:00,TR-20260103-00000020,Gagal,Kuota,75000,75000,Semarang,Pembelian Gagal,Indosat,Kuota 20 GB,QRIS,Website,Jawa Tengah,Stok produk habis,Iya,0,75000
+795,2026-01-29 00:00:00,TR-20260129-00000023,Berhasil,Kuota,35000,0,Kota Depok,Pembelian Berhasil,Indosat,Kuota 5 GB,Virtual Account,Aplikasi,Jawa Barat,-,Iya,700,34300
+796,2026-01-20 00:00:00,TR-20260120-00000031,Berhasil,Top Up E-Wallet,100000,0,Kota Malang,Pembelian Berhasil,Indosat,Top Up E-Wallet 100.000,QRIS,Aplikasi,Jawa Timur,-,Tidak,0,100000
+797,2026-01-19 00:00:00,TR-20260119-00000028,Dibatalkan,Top Up E-Wallet,200000,200000,Kota Bandung,Pembelian Dibatalkan,Tri,Top Up E-Wallet 200.000,E-Wallet,Aplikasi,Jawa Barat,Dibatalkan pelanggan,Iya,0,200000
+798,2026-01-14 00:00:00,TR-20260114-00000026,Berhasil,Kuota,15000,0,Kota Tangerang,Pembelian Berhasil,Telkomsel,Kuota 1 GB,Virtual Account,Aplikasi,Banten,-,Tidak,0,15000
+799,2026-01-12 00:00:00,TR-20260112-00000034,Berhasil,Kuota,35000,0,Kota Surabaya,Pembelian Berhasil,Telkomsel,Kuota 5 GB,Transfer Bank,WhatsApp,Jawa Timur,-,Tidak,0,35000
+800,2026-01-08 00:00:00,TR-20260108-00000022,Berhasil,Pulsa,50000,0,Kota Surabaya,Pembelian Berhasil,Telkomsel,Pulsa 50.000,E-Wallet,Website,Jawa Timur,-,Tidak,0,50000
+801,2026-01-25 00:00:00,TR-20260125-00000023,Berhasil,Kuota,100000,0,Deli Serdang,Pembelian Berhasil,Telkomsel,Kuota 50 GB,Transfer Bank,Aplikasi,Sumatera Utara,-,Iya,2000,98000
+802,2026-01-16 00:00:00,TR-20260116-00000023,Berhasil,Top Up E-Wallet,50000,0,Kota Balikpapan,Pembelian Berhasil,Indosat,Top Up E-Wallet 50.000,Virtual Account,Aplikasi,Kalimantan Timur,-,Tidak,0,50000
+803,2026-01-14 00:00:00,TR-20260114-00000027,Gagal,Top Up E-Wallet,100000,100000,Kota Bekasi,Pembelian Gagal,Indosat,Top Up E-Wallet 100.000,QRIS,Aplikasi,Jawa Barat,Gangguan operator,Iya,0,100000
+804,2026-01-05 00:00:00,TR-20260105-00000021,Berhasil,Top Up E-Wallet,200000,0,Kota Bandar Lampung,Pembelian Berhasil,Tri,Top Up E-Wallet 200.000,Transfer Bank,Website,Lampung,-,Iya,4000,196000
+805,2026-01-14 00:00:00,TR-20260114-00000028,Gagal,Voucher Game,150000,150000,Kota Bandar Lampung,Pembelian Gagal,Smartfren,Voucher Game 150.000,Transfer Bank,Agen,Lampung,Stok produk habis,Tidak,0,150000
+806,2026-01-22 00:00:00,TR-20260122-00000020,Berhasil,Token Listrik,200000,0,Kota Jakarta Utara,Pembelian Berhasil,XL,Token Listrik 200.000,E-Wallet,Website,DKI Jakarta,-,Tidak,0,200000
+807,2026-01-19 00:00:00,TR-20260119-00000029,Gagal,Top Up E-Wallet,500000,500000,Kota Bekasi,Pembelian Gagal,Tri,Top Up E-Wallet 500.000,QRIS,WhatsApp,Jawa Barat,Nomor tidak valid,Tidak,0,500000
+808,2026-01-15 00:00:00,TR-20260115-00000033,Berhasil,Voucher Game,10000,0,Kota Pontianak,Pembelian Berhasil,Telkomsel,Voucher Game 10.000,QRIS,Agen,Kalimantan Barat,-,Tidak,0,10000
+809,2026-01-22 00:00:00,TR-20260122-00000021,Gagal,Pulsa,10000,10000,Kota Depok,Pembelian Gagal,Tri,Pulsa 10.000,E-Wallet,Aplikasi,Jawa Barat,Nomor tidak valid,Iya,0,10000
+810,2026-01-28 00:00:00,TR-20260128-00000027,Berhasil,Pulsa,25000,0,Semarang,Pembelian Berhasil,Tri,Pulsa 25.000,Transfer Bank,Aplikasi,Jawa Tengah,-,Iya,500,24500
+811,2026-01-08 00:00:00,TR-20260108-00000023,Berhasil,Token Listrik,20000,0,Kota Denpasar,Pembelian Berhasil,Telkomsel,Token Listrik 20.000,Virtual Account,Agen,Bali,-,Iya,400,19600
+812,2026-01-06 00:00:00,TR-20260106-00000019,Berhasil,Pulsa,100000,0,Semarang,Pembelian Berhasil,Indosat,Pulsa 100.000,QRIS,WhatsApp,Jawa Tengah,-,Iya,2000,98000
+813,2026-01-19 00:00:00,TR-20260119-00000030,Berhasil,Pulsa,50000,0,Deli Serdang,Pembelian Berhasil,Telkomsel,Pulsa 50.000,E-Wallet,Agen,Sumatera Utara,-,Tidak,0,50000
+814,2026-01-09 00:00:00,TR-20260109-00000020,Berhasil,Pulsa,25000,0,Kota Malang,Pembelian Berhasil,Axis,Pulsa 25.000,QRIS,Agen,Jawa Timur,-,Iya,500,24500
+815,2026-01-16 00:00:00,TR-20260116-00000024,Berhasil,Pulsa,10000,0,Kota Bekasi,Pembelian Berhasil,Tri,Pulsa 10.000,QRIS,Agen,Jawa Barat,-,Tidak,0,10000
+816,2026-01-03 00:00:00,TR-20260103-00000021,Berhasil,Pulsa,100000,0,Kota Bandung,Pembelian Berhasil,XL,Pulsa 100.000,Transfer Bank,Aplikasi,Jawa Barat,-,Tidak,0,100000
+817,2026-01-11 00:00:00,TR-20260111-00000037,Berhasil,Kuota,100000,0,Kota Jakarta Selatan,Pembelian Berhasil,Axis,Kuota 50 GB,QRIS,Aplikasi,DKI Jakarta,-,Tidak,0,100000
+818,2026-01-15 00:00:00,TR-20260115-00000034,Pending,Top Up E-Wallet,50000,0,Kota Bandung,Pembelian Pending,Telkomsel,Top Up E-Wallet 50.000,Transfer Bank,Aplikasi,Jawa Barat,-,Iya,0,50000
+819,2026-01-15 00:00:00,TR-20260115-00000035,Berhasil,Token Listrik,500000,0,Kota Bandar Lampung,Pembelian Berhasil,Indosat,Token Listrik 500.000,QRIS,Website,Lampung,-,Iya,25000,475000
+820,2026-01-12 00:00:00,TR-20260112-00000035,Berhasil,Kuota,15000,0,Kota Surabaya,Pembelian Berhasil,Telkomsel,Kuota 1 GB,E-Wallet,Aplikasi,Jawa Timur,-,Tidak,0,15000
+821,2026-01-04 00:00:00,TR-20260104-00000030,Gagal,Token Listrik,200000,200000,Deli Serdang,Pembelian Gagal,Telkomsel,Token Listrik 200.000,Transfer Bank,Agen,Sumatera Utara,Gangguan operator,Tidak,0,200000
+822,2026-01-08 00:00:00,TR-20260108-00000024,Gagal,Token Listrik,500000,500000,Kabupaten Bandung,Pembelian Gagal,Indosat,Token Listrik 500.000,QRIS,Website,Jawa Barat,Nomor tidak valid,Tidak,0,500000
+823,2026-01-13 00:00:00,TR-20260113-00000028,Pending,Kuota,50000,0,Kota Jakarta Timur,Pembelian Pending,Indosat,Kuota 10 GB,E-Wallet,Aplikasi,DKI Jakarta,-,Iya,0,50000
+824,2026-01-24 00:00:00,TR-20260124-00000032,Berhasil,Kuota,15000,0,Kota Surabaya,Pembelian Berhasil,Indosat,Kuota 1 GB,E-Wallet,Agen,Jawa Timur,-,Tidak,0,15000
+825,2026-01-15 00:00:00,TR-20260115-00000036,Berhasil,Kuota,35000,0,Deli Serdang,Pembelian Berhasil,XL,Kuota 5 GB,QRIS,Website,Sumatera Utara,-,Tidak,0,35000
+826,2026-01-08 00:00:00,TR-20260108-00000025,Berhasil,Voucher Game,100000,0,Kota Bogor,Pembelian Berhasil,Axis,Voucher Game 100.000,QRIS,Aplikasi,Jawa Barat,-,Iya,2000,98000
+827,2026-01-29 00:00:00,TR-20260129-00000024,Berhasil,Kuota,100000,0,Kota Bandung,Pembelian Berhasil,Axis,Kuota 50 GB,QRIS,Aplikasi,Jawa Barat,-,Iya,2000,98000
+828,2026-01-17 00:00:00,TR-20260117-00000026,Berhasil,Kuota,50000,0,Kota Tangerang,Pembelian Berhasil,XL,Kuota 10 GB,QRIS,Website,Banten,-,Tidak,0,50000
+829,2026-01-19 00:00:00,TR-20260119-00000031,Berhasil,Pulsa,200000,0,Kabupaten Bandung,Pembelian Berhasil,Indosat,Pulsa 200.000,QRIS,Aplikasi,Jawa Barat,-,Iya,4000,196000
+830,2026-01-20 00:00:00,TR-20260120-00000032,Berhasil,Kuota,15000,0,Kota Tangerang Selatan,Pembelian Berhasil,Telkomsel,Kuota 1 GB,QRIS,Website,Banten,-,Tidak,0,15000
+831,2026-01-01 00:00:00,TR-20260101-00000034,Berhasil,Pulsa,10000,0,Deli Serdang,Pembelian Berhasil,Smartfren,Pulsa 10.000,QRIS,Aplikasi,Sumatera Utara,-,Tidak,0,10000
+832,2026-01-22 00:00:00,TR-20260122-00000022,Gagal,Kuota,100000,100000,Kota Yogyakarta,Pembelian Gagal,Tri,Kuota 50 GB,Transfer Bank,Aplikasi,DI Yogyakarta,Nomor tidak valid,Tidak,0,100000
+833,2026-01-29 00:00:00,TR-20260129-00000025,Berhasil,Pulsa,25000,0,Kota Denpasar,Pembelian Berhasil,Tri,Pulsa 25.000,Transfer Bank,Aplikasi,Bali,-,Tidak,0,25000
+834,2026-01-07 00:00:00,TR-20260107-00000028,Gagal,Pulsa,100000,100000,Kota Jakarta Selatan,Pembelian Gagal,Indosat,Pulsa 100.000,E-Wallet,Aplikasi,DKI Jakarta,Stok produk habis,Tidak,0,100000
+835,2026-01-19 00:00:00,TR-20260119-00000032,Berhasil,Voucher Game,50000,0,Kota Malang,Pembelian Berhasil,Telkomsel,Voucher Game 50.000,Transfer Bank,Website,Jawa Timur,-,Tidak,0,50000
+836,2026-01-06 00:00:00,TR-20260106-00000020,Berhasil,Pulsa,200000,0,Kota Palembang,Pembelian Berhasil,Tri,Pulsa 200.000,QRIS,Website,Sumatera Selatan,-,Tidak,0,200000
+837,2026-01-24 00:00:00,TR-20260124-00000033,Pending,Kuota,75000,0,Kota Semarang,Pembelian Pending,Smartfren,Kuota 20 GB,Transfer Bank,Website,Jawa Tengah,-,Tidak,0,75000
+838,2026-01-05 00:00:00,TR-20260105-00000022,Berhasil,Kuota,35000,0,Semarang,Pembelian Berhasil,Telkomsel,Kuota 5 GB,QRIS,Agen,Jawa Tengah,-,Iya,700,34300
+839,2026-01-06 00:00:00,TR-20260106-00000021,Berhasil,Voucher Game,100000,0,Kota Balikpapan,Pembelian Berhasil,Telkomsel,Voucher Game 100.000,QRIS,Agen,Kalimantan Timur,-,Tidak,0,100000
+840,2026-01-27 00:00:00,TR-20260127-00000022,Berhasil,Kuota,50000,0,Kota Yogyakarta,Pembelian Berhasil,Indosat,Kuota 10 GB,Virtual Account,WhatsApp,DI Yogyakarta,-,Tidak,0,50000
+841,2026-01-05 00:00:00,TR-20260105-00000023,Dibatalkan,Kuota,35000,35000,Kota Batam,Pembelian Dibatalkan,Axis,Kuota 5 GB,QRIS,Aplikasi,Kepulauan Riau,Dibatalkan pelanggan,Tidak,0,35000
+842,2026-01-28 00:00:00,TR-20260128-00000028,Berhasil,Pulsa,200000,0,Kabupaten Bandung,Pembelian Berhasil,Telkomsel,Pulsa 200.000,Transfer Bank,Agen,Jawa Barat,-,Tidak,0,200000
+843,2026-01-22 00:00:00,TR-20260122-00000023,Berhasil,Kuota,75000,0,Kota Cirebon,Pembelian Berhasil,Tri,Kuota 20 GB,Transfer Bank,Website,Jawa Barat,-,Tidak,0,75000
+844,2026-01-01 00:00:00,TR-20260101-00000035,Berhasil,Voucher Game,50000,0,Kota Medan,Pembelian Berhasil,Telkomsel,Voucher Game 50.000,Transfer Bank,Aplikasi,Sumatera Utara,-,Iya,1000,49000
+845,2026-01-29 00:00:00,TR-20260129-00000026,Gagal,Pulsa,100000,100000,Semarang,Pembelian Gagal,Telkomsel,Pulsa 100.000,Tunai,Website,Jawa Tengah,Saldo tidak cukup,Iya,0,100000
+846,2026-01-07 00:00:00,TR-20260107-00000029,Berhasil,Kuota,35000,0,Semarang,Pembelian Berhasil,Indosat,Kuota 5 GB,E-Wallet,Agen,Jawa Tengah,-,Iya,700,34300
+847,2026-01-13 00:00:00,TR-20260113-00000029,Berhasil,Kuota,75000,0,Kota Jakarta Utara,Pembelian Berhasil,XL,Kuota 20 GB,Transfer Bank,WhatsApp,DKI Jakarta,-,Iya,1500,73500
+848,2026-01-08 00:00:00,TR-20260108-00000026,Berhasil,Kuota,35000,0,Kota Solo,Pembelian Berhasil,XL,Kuota 5 GB,QRIS,Agen,Jawa Tengah,-,Tidak,0,35000
+849,2026-01-27 00:00:00,TR-20260127-00000023,Dibatalkan,Kuota,75000,75000,Kota Bekasi,Pembelian Dibatalkan,Axis,Kuota 20 GB,E-Wallet,Website,Jawa Barat,Dibatalkan pelanggan,Tidak,0,75000
+850,2026-01-12 00:00:00,TR-20260112-00000036,Berhasil,Pulsa,10000,0,Deli Serdang,Pembelian Berhasil,XL,Pulsa 10.000,Transfer Bank,Aplikasi,Sumatera Utara,-,Iya,200,9800
+851,2026-01-20 00:00:00,TR-20260120-00000033,Dibatalkan,Top Up E-Wallet,200000,200000,Kota Surabaya,Pembelian Dibatalkan,Indosat,Top Up E-Wallet 200.000,Tunai,Aplikasi,Jawa Timur,Dibatalkan sistem (duplikat),Iya,0,200000
+852,2026-01-02 00:00:00,TR-20260102-00000032,Berhasil,Token Listrik,100000,0,Kota Bekasi,Pembelian Berhasil,Telkomsel,Token Listrik 100.000,Transfer Bank,Aplikasi,Jawa Barat,-,Iya,2000,98000
+853,2026-01-18 00:00:00,TR-20260118-00000030,Berhasil,Pulsa,25000,0,Kota Jakarta Utara,Pembelian Berhasil,Telkomsel,Pulsa 25.000,E-Wallet,Agen,DKI Jakarta,-,Iya,500,24500
+854,2026-01-23 00:00:00,TR-20260123-00000031,Berhasil,Kuota,35000,0,Kota Malang,Pembelian Berhasil,XL,Kuota 5 GB,Virtual Account,Aplikasi,Jawa Timur,-,Iya,700,34300
+855,2026-01-09 00:00:00,TR-20260109-00000021,Pending,Kuota,100000,0,Kota Jakarta Timur,Pembelian Pending,Indosat,Kuota 50 GB,E-Wallet,Aplikasi,DKI Jakarta,-,Tidak,0,100000
+856,2026-01-26 00:00:00,TR-20260126-00000032,Berhasil,Top Up E-Wallet,100000,0,Kota Palembang,Pembelian Berhasil,XL,Top Up E-Wallet 100.000,E-Wallet,Agen,Sumatera Selatan,-,Iya,2000,98000
+857,2026-01-12 00:00:00,TR-20260112-00000037,Berhasil,Top Up E-Wallet,50000,0,Kota Batam,Pembelian Berhasil,Tri,Top Up E-Wallet 50.000,QRIS,Aplikasi,Kepulauan Riau,-,Iya,1000,49000
+858,2026-01-19 00:00:00,TR-20260119-00000033,Berhasil,Voucher Game,150000,0,Kota Bandar Lampung,Pembelian Berhasil,Tri,Voucher Game 150.000,QRIS,Aplikasi,Lampung,-,Iya,3000,147000
+859,2026-01-08 00:00:00,TR-20260108-00000027,Berhasil,Top Up E-Wallet,100000,0,Semarang,Pembelian Berhasil,Telkomsel,Top Up E-Wallet 100.000,QRIS,Website,Jawa Tengah,-,Tidak,0,100000
+860,2026-01-02 00:00:00,TR-20260102-00000033,Berhasil,Pulsa,10000,0,Kota Bandar Lampung,Pembelian Berhasil,Telkomsel,Pulsa 10.000,E-Wallet,Agen,Lampung,-,Tidak,0,10000
+861,2026-01-01 00:00:00,TR-20260101-00000036,Berhasil,Kuota,50000,0,Kota Tangerang,Pembelian Berhasil,XL,Kuota 10 GB,QRIS,Website,Banten,-,Iya,1000,49000
+862,2026-01-07 00:00:00,TR-20260107-00000030,Dibatalkan,Voucher Game,10000,10000,Kota Bandung,Pembelian Dibatalkan,Tri,Voucher Game 10.000,Virtual Account,Website,Jawa Barat,Dibatalkan pelanggan,Iya,0,10000
+863,2026-01-13 00:00:00,TR-20260113-00000030,Berhasil,Kuota,75000,0,Kota Bandung,Pembelian Berhasil,Smartfren,Kuota 20 GB,Transfer Bank,Website,Jawa Barat,-,Iya,1500,73500
+864,2026-01-10 00:00:00,TR-20260110-00000032,Berhasil,Voucher Game,150000,0,Kota Surabaya,Pembelian Berhasil,Smartfren,Voucher Game 150.000,E-Wallet,Aplikasi,Jawa Timur,-,Iya,3000,147000
+865,2026-01-18 00:00:00,TR-20260118-00000031,Berhasil,Kuota,100000,0,Kota Bekasi,Pembelian Berhasil,Indosat,Kuota 50 GB,E-Wallet,Aplikasi,Jawa Barat,-,Iya,2000,98000
+866,2026-01-02 00:00:00,TR-20260102-00000034,Berhasil,Pulsa,25000,0,Deli Serdang,Pembelian Berhasil,Indosat,Pulsa 25.000,Transfer Bank,Aplikasi,Sumatera Utara,-,Tidak,0,25000
+867,2026-01-24 00:00:00,TR-20260124-00000034,Pending,Pulsa,200000,0,Kota Jakarta Utara,Pembelian Pending,Tri,Pulsa 200.000,QRIS,Aplikasi,DKI Jakarta,-,Iya,0,200000
+868,2026-01-01 00:00:00,TR-20260101-00000037,Pending,Pulsa,50000,0,Kota Batam,Pembelian Pending,Telkomsel,Pulsa 50.000,Transfer Bank,WhatsApp,Kepulauan Riau,-,Iya,0,50000
+869,2026-01-02 00:00:00,TR-20260102-00000035,Gagal,Kuota,35000,35000,Kota Balikpapan,Pembelian Gagal,Indosat,Kuota 5 GB,QRIS,Aplikasi,Kalimantan Timur,Timeout,Iya,0,35000
+870,2026-01-26 00:00:00,TR-20260126-00000033,Gagal,Pulsa,100000,100000,Kabupaten Bandung,Pembelian Gagal,Tri,Pulsa 100.000,QRIS,Aplikasi,Jawa Barat,Gangguan operator,Iya,0,100000
+871,2026-01-19 00:00:00,TR-20260119-00000034,Gagal,Pulsa,100000,100000,Kota Depok,Pembelian Gagal,Tri,Pulsa 100.000,QRIS,Website,Jawa Barat,Nomor tidak valid,Iya,0,100000
+872,2026-01-11 00:00:00,TR-20260111-00000038,Gagal,Pulsa,100000,100000,Kota Surabaya,Pembelian Gagal,XL,Pulsa 100.000,Virtual Account,Website,Jawa Timur,Nomor tidak valid,Tidak,0,100000
+873,2026-01-26 00:00:00,TR-20260126-00000034,Berhasil,Kuota,35000,0,Kota Surabaya,Pembelian Berhasil,Smartfren,Kuota 5 GB,E-Wallet,Aplikasi,Jawa Timur,-,Iya,700,34300
+874,2026-01-22 00:00:00,TR-20260122-00000024,Berhasil,Voucher Game,150000,0,Kota Malang,Pembelian Berhasil,Telkomsel,Voucher Game 150.000,E-Wallet,Agen,Jawa Timur,-,Iya,3000,147000
+875,2026-01-06 00:00:00,TR-20260106-00000022,Berhasil,Pulsa,25000,0,Kota Denpasar,Pembelian Berhasil,Telkomsel,Pulsa 25.000,E-Wallet,Aplikasi,Bali,-,Iya,500,24500
+876,2026-01-25 00:00:00,TR-20260125-00000024,Berhasil,Token Listrik,50000,0,Kota Medan,Pembelian Berhasil,Tri,Token Listrik 50.000,QRIS,Website,Sumatera Utara,-,Tidak,0,50000
+877,2026-01-06 00:00:00,TR-20260106-00000023,Berhasil,Kuota,100000,0,Kota Bekasi,Pembelian Berhasil,Axis,Kuota 50 GB,QRIS,Website,Jawa Barat,-,Tidak,0,100000
+878,2026-01-17 00:00:00,TR-20260117-00000027,Berhasil,Top Up E-Wallet,50000,0,Kota Jakarta Barat,Pembelian Berhasil,Smartfren,Top Up E-Wallet 50.000,QRIS,Aplikasi,DKI Jakarta,-,Iya,1000,49000
+879,2026-01-30 00:00:00,TR-20260130-00000024,Berhasil,Token Listrik,50000,0,Kota Bandung,Pembelian Berhasil,XL,Token Listrik 50.000,E-Wallet,Website,Jawa Barat,-,Tidak,0,50000
+880,2026-01-13 00:00:00,TR-20260113-00000031,Berhasil,Kuota,100000,0,Kota Jakarta Timur,Pembelian Berhasil,Telkomsel,Kuota 50 GB,Transfer Bank,Agen,DKI Jakarta,-,Tidak,0,100000
+881,2026-01-29 00:00:00,TR-20260129-00000027,Berhasil,Pulsa,25000,0,Kabupaten Sleman,Pembelian Berhasil,Indosat,Pulsa 25.000,E-Wallet,Website,DI Yogyakarta,-,Tidak,0,25000
+882,2026-01-29 00:00:00,TR-20260129-00000028,Berhasil,Token Listrik,200000,0,Kota Bekasi,Pembelian Berhasil,Indosat,Token Listrik 200.000,E-Wallet,WhatsApp,Jawa Barat,-,Tidak,0,200000
+883,2026-01-23 00:00:00,TR-20260123-00000032,Gagal,Kuota,100000,100000,Kota Depok,Pembelian Gagal,Telkomsel,Kuota 50 GB,E-Wallet,Aplikasi,Jawa Barat,Timeout,Tidak,0,100000
+884,2026-01-10 00:00:00,TR-20260110-00000033,Berhasil,Kuota,35000,0,Kota Pontianak,Pembelian Berhasil,Axis,Kuota 5 GB,QRIS,Aplikasi,Kalimantan Barat,-,Tidak,0,35000
+885,2026-01-21 00:00:00,TR-20260121-00000017,Gagal,Token Listrik,200000,200000,Kota Bogor,Pembelian Gagal,Tri,Token Listrik 200.000,E-Wallet,Aplikasi,Jawa Barat,Gangguan operator,Tidak,0,200000
+886,2026-01-30 00:00:00,TR-20260130-00000025,Berhasil,Token Listrik,50000,0,Semarang,Pembelian Berhasil,XL,Token Listrik 50.000,Virtual Account,Aplikasi,Jawa Tengah,-,Iya,1000,49000
+887,2026-01-17 00:00:00,TR-20260117-00000028,Berhasil,Top Up E-Wallet,50000,0,Kota Depok,Pembelian Berhasil,XL,Top Up E-Wallet 50.000,QRIS,Aplikasi,Jawa Barat,-,Iya,1000,49000
+888,2026-01-11 00:00:00,TR-20260111-00000039,Pending,Token Listrik,100000,0,Kota Batam,Pembelian Pending,XL,Token Listrik 100.000,QRIS,Aplikasi,Kepulauan Riau,-,Tidak,0,100000
+889,2026-01-20 00:00:00,TR-20260120-00000034,Berhasil,Pulsa,200000,0,Kota Yogyakarta,Pembelian Berhasil,Smartfren,Pulsa 200.000,E-Wallet,WhatsApp,DI Yogyakarta,-,Iya,4000,196000
+890,2026-01-03 00:00:00,TR-20260103-00000022,Berhasil,Pulsa,50000,0,Kota Bandar Lampung,Pembelian Berhasil,Indosat,Pulsa 50.000,E-Wallet,Agen,Lampung,-,Iya,1000,49000
+891,2026-01-27 00:00:00,TR-20260127-00000024,Berhasil,Pulsa,50000,0,Kota Depok,Pembelian Berhasil,Telkomsel,Pulsa 50.000,QRIS,Website,Jawa Barat,-,Tidak,0,50000
+892,2026-01-01 00:00:00,TR-20260101-00000038,Pending,Top Up E-Wallet,500000,0,Kota Tangerang Selatan,Pembelian Pending,Indosat,Top Up E-Wallet 500.000,QRIS,WhatsApp,Banten,-,Tidak,0,500000
+893,2026-01-27 00:00:00,TR-20260127-00000025,Gagal,Kuota,75000,75000,Kota Jakarta Selatan,Pembelian Gagal,Indosat,Kuota 20 GB,QRIS,Website,DKI Jakarta,Stok produk habis,Tidak,0,75000
+894,2026-01-19 00:00:00,TR-20260119-00000035,Dibatalkan,Kuota,50000,50000,Kota Jakarta Selatan,Pembelian Dibatalkan,Tri,Kuota 10 GB,QRIS,Aplikasi,DKI Jakarta,Dibatalkan pelanggan,Iya,0,50000
+895,2026-01-06 00:00:00,TR-20260106-00000024,Berhasil,Pulsa,200000,0,Kota Balikpapan,Pembelian Berhasil,Smartfren,Pulsa 200.000,Transfer Bank,Aplikasi,Kalimantan Timur,-,Tidak,0,200000
+896,2026-01-24 00:00:00,TR-20260124-00000035,Berhasil,Kuota,75000,0,Kota Bekasi,Pembelian Berhasil,Indosat,Kuota 20 GB,E-Wallet,Agen,Jawa Barat,-,Iya,1500,73500
+897,2026-01-28 00:00:00,TR-20260128-00000029,Berhasil,Pulsa,25000,0,Kota Yogyakarta,Pembelian Berhasil,XL,Pulsa 25.000,E-Wallet,Agen,DI Yogyakarta,-,Tidak,0,25000
+898,2026-01-20 00:00:00,TR-20260120-00000035,Berhasil,Voucher Game,10000,0,Kota Semarang,Pembelian Berhasil,Smartfren,Voucher Game 10.000,E-Wallet,WhatsApp,Jawa Tengah,-,Iya,200,9800
+899,2026-01-19 00:00:00,TR-20260119-00000036,Berhasil,Voucher Game,100000,0,Kota Jakarta Timur,Pembelian Berhasil,Telkomsel,Voucher Game 100.000,QRIS,Aplikasi,DKI Jakarta,-,Tidak,0,100000
+900,2026-01-06 00:00:00,TR-20260106-00000025,Berhasil,Pulsa,100000,0,Semarang,Pembelian Berhasil,Telkomsel,Pulsa 100.000,Transfer Bank,Agen,Jawa Tengah,-,Iya,2000,98000
+901,2026-01-11 00:00:00,TR-20260111-00000040,Berhasil,Token Listrik,50000,0,Kota Surabaya,Pembelian Berhasil,Indosat,Token Listrik 50.000,QRIS,Agen,Jawa Timur,-,Tidak,0,50000
+902,2026-01-07 00:00:00,TR-20260107-00000031,Berhasil,Kuota,35000,0,Kota Jakarta Timur,Pembelian Berhasil,Telkomsel,Kuota 5 GB,QRIS,Aplikasi,DKI Jakarta,-,Iya,700,34300
+903,2026-01-17 00:00:00,TR-20260117-00000029,Berhasil,Token Listrik,500000,0,Kota Bandung,Pembelian Berhasil,Tri,Token Listrik 500.000,E-Wallet,Agen,Jawa Barat,-,Iya,25000,475000
+904,2026-01-09 00:00:00,TR-20260109-00000022,Berhasil,Kuota,75000,0,Kota Medan,Pembelian Berhasil,Telkomsel,Kuota 20 GB,E-Wallet,Aplikasi,Sumatera Utara,-,Iya,1500,73500
+905,2026-01-14 00:00:00,TR-20260114-00000029,Berhasil,Kuota,50000,0,Kota Palembang,Pembelian Berhasil,Telkomsel,Kuota 10 GB,QRIS,Aplikasi,Sumatera Selatan,-,Tidak,0,50000
+906,2026-01-05 00:00:00,TR-20260105-00000024,Gagal,Token Listrik,500000,500000,Kota Balikpapan,Pembelian Gagal,XL,Token Listrik 500.000,QRIS,Website,Kalimantan Timur,Timeout,Iya,0,500000
+907,2026-01-19 00:00:00,TR-20260119-00000037,Pending,Top Up E-Wallet,100000,0,Kota Jakarta Timur,Pembelian Pending,Telkomsel,Top Up E-Wallet 100.000,QRIS,Aplikasi,DKI Jakarta,-,Tidak,0,100000
+908,2026-01-17 00:00:00,TR-20260117-00000030,Berhasil,Pulsa,200000,0,Kota Surabaya,Pembelian Berhasil,Tri,Pulsa 200.000,E-Wallet,Agen,Jawa Timur,-,Iya,4000,196000
+909,2026-01-07 00:00:00,TR-20260107-00000032,Berhasil,Pulsa,50000,0,Kota Jakarta Timur,Pembelian Berhasil,Indosat,Pulsa 50.000,E-Wallet,Website,DKI Jakarta,-,Iya,1000,49000
+910,2026-01-04 00:00:00,TR-20260104-00000031,Berhasil,Voucher Game,10000,0,Kota Surabaya,Pembelian Berhasil,Telkomsel,Voucher Game 10.000,E-Wallet,Aplikasi,Jawa Timur,-,Iya,200,9800
+911,2026-01-25 00:00:00,TR-20260125-00000025,Berhasil,Token Listrik,20000,0,Kota Makassar,Pembelian Berhasil,Tri,Token Listrik 20.000,E-Wallet,Aplikasi,Sulawesi Selatan,-,Iya,400,19600
+912,2026-01-14 00:00:00,TR-20260114-00000030,Berhasil,Pulsa,10000,0,Kabupaten Bandung,Pembelian Berhasil,Telkomsel,Pulsa 10.000,Transfer Bank,Website,Jawa Barat,-,Tidak,0,10000
+913,2026-01-31 00:00:00,TR-20260131-00000019,Berhasil,Top Up E-Wallet,100000,0,Kota Bandung,Pembelian Berhasil,Smartfren,Top Up E-Wallet 100.000,E-Wallet,Aplikasi,Jawa Barat,-,Iya,2000,98000
+914,2026-01-16 00:00:00,TR-20260116-00000025,Berhasil,Token Listrik,500000,0,Kota Cirebon,Pembelian Berhasil,Axis,Token Listrik 500.000,E-Wallet,Aplikasi,Jawa Barat,-,Tidak,0,500000
+915,2026-01-07 00:00:00,TR-20260107-00000033,Gagal,Kuota,50000,50000,Kota Tangerang Selatan,Pembelian Gagal,Indosat,Kuota 10 GB,E-Wallet,Aplikasi,Banten,Gangguan operator,Tidak,0,50000
+916,2026-01-18 00:00:00,TR-20260118-00000032,Berhasil,Top Up E-Wallet,100000,0,Semarang,Pembelian Berhasil,Indosat,Top Up E-Wallet 100.000,Transfer Bank,Aplikasi,Jawa Tengah,-,Iya,2000,98000
+917,2026-01-09 00:00:00,TR-20260109-00000023,Berhasil,Token Listrik,500000,0,Kota Bandung,Pembelian Berhasil,Smartfren,Token Listrik 500.000,Transfer Bank,Agen,Jawa Barat,-,Tidak,0,500000
+918,2026-01-12 00:00:00,TR-20260112-00000038,Dibatalkan,Kuota,75000,75000,Kabupaten Sleman,Pembelian Dibatalkan,Telkomsel,Kuota 20 GB,Transfer Bank,Aplikasi,DI Yogyakarta,Dibatalkan pelanggan,Iya,0,75000
+919,2026-01-30 00:00:00,TR-20260130-00000026,Berhasil,Voucher Game,150000,0,Kota Jakarta Utara,Pembelian Berhasil,Tri,Voucher Game 150.000,E-Wallet,Aplikasi,DKI Jakarta,-,Iya,3000,147000
+920,2026-01-04 00:00:00,TR-20260104-00000032,Berhasil,Voucher Game,10000,0,Kota Surabaya,Pembelian Berhasil,XL,Voucher Game 10.000,E-Wallet,Aplikasi,Jawa Timur,-,Tidak,0,10000
+921,2026-01-02 00:00:00,TR-20260102-00000036,Berhasil,Kuota,100000,0,Kabupaten Bandung,Pembelian Berhasil,Telkomsel,Kuota 50 GB,QRIS,Aplikasi,Jawa Barat,-,Iya,2000,98000
+922,2026-01-18 00:00:00,TR-20260118-00000033,Berhasil,Pulsa,25000,0,Kota Bekasi,Pembelian Berhasil,Axis,Pulsa 25.000,E-Wallet,Website,Jawa Barat,-,Iya,500,24500
+923,2026-01-16 00:00:00,TR-20260116-00000026,Berhasil,Voucher Game,10000,0,Kota Malang,Pembelian Berhasil,Indosat,Voucher Game 10.000,QRIS,Aplikasi,Jawa Timur,-,Iya,200,9800
+924,2026-01-03 00:00:00,TR-20260103-00000023,Berhasil,Pulsa,200000,0,Kota Jakarta Pusat,Pembelian Berhasil,Smartfren,Pulsa 200.000,Transfer Bank,Aplikasi,DKI Jakarta,-,Tidak,0,200000
+925,2026-01-27 00:00:00,TR-20260127-00000026,Berhasil,Pulsa,100000,0,Kota Bogor,Pembelian Berhasil,Tri,Pulsa 100.000,QRIS,Website,Jawa Barat,-,Iya,2000,98000
+926,2026-01-09 00:00:00,TR-20260109-00000024,Berhasil,Top Up E-Wallet,500000,0,Kabupaten Bogor,Pembelian Berhasil,Axis,Top Up E-Wallet 500.000,QRIS,Aplikasi,Jawa Barat,-,Iya,25000,475000
+927,2026-01-13 00:00:00,TR-20260113-00000032,Berhasil,Token Listrik,200000,0,Kota Medan,Pembelian Berhasil,Telkomsel,Token Listrik 200.000,E-Wallet,Aplikasi,Sumatera Utara,-,Iya,4000,196000
+928,2026-01-19 00:00:00,TR-20260119-00000038,Gagal,Kuota,35000,35000,Kota Pekanbaru,Pembelian Gagal,Smartfren,Kuota 5 GB,Virtual Account,Website,Riau,Gangguan operator,Iya,0,35000
+929,2026-01-26 00:00:00,TR-20260126-00000035,Gagal,Kuota,75000,75000,Kota Cirebon,Pembelian Gagal,Axis,Kuota 20 GB,E-Wallet,Website,Jawa Barat,Nomor tidak valid,Tidak,0,75000
+930,2026-01-08 00:00:00,TR-20260108-00000028,Berhasil,Kuota,35000,0,Kota Bandung,Pembelian Berhasil,Axis,Kuota 5 GB,Transfer Bank,WhatsApp,Jawa Barat,-,Tidak,0,35000
+931,2026-01-31 00:00:00,TR-20260131-00000020,Berhasil,Voucher Game,10000,0,Kota Bogor,Pembelian Berhasil,Tri,Voucher Game 10.000,Tunai,WhatsApp,Jawa Barat,-,Iya,200,9800
+932,2026-01-30 00:00:00,TR-20260130-00000027,Berhasil,Kuota,50000,0,Kota Medan,Pembelian Berhasil,XL,Kuota 10 GB,Transfer Bank,Aplikasi,Sumatera Utara,-,Tidak,0,50000
+933,2026-01-30 00:00:00,TR-20260130-00000028,Gagal,Pulsa,25000,25000,Kabupaten Sleman,Pembelian Gagal,Indosat,Pulsa 25.000,QRIS,Aplikasi,DI Yogyakarta,Nomor tidak valid,Iya,0,25000
+934,2026-01-28 00:00:00,TR-20260128-00000030,Berhasil,Top Up E-Wallet,50000,0,Kota Denpasar,Pembelian Berhasil,XL,Top Up E-Wallet 50.000,QRIS,Aplikasi,Bali,-,Iya,1000,49000
+935,2026-01-10 00:00:00,TR-20260110-00000034,Berhasil,Voucher Game,150000,0,Kabupaten Bogor,Pembelian Berhasil,Smartfren,Voucher Game 150.000,E-Wallet,Website,Jawa Barat,-,Iya,3000,147000
+936,2026-01-21 00:00:00,TR-20260121-00000018,Berhasil,Top Up E-Wallet,200000,0,Kota Jakarta Pusat,Pembelian Berhasil,Telkomsel,Top Up E-Wallet 200.000,QRIS,Website,DKI Jakarta,-,Tidak,0,200000
+937,2026-01-17 00:00:00,TR-20260117-00000031,Gagal,Voucher Game,150000,150000,Kota Bogor,Pembelian Gagal,XL,Voucher Game 150.000,E-Wallet,Aplikasi,Jawa Barat,Timeout,Tidak,0,150000
+938,2026-01-05 00:00:00,TR-20260105-00000025,Berhasil,Pulsa,100000,0,Kota Batam,Pembelian Berhasil,Indosat,Pulsa 100.000,QRIS,Aplikasi,Kepulauan Riau,-,Iya,2000,98000
+939,2026-01-31 00:00:00,TR-20260131-00000021,Berhasil,Pulsa,25000,0,Kota Jakarta Timur,Pembelian Berhasil,Smartfren,Pulsa 25.000,QRIS,Aplikasi,DKI Jakarta,-,Tidak,0,25000
+940,2026-01-20 00:00:00,TR-20260120-00000036,Berhasil,Top Up E-Wallet,50000,0,Kota Jakarta Utara,Pembelian Berhasil,Tri,Top Up E-Wallet 50.000,Transfer Bank,Website,DKI Jakarta,-,Iya,1000,49000
+941,2026-01-27 00:00:00,TR-20260127-00000027,Berhasil,Kuota,35000,0,Kota Jakarta Selatan,Pembelian Berhasil,Indosat,Kuota 5 GB,E-Wallet,Aplikasi,DKI Jakarta,-,Tidak,0,35000
+942,2026-01-07 00:00:00,TR-20260107-00000034,Berhasil,Kuota,75000,0,Kota Jakarta Barat,Pembelian Berhasil,Telkomsel,Kuota 20 GB,E-Wallet,Aplikasi,DKI Jakarta,-,Iya,1500,73500
+943,2026-01-08 00:00:00,TR-20260108-00000029,Berhasil,Voucher Game,150000,0,Deli Serdang,Pembelian Berhasil,Telkomsel,Voucher Game 150.000,QRIS,Aplikasi,Sumatera Utara,-,Tidak,0,150000
+944,2026-01-06 00:00:00,TR-20260106-00000026,Berhasil,Pulsa,25000,0,Kota Medan,Pembelian Berhasil,Axis,Pulsa 25.000,Transfer Bank,Website,Sumatera Utara,-,Tidak,0,25000
+945,2026-01-21 00:00:00,TR-20260121-00000019,Berhasil,Pulsa,100000,0,Kota Pontianak,Pembelian Berhasil,Indosat,Pulsa 100.000,E-Wallet,Website,Kalimantan Barat,-,Tidak,0,100000
+946,2026-01-26 00:00:00,TR-20260126-00000036,Berhasil,Kuota,35000,0,Kota Balikpapan,Pembelian Berhasil,Indosat,Kuota 5 GB,E-Wallet,Agen,Kalimantan Timur,-,Iya,700,34300
+947,2026-01-09 00:00:00,TR-20260109-00000025,Gagal,Token Listrik,200000,200000,Kota Solo,Pembelian Gagal,Indosat,Token Listrik 200.000,QRIS,Agen,Jawa Tengah,Nomor tidak valid,Iya,0,200000
+948,2026-01-13 00:00:00,TR-20260113-00000033,Gagal,Voucher Game,150000,150000,Kota Solo,Pembelian Gagal,Telkomsel,Voucher Game 150.000,Transfer Bank,Aplikasi,Jawa Tengah,Saldo tidak cukup,Iya,0,150000
+949,2026-01-17 00:00:00,TR-20260117-00000032,Berhasil,Kuota,35000,0,Kota Medan,Pembelian Berhasil,XL,Kuota 5 GB,E-Wallet,Aplikasi,Sumatera Utara,-,Iya,700,34300
+950,2026-01-14 00:00:00,TR-20260114-00000031,Pending,Token Listrik,20000,0,Kota Jakarta Pusat,Pembelian Pending,Telkomsel,Token Listrik 20.000,QRIS,Aplikasi,DKI Jakarta,-,Tidak,0,20000
+951,2026-01-12 00:00:00,TR-20260112-00000039,Berhasil,Top Up E-Wallet,50000,0,Kota Depok,Pembelian Berhasil,Tri,Top Up E-Wallet 50.000,E-Wallet,Website,Jawa Barat,-,Tidak,0,50000
+952,2026-01-06 00:00:00,TR-20260106-00000027,Gagal,Kuota,50000,50000,Kota Bandung,Pembelian Gagal,Indosat,Kuota 10 GB,QRIS,Website,Jawa Barat,Stok produk habis,Tidak,0,50000
+953,2026-01-06 00:00:00,TR-20260106-00000028,Pending,Top Up E-Wallet,200000,0,Kota Bandung,Pembelian Pending,Telkomsel,Top Up E-Wallet 200.000,QRIS,Aplikasi,Jawa Barat,-,Tidak,0,200000
+954,2026-01-16 00:00:00,TR-20260116-00000027,Berhasil,Kuota,75000,0,Deli Serdang,Pembelian Berhasil,Telkomsel,Kuota 20 GB,QRIS,Aplikasi,Sumatera Utara,-,Tidak,0,75000
+955,2026-01-05 00:00:00,TR-20260105-00000026,Berhasil,Pulsa,25000,0,Kota Medan,Pembelian Berhasil,Tri,Pulsa 25.000,Transfer Bank,Aplikasi,Sumatera Utara,-,Tidak,0,25000
+956,2026-01-25 00:00:00,TR-20260125-00000026,Berhasil,Voucher Game,10000,0,Kota Semarang,Pembelian Berhasil,Tri,Voucher Game 10.000,QRIS,Agen,Jawa Tengah,-,Tidak,0,10000
+957,2026-01-12 00:00:00,TR-20260112-00000040,Berhasil,Pulsa,10000,0,Kota Bandar Lampung,Pembelian Berhasil,Telkomsel,Pulsa 10.000,E-Wallet,Aplikasi,Lampung,-,Tidak,0,10000
+958,2026-01-17 00:00:00,TR-20260117-00000033,Gagal,Pulsa,10000,10000,Semarang,Pembelian Gagal,Telkomsel,Pulsa 10.000,Transfer Bank,Aplikasi,Jawa Tengah,Stok produk habis,Iya,0,10000
+959,2026-01-09 00:00:00,TR-20260109-00000026,Berhasil,Kuota,35000,0,Semarang,Pembelian Berhasil,Telkomsel,Kuota 5 GB,Transfer Bank,Website,Jawa Tengah,-,Iya,700,34300
+960,2026-01-05 00:00:00,TR-20260105-00000027,Gagal,Pulsa,100000,100000,Kota Palembang,Pembelian Gagal,Smartfren,Pulsa 100.000,QRIS,WhatsApp,Sumatera Selatan,Nomor tidak valid,Iya,0,100000
+961,2026-01-03 00:00:00,TR-20260103-00000024,Gagal,Voucher Game,50000,50000,Kota Jakarta Barat,Pembelian Gagal,Telkomsel,Voucher Game 50.000,QRIS,Aplikasi,DKI Jakarta,Saldo tidak cukup,Iya,0,50000
+962,2026-01-06 00:00:00,TR-20260106-00000029,Berhasil,Kuota,35000,0,Kota Bekasi,Pembelian Berhasil,Axis,Kuota 5 GB,Virtual Account,Agen,Jawa Barat,-,Iya,700,34300
+963,2026-01-10 00:00:00,TR-20260110-00000035,Berhasil,Kuota,100000,0,Semarang,Pembelian Berhasil,Indosat,Kuota 50 GB,QRIS,WhatsApp,Jawa Tengah,-,Tidak,0,100000
+964,2026-01-03 00:00:00,TR-20260103-00000025,Dibatalkan,Voucher Game,50000,50000,Kabupaten Bogor,Pembelian Dibatalkan,Telkomsel,Voucher Game 50.000,QRIS,Website,Jawa Barat,Dibatalkan sistem (duplikat),Tidak,0,50000
+965,2026-01-10 00:00:00,TR-20260110-00000036,Gagal,Top Up E-Wallet,50000,50000,Kota Tangerang Selatan,Pembelian Gagal,Telkomsel,Top Up E-Wallet 50.000,E-Wallet,Aplikasi,Banten,Stok produk habis,Tidak,0,50000
+966,2026-01-24 00:00:00,TR-20260124-00000036,Berhasil,Kuota,15000,0,Kabupaten Sleman,Pembelian Berhasil,Tri,Kuota 1 GB,Transfer Bank,Aplikasi,DI Yogyakarta,-,Tidak,0,15000
+967,2026-01-29 00:00:00,TR-20260129-00000029,Berhasil,Pulsa,25000,0,Kota Malang,Pembelian Berhasil,Tri,Pulsa 25.000,E-Wallet,Aplikasi,Jawa Timur,-,Iya,500,24500
+968,2026-01-05 00:00:00,TR-20260105-00000028,Berhasil,Pulsa,10000,0,Kota Makassar,Pembelian Berhasil,XL,Pulsa 10.000,QRIS,Website,Sulawesi Selatan,-,Iya,200,9800
+969,2026-01-12 00:00:00,TR-20260112-00000041,Berhasil,Kuota,100000,0,Kota Semarang,Pembelian Berhasil,XL,Kuota 50 GB,E-Wallet,Agen,Jawa Tengah,-,Iya,2000,98000
+970,2026-01-26 00:00:00,TR-20260126-00000037,Gagal,Token Listrik,100000,100000,Kota Bekasi,Pembelian Gagal,Telkomsel,Token Listrik 100.000,Virtual Account,Aplikasi,Jawa Barat,Nomor tidak valid,Iya,0,100000
+971,2026-01-17 00:00:00,TR-20260117-00000034,Berhasil,Token Listrik,50000,0,Kota Pekanbaru,Pembelian Berhasil,XL,Token Listrik 50.000,Transfer Bank,Aplikasi,Riau,-,Tidak,0,50000
+972,2026-01-23 00:00:00,TR-20260123-00000033,Pending,Pulsa,100000,0,Kota Balikpapan,Pembelian Pending,Telkomsel,Pulsa 100.000,Transfer Bank,Aplikasi,Kalimantan Timur,-,Tidak,0,100000
+973,2026-01-22 00:00:00,TR-20260122-00000025,Berhasil,Pulsa,25000,0,Deli Serdang,Pembelian Berhasil,Telkomsel,Pulsa 25.000,E-Wallet,Agen,Sumatera Utara,-,Iya,500,24500
+974,2026-01-05 00:00:00,TR-20260105-00000029,Berhasil,Kuota,75000,0,Kota Palembang,Pembelian Berhasil,XL,Kuota 20 GB,QRIS,Agen,Sumatera Selatan,-,Iya,1500,73500
+975,2026-01-01 00:00:00,TR-20260101-00000039,Pending,Kuota,100000,0,Kota Bekasi,Pembelian Pending,Indosat,Kuota 50 GB,QRIS,Website,Jawa Barat,-,Iya,0,100000
+976,2026-01-09 00:00:00,TR-20260109-00000027,Gagal,Voucher Game,100000,100000,Kota Surabaya,Pembelian Gagal,Axis,Voucher Game 100.000,E-Wallet,Aplikasi,Jawa Timur,Saldo tidak cukup,Tidak,0,100000
+977,2026-01-26 00:00:00,TR-20260126-00000038,Dibatalkan,Pulsa,25000,25000,Kota Pontianak,Pembelian Dibatalkan,Telkomsel,Pulsa 25.000,E-Wallet,WhatsApp,Kalimantan Barat,Dibatalkan sistem (duplikat),Iya,0,25000
+978,2026-01-04 00:00:00,TR-20260104-00000033,Berhasil,Kuota,15000,0,Kota Jakarta Utara,Pembelian Berhasil,Indosat,Kuota 1 GB,Transfer Bank,Aplikasi,DKI Jakarta,-,Iya,300,14700
+979,2026-01-26 00:00:00,TR-20260126-00000039,Berhasil,Token Listrik,100000,0,Kota Depok,Pembelian Berhasil,Tri,Token Listrik 100.000,E-Wallet,Agen,Jawa Barat,-,Tidak,0,100000
+980,2026-01-26 00:00:00,TR-20260126-00000040,Gagal,Kuota,15000,15000,Kota Surabaya,Pembelian Gagal,Indosat,Kuota 1 GB,Transfer Bank,Agen,Jawa Timur,Stok produk habis,Iya,0,15000
+981,2026-01-19 00:00:00,TR-20260119-00000039,Berhasil,Pulsa,25000,0,Kota Denpasar,Pembelian Berhasil,Telkomsel,Pulsa 25.000,QRIS,Aplikasi,Bali,-,Iya,500,24500
+982,2026-01-27 00:00:00,TR-20260127-00000028,Berhasil,Top Up E-Wallet,200000,0,Semarang,Pembelian Berhasil,Axis,Top Up E-Wallet 200.000,QRIS,Aplikasi,Jawa Tengah,-,Tidak,0,200000
+983,2026-01-02 00:00:00,TR-20260102-00000037,Berhasil,Voucher Game,50000,0,Kota Bandung,Pembelian Berhasil,Indosat,Voucher Game 50.000,Transfer Bank,Website,Jawa Barat,-,Iya,1000,49000
+984,2026-01-29 00:00:00,TR-20260129-00000030,Gagal,Token Listrik,20000,20000,Kota Bogor,Pembelian Gagal,Tri,Token Listrik 20.000,Virtual Account,Website,Jawa Barat,Gangguan operator,Iya,0,20000
+985,2026-01-30 00:00:00,TR-20260130-00000029,Berhasil,Kuota,100000,0,Kabupaten Bandung,Pembelian Berhasil,XL,Kuota 50 GB,Transfer Bank,WhatsApp,Jawa Barat,-,Iya,2000,98000
+986,2026-01-01 00:00:00,TR-20260101-00000040,Berhasil,Pulsa,50000,0,Kota Bandar Lampung,Pembelian Berhasil,Indosat,Pulsa 50.000,Virtual Account,Website,Lampung,-,Tidak,0,50000
+987,2026-01-02 00:00:00,TR-20260102-00000038,Berhasil,Voucher Game,100000,0,Kota Jakarta Barat,Pembelian Berhasil,Telkomsel,Voucher Game 100.000,Transfer Bank,Website,DKI Jakarta,-,Iya,2000,98000
+988,2026-01-10 00:00:00,TR-20260110-00000037,Berhasil,Token Listrik,200000,0,Deli Serdang,Pembelian Berhasil,Smartfren,Token Listrik 200.000,Transfer Bank,Aplikasi,Sumatera Utara,-,Tidak,0,200000
+989,2026-01-21 00:00:00,TR-20260121-00000020,Berhasil,Top Up E-Wallet,500000,0,Kota Cirebon,Pembelian Berhasil,XL,Top Up E-Wallet 500.000,QRIS,Website,Jawa Barat,-,Tidak,0,500000
+990,2026-01-30 00:00:00,TR-20260130-00000030,Berhasil,Pulsa,50000,0,Kota Jakarta Timur,Pembelian Berhasil,Telkomsel,Pulsa 50.000,Virtual Account,Aplikasi,DKI Jakarta,-,Tidak,0,50000
+991,2026-01-30 00:00:00,TR-20260130-00000031,Berhasil,Kuota,35000,0,Kota Malang,Pembelian Berhasil,Tri,Kuota 5 GB,QRIS,Aplikasi,Jawa Timur,-,Tidak,0,35000
+992,2026-01-02 00:00:00,TR-20260102-00000039,Berhasil,Voucher Game,10000,0,Semarang,Pembelian Berhasil,Telkomsel,Voucher Game 10.000,Transfer Bank,Agen,Jawa Tengah,-,Iya,200,9800
+993,2026-01-25 00:00:00,TR-20260125-00000027,Berhasil,Kuota,75000,0,Kota Balikpapan,Pembelian Berhasil,Tri,Kuota 20 GB,QRIS,Website,Kalimantan Timur,-,Iya,1500,73500
+994,2026-01-07 00:00:00,TR-20260107-00000035,Berhasil,Kuota,100000,0,Kota Jakarta Selatan,Pembelian Berhasil,XL,Kuota 50 GB,Transfer Bank,Agen,DKI Jakarta,-,Iya,2000,98000
+995,2026-01-03 00:00:00,TR-20260103-00000026,Berhasil,Voucher Game,50000,0,Kota Bogor,Pembelian Berhasil,Telkomsel,Voucher Game 50.000,E-Wallet,Website,Jawa Barat,-,Tidak,0,50000
+996,2026-01-27 00:00:00,TR-20260127-00000029,Berhasil,Top Up E-Wallet,500000,0,Kota Jakarta Selatan,Pembelian Berhasil,Axis,Top Up E-Wallet 500.000,Virtual Account,Aplikasi,DKI Jakarta,-,Tidak,0,500000
+997,2026-01-04 00:00:00,TR-20260104-00000034,Berhasil,Token Listrik,50000,0,Deli Serdang,Pembelian Berhasil,XL,Token Listrik 50.000,QRIS,Website,Sumatera Utara,-,Tidak,0,50000
+998,2026-01-16 00:00:00,TR-20260116-00000028,Berhasil,Voucher Game,10000,0,Deli Serdang,Pembelian Berhasil,Telkomsel,Voucher Game 10.000,Transfer Bank,Aplikasi,Sumatera Utara,-,Tidak,0,10000
+999,2026-01-17 00:00:00,TR-20260117-00000035,Berhasil,Pulsa,100000,0,Kota Jakarta Selatan,Pembelian Berhasil,Tri,Pulsa 100.000,Transfer Bank,Agen,DKI Jakarta,-,Iya,2000,98000
+1000,2026-01-12 00:00:00,TR-20260112-00000042,Berhasil,Kuota,35000,0,Deli Serdang,Pembelian Berhasil,Telkomsel,Kuota 5 GB,QRIS,Aplikasi,Sumatera Utara,-,Tidak,0,35000
