@@ -156,15 +156,28 @@ PEMETAAN_PROVINSI = {
     "DI Yogyakarta": "Yogyakarta",
 }
 
-# Provinsi dikelompokkan ke regional untuk filter Regional.
-REGIONAL = {
-    "Jawa Barat": "Jawa", "DKI Jakarta": "Jawa", "Jawa Tengah": "Jawa",
-    "Jawa Timur": "Jawa", "DI Yogyakarta": "Jawa", "Banten": "Jawa",
-    "Sumatera Utara": "Sumatera", "Sumatera Selatan": "Sumatera",
-    "Riau": "Sumatera", "Kepulauan Riau": "Sumatera", "Lampung": "Sumatera",
-    "Kalimantan Timur": "Kalimantan", "Kalimantan Barat": "Kalimantan",
-    "Sulawesi Selatan": "Sulawesi", "Bali": "Bali dan Nusa Tenggara",
+# Provinsi dikelompokkan ke area untuk filter Area.
+AREA = {
+    "Sumatera Utara": "Area 1 Pulau Sumatera",
+    "Sumatera Selatan": "Area 1 Pulau Sumatera",
+    "Riau": "Area 1 Pulau Sumatera",
+    "Kepulauan Riau": "Area 1 Pulau Sumatera",
+    "Lampung": "Area 1 Pulau Sumatera",
+    "Jawa Barat": "Area 2 Pulau Jawa",
+    "DKI Jakarta": "Area 2 Pulau Jawa",
+    "Jawa Tengah": "Area 2 Pulau Jawa",
+    "Jawa Timur": "Area 2 Pulau Jawa",
+    "DI Yogyakarta": "Area 2 Pulau Jawa",
+    "Banten": "Area 2 Pulau Jawa",
+    "Bali": "Area 3 Bali Nusra",
+    "Kalimantan Timur": "Area 4 Kalimantan, Sulawesi, Papua, Maluku",
+    "Kalimantan Barat": "Area 4 Kalimantan, Sulawesi, Papua, Maluku",
+    "Sulawesi Selatan": "Area 4 Kalimantan, Sulawesi, Papua, Maluku",
 }
+AREAS = [
+    "Area 1 Pulau Sumatera", "Area 2 Pulau Jawa", "Area 3 Bali Nusra",
+    "Area 4 Kalimantan, Sulawesi, Papua, Maluku",
+]
 
 # Koordinat (lintang, bujur) tiap kota di data, untuk peta titik per kota.
 KOORDINAT_KOTA = {
@@ -243,7 +256,7 @@ if uploaded is not None:
 else:
     df = load_data("dummy_transaksi.csv")
 
-df["Regional"] = df["Provinsi"].map(REGIONAL).fillna("Lainnya")
+df["Area"] = df["Provinsi"].map(AREA)
 tanggal_min = df["Tanggal"].min().date()
 tanggal_max = df["Tanggal"].max().date()
 
@@ -251,9 +264,7 @@ tanggal_max = df["Tanggal"].max().date()
 judul_bagian("Filter")
 f1, f2, f3, f4 = st.columns(4)
 with f1:
-    mode_periode = st.radio(
-        "Periode", ["Sebulan penuh", "Rentang tanggal"], horizontal=True,
-    )
+    mode_periode = st.selectbox("Periode", ["Sebulan penuh", "Rentang tanggal"])
 with f2:
     tgl_awal = st.date_input(
         "Dari tanggal", value=tanggal_min,
@@ -267,10 +278,10 @@ with f3:
         disabled=(mode_periode == "Sebulan penuh"),
     )
 with f4:
-    regional_pilih = st.multiselect(
-        "Regional",
-        options=sorted(df["Regional"].dropna().unique()),
-        default=sorted(df["Regional"].dropna().unique()),
+    area_pilih = st.selectbox(
+        "Area",
+        ["Pilih semua"] + AREAS,
+        key="area_pilih",
     )
 
 if mode_periode == "Sebulan penuh":
@@ -278,34 +289,40 @@ if mode_periode == "Sebulan penuh":
 if tgl_awal > tgl_akhir:
     tgl_awal, tgl_akhir = tgl_akhir, tgl_awal
 
+# Saat Area berubah, Provinsi kembali ke "Pilih semua".
+if st.session_state.get("area_sebelum") != area_pilih:
+    st.session_state["area_sebelum"] = area_pilih
+    st.session_state["provinsi_pilih"] = "Pilih semua"
+
 g1, g2, g3 = st.columns(3)
 with g1:
-    prov_tersedia = sorted(
-        df[df["Regional"].isin(regional_pilih)]["Provinsi"].dropna().unique()
-    )
-    provinsi_pilih = st.multiselect(
-        "Provinsi", options=prov_tersedia, default=prov_tersedia,
+    if area_pilih == "Pilih semua":
+        prov_tersedia = sorted(df["Provinsi"].dropna().unique())
+    else:
+        prov_tersedia = sorted(
+            df[df["Area"] == area_pilih]["Provinsi"].dropna().unique()
+        )
+    provinsi_pilih = st.selectbox(
+        "Provinsi", ["Pilih semua"] + prov_tersedia, key="provinsi_pilih",
     )
 with g2:
-    status_pilih = st.multiselect(
+    status_pilih = st.selectbox(
         "Status Transaksi",
-        options=sorted(df["Status Transaksi"].dropna().unique()),
-        default=sorted(df["Status Transaksi"].dropna().unique()),
+        ["Pilih semua"] + sorted(df["Status Transaksi"].dropna().unique()),
     )
 with g3:
-    kategori_pilih = st.multiselect(
+    kategori_pilih = st.selectbox(
         "Kategori Transaksi",
-        options=sorted(df["Kategori Transaksi"].dropna().unique()),
-        default=sorted(df["Kategori Transaksi"].dropna().unique()),
+        ["Pilih semua"] + sorted(df["Kategori Transaksi"].dropna().unique()),
     )
 
 df_f = df[
     (df["Tanggal"].dt.date >= tgl_awal)
     & (df["Tanggal"].dt.date <= tgl_akhir)
-    & (df["Regional"].isin(regional_pilih))
-    & (df["Provinsi"].isin(provinsi_pilih))
-    & (df["Status Transaksi"].isin(status_pilih))
-    & (df["Kategori Transaksi"].isin(kategori_pilih))
+    & ((area_pilih == "Pilih semua") | (df["Area"] == area_pilih))
+    & ((provinsi_pilih == "Pilih semua") | (df["Provinsi"] == provinsi_pilih))
+    & ((status_pilih == "Pilih semua") | (df["Status Transaksi"] == status_pilih))
+    & ((kategori_pilih == "Pilih semua") | (df["Kategori Transaksi"] == kategori_pilih))
 ].copy()
 
 if df_f.empty:
